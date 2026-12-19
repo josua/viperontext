@@ -102,6 +102,11 @@ body.josua{padding:0;color-scheme:dark}body.josua[data-theme=light]{color-scheme
   .chapter-heading p{font-size:13px}
   .chapter-heading,.lab-heading,.faction-heading,.negotiation-heading{break-inside:avoid-column;break-after:avoid-column}
   .exploration-grid,.workshop-grid,.siege-grid,.chronicle-screen,.chronicle-cinematic,.negotiation-encounter,.negotiation-films,.atlas-player,.asset-viewers,.character-card,.asset-card{break-inside:avoid-column}
+  /* Let long groups continue between columns; their individual panels stay readable. */
+  .siege-grid,.chronicle-screen,.chronicle-cinematic,.negotiation-encounter,.negotiation-films{break-inside:auto}
+  .workflow-study.paired-studies{break-inside:auto}
+  .paired-studies>summary{break-after:avoid-column}
+  .paired-studies::details-content{break-before:avoid-column}
 }
 @container codex-chapter (max-width:760px){
   .exploration-grid,.workshop-grid,.village-grid,.siege-grid,.asset-viewers,.chronicle-screen,.chronicle-cinematic,.negotiation-encounter,.negotiation-films{grid-template-columns:minmax(0,1fr);gap:20px}

@@ -24,6 +24,17 @@ supplementary reference disclosure. Every capture can be read at native pixel
 size and downloaded. The GLB inspections are screenshots of recorded viewer
 sessions; the page does not include those original model files.
 
+Seven selected captures introduce the [more developed mannequin workflow](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#evolved-mannequin-workflow)
+before the earlier character studies. They cover pose and camera routing,
+recorded complementary views, modular render instructions, material families,
+surface controls, and cardboard and translucent treatments. Each panel starts
+open, uses a lightweight WebP preview and offers its original pixel dimensions
+in a lossless PNG for reading and download. The PNG copies omit embedded
+metadata, preserve the screenshot pixels, and remain included in portable HTML
+exports. Node labels describe the captured configuration; they are not a current
+provider-availability matrix. The other supplied captures were omitted where
+they repeated these stages.
+
 Four supplied [character sheets](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#character-sheets)
 extend the raiders' design archive: two Goblin Warrior plates and two Orc Warrior
 pencil-and-color studies. Both groups are open by default. Lightweight previews
@@ -58,6 +69,19 @@ Each study starts open and offers native-size inspection and download. The
 dimension labels and grids remain artwork annotations; they are not extracted
 measurements of verified geometry. Source filenames are recorded in the
 provenance inventory without distributing their embedded workflow metadata.
+
+The [cottage studies](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#cottage-studies)
+add six views of a planted-roof house and its garden, moving through monochrome,
+color, warm materials, snow and elemental storms. Each study starts open, keeps
+its original 2880 × 2880 or 4096 × 4096 definition in the full-size WebP, and is
+included in portable HTML exports with the image copyright notice. Source PNGs
+remain unchanged outside the repository; embedded generation metadata is omitted.
+
+Long groups of siege, chronicle and dialogue panels may continue into the next
+reading column. The paired character-sheet disclosures may also continue between
+their two plates. Individual images, captions, players and character cards retain
+their existing layout, reducing unused space at column ends without widening
+the codex.
 
 The village case uses the UI graph embedded in its original source PNG,
 reopened in ComfyUI without queuing a render. The other captures document
