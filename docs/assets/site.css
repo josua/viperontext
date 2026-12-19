@@ -9,6 +9,7 @@
   --muted: #aebed2;
   --blue: #91d8f6;
   --orange: #ffae68;
+  --brand-orange: #db6a02;
   --green: #a6dbc0;
   --mono: "Cascadia Code", Consolas, "Liberation Mono", monospace;
   font-family: "Segoe UI", system-ui, sans-serif;
@@ -31,7 +32,7 @@ svg, img { display: block; max-width: 100%; }
 .skip-link:focus { top: 16px; }
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 30px; min-height: 100px; border-bottom: 1px solid var(--line); }
 .wordmark { display: inline-flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 650; letter-spacing: -.6px; }
-.wordmark span span { color: var(--orange); }
+.wordmark span span { color: var(--brand-orange); }
 .site-header nav { display: flex; align-items: center; gap: 29px; font-size: 13px; color: var(--muted); }
 .site-header nav a:hover, .footer-links a:hover { color: var(--orange); }
 .github-link { padding: 10px 15px; border: 1px solid var(--line); border-radius: 6px; color: var(--text); }
@@ -39,13 +40,13 @@ svg, img { display: block; max-width: 100%; }
 .eyebrow { font: 11px/1.7 var(--mono); letter-spacing: 1.8px; color: var(--blue); margin: 0 0 20px; }
 .eyebrow .dot { display: inline-block; height: 6px; width: 6px; margin-right: 7px; background: var(--green); border-radius: 50%; vertical-align: middle; }
 h1 { margin: 0 0 18px; font-size: clamp(44px, 6.1vw, 79px); line-height: 1.1; font-weight: 650; letter-spacing: -4px; }
-h1 span { color: var(--orange); }
+h1 span { color: var(--brand-orange); }
 .hero-statement { font-size: clamp(26px, 3vw, 38px); line-height: 1.2; letter-spacing: -1px; margin: 0 0 24px; font-weight: 550; }
 .hero-lead { max-width: 510px; font-size: 16px; line-height: 1.85; color: var(--muted); margin: 0 0 28px; }
 .actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 12px 19px; border: 1px solid var(--line); border-radius: 6px; font-size: 13px; font-weight: 650; transition: background .15s, border-color .15s; }
-.button.primary { background: var(--orange); color: #1d1a18; border-color: var(--orange); }
-.button.primary:hover { background: #ffc391; border-color: #ffc391; }
+.button.primary { background: var(--brand-orange); color: #1d1a18; border-color: var(--brand-orange); }
+.button.primary:hover { background: var(--brand-orange); border-color: var(--brand-orange); box-shadow: 0 0 0 3px #db6a0233; }
 .button.secondary:hover { border-color: #6684a5; background: #1a2b42; }
 .hero-footnote { margin: 17px 0 0; font: 10px/1.8 var(--mono); color: var(--muted); }
 .hero-footnote span { color: #61758f; margin-inline: 8px; }

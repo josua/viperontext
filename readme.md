@@ -4,10 +4,16 @@
 >
 > One Algorithm to bring them all and in the prompt bind them...
 
-**Readable procedures and structured states for visual production instructions.**
+**ViperOnText is a readable, structured language for writing instructions for AI models.**
 
-ViperOnText documents **VIPERTEXT**, **ViperON**, and their use in Retromatics
-workflows. Its language baseline is the consolidated **VIPERTEXT 0.2** material.
+It lets you describe what to create or change, what must stay the same, and the
+result you expect, using reusable text blocks. For example, you can ask an image
+model to remove text from a control panel while keeping its buttons, knobs,
+and layout.
+
+It combines **VIPERTEXT** for tasks and rules with **ViperON** for objects,
+properties, and desired states. This repository documents their use in
+Retromatics workflows, based on the consolidated **VIPERTEXT 0.2** material.
 
 This repository contains a language reference, examples, text modules,
 libraries, and an implementation status. Application and custom-node source
