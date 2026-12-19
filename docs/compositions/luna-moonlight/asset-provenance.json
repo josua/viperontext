@@ -1620,26 +1620,6 @@
     "bytes": 426976
   },
   {
-    "path": "assets/skeleton-thumb.jpg",
-    "source_composition": "luna-moonlight",
-    "source_filename": "skeleton-thumb.jpg",
-    "source_sha256": "e5d746ed48119aa2b3a5646c8cb30c4ad118606363d9e0327e795647aa9aefa4",
-    "source_bytes": 41778,
-    "operation": "Unchanged media copy",
-    "sha256": "e5d746ed48119aa2b3a5646c8cb30c4ad118606363d9e0327e795647aa9aefa4",
-    "bytes": 41778
-  },
-  {
-    "path": "assets/skeleton.jpg",
-    "source_composition": "luna-moonlight",
-    "source_filename": "skeleton.jpg",
-    "source_sha256": "f9f408b11ee1b77561ee1551a68682ac564490f246f7f8102f1297c9c7880585",
-    "source_bytes": 392899,
-    "operation": "Unchanged media copy",
-    "sha256": "f9f408b11ee1b77561ee1551a68682ac564490f246f7f8102f1297c9c7880585",
-    "bytes": 392899
-  },
-  {
     "path": "assets/skyline-thumb.jpg",
     "source_composition": "luna-moonlight",
     "source_filename": "skyline-thumb.jpg",
@@ -1970,5 +1950,29 @@
     "bytes": 193090,
     "width": 768,
     "height": 768
+  },
+  {
+    "path": "assets/skeleton.png",
+    "source_collection": "JBOT-ONE",
+    "source_filename": "ChatGPT JBOT-ONE Skeleton Frosted Core.png",
+    "source_sha256": "008a2708838e69ee1ea89e3166e67709082ea1c73e151267ea544c2169f9c83f",
+    "source_bytes": 4041274,
+    "operation": "Unchanged PNG copy; original 1500 x 1500 frame, margins and alpha channel retained; no crop or resampling; original unchanged",
+    "sha256": "008a2708838e69ee1ea89e3166e67709082ea1c73e151267ea544c2169f9c83f",
+    "bytes": 4041274,
+    "width": 1500,
+    "height": 1500
+  },
+  {
+    "path": "assets/skeleton-thumb.webp",
+    "source_collection": "JBOT-ONE",
+    "source_filename": "ChatGPT JBOT-ONE Skeleton Frosted Core.png",
+    "source_sha256": "008a2708838e69ee1ea89e3166e67709082ea1c73e151267ea544c2169f9c83f",
+    "source_bytes": 4041274,
+    "operation": "480 x 480 preview, Lanczos downsampling from the original RGBA PNG; lossless WebP encoding; alpha and full source framing retained; embedded metadata omitted; original unchanged",
+    "sha256": "519120deb83e241dcaddfef42f2d545839ce79c44b19d7eda1beae25b1bd6fd0",
+    "bytes": 170210,
+    "width": 480,
+    "height": 480
   }
 ]

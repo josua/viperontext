@@ -860,14 +860,14 @@
       "sha256": "566262b2d02ecfb490b846527d180f3a26b4fda086385a719689dfd8d7fac2b1"
     },
     {
-      "path": "assets/skeleton-thumb.jpg",
-      "bytes": 41778,
-      "sha256": "e5d746ed48119aa2b3a5646c8cb30c4ad118606363d9e0327e795647aa9aefa4"
+      "path": "assets/skeleton-thumb.webp",
+      "bytes": 170210,
+      "sha256": "519120deb83e241dcaddfef42f2d545839ce79c44b19d7eda1beae25b1bd6fd0"
     },
     {
-      "path": "assets/skeleton.jpg",
-      "bytes": 392899,
-      "sha256": "f9f408b11ee1b77561ee1551a68682ac564490f246f7f8102f1297c9c7880585"
+      "path": "assets/skeleton.png",
+      "bytes": 4041274,
+      "sha256": "008a2708838e69ee1ea89e3166e67709082ea1c73e151267ea544c2169f9c83f"
     },
     {
       "path": "assets/skyline-thumb.jpg",

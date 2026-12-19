@@ -30,9 +30,11 @@ comparison and storyboard selection. The unrelated photorealistic avenue has
 been removed from this edition and its portable exports; the original source
 collection is untouched.
 
-The Frosted Core skeleton source is itself clipped at the side panels and lower
-legs. The reader shows the entire available source frame without further
-cropping; a complete original is needed to restore content beyond those edges.
+The supplied Frosted Core skeleton PNG is published unchanged at its native
+1500 × 1500 definition, preserving its alpha channel and complete frame. The old
+JPEG exposed background pixels that the PNG transparency masks out. Fit image
+and 100% now show the supplied transparent artwork without cropping or resampling.
+Its 480 × 480 preview uses lossless WebP encoding to retain transparency as well.
 
 The [composition guide](../../compositions.md#luna-moonlight--district-2137)
 connects the work to urban restyling, character continuity and selected-camera

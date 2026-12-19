@@ -304,8 +304,8 @@
       "kind": "image"
     },
     "skeleton": {
-      "src": "assets/skeleton.jpg",
-      "thumb": "assets/skeleton-thumb.jpg",
+      "src": "assets/skeleton.png",
+      "thumb": "assets/skeleton-thumb.webp",
       "title": "Frosted Core / internal structure",
       "category": "JBOT",
       "source": "ChatGPT JBOT-ONE Skeleton Frosted Core.png",
