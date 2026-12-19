@@ -234,6 +234,14 @@
       "sha256": "e2fc4edbbbe9544c0eba8434469ee44d7e5e88b680c529f5ccd5ef9205eaffd8"
     },
     {
+      "path": "assets/defender-dragon-alpha-color.png",
+      "kind": "image",
+      "provenance": "User-provided transparent dragon knight image",
+      "historicalStatus": "fiction",
+      "bytes": 720846,
+      "sha256": "274ab33e5800e7951f75fd1694b31c618066c7037a6218365ab5e2b584680e6b"
+    },
+    {
       "path": "assets/defender-dragon-awakened.webp",
       "kind": "image",
       "provenance": "User-provided generated collection",

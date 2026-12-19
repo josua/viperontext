@@ -290,6 +290,16 @@
     "bytes": 385347
   },
   {
+    "path": "assets/defender-dragon-alpha-color.png",
+    "source_composition": "citadels-of-the-storm",
+    "source_filename": "defender-dragon-alpha-color.png",
+    "source_sha256": "274ab33e5800e7951f75fd1694b31c618066c7037a6218365ab5e2b584680e6b",
+    "source_bytes": 720846,
+    "operation": "Unchanged user-provided transparent PNG copy",
+    "sha256": "274ab33e5800e7951f75fd1694b31c618066c7037a6218365ab5e2b584680e6b",
+    "bytes": 720846
+  },
+  {
     "path": "assets/defender-dragon-awakened.webp",
     "source_composition": "balthazar-gorgath",
     "source_filename": "defender-dragon-awakened.webp",

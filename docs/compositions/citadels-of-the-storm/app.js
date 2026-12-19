@@ -90,6 +90,7 @@
   let previousFocus = null;
   all('[data-enlarge]').forEach(button => button.addEventListener('click', () => {
     previousFocus = button;
+    dialog.classList.toggle('dragon-portrait-view', button.id === 'dragon-portrait' && select('#awaken-dragon').getAttribute('aria-pressed') === 'false');
     select('img', dialog).src = button.dataset.enlarge;
     select('img', dialog).alt = button.dataset.caption;
     select('#dialog-caption').textContent = button.dataset.caption;
