@@ -149,6 +149,10 @@ details code { font-family: var(--mono); font-size: .92em; color: #d8e6f4; }
 .composition-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--panel-deep); }
 .composition-preview { display: block; overflow: hidden; background: var(--panel); }
 .composition-preview img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: center 35%; }
+.composition-card.object-study-card { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+.object-study-card .composition-preview { display: grid; place-items: center; background: #e9eae5; }
+.object-study-card .composition-preview img { width: auto; max-width: 100%; height: auto; max-height: 390px; padding: 22px; aspect-ratio: auto; object-fit: contain; object-position: center; }
+@media (max-width: 760px) { .composition-card.object-study-card { grid-template-columns: 1fr; } }
 .composition-copy { padding: 28px; }
 .composition-copy h3 { margin: 0 0 14px; font-size: 25px; letter-spacing: -.6px; }
 .composition-copy p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.8; }

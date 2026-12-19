@@ -467,6 +467,22 @@
       ],
       "adaptation": "Complete right-profile task plus exactly one camera block and one pose block. Other views are separate requests using the other camera files.",
       "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/product-exploded-view.vipertext",
+      "sha256": "3f53efeeca2b7a2d8cc9a2566b84c302ae96210e3aa58d4736e0960f88a2b4bc",
+      "sources": [
+        {
+          "source": "videoprojector-exploded-three-quarter-front-left-view-untouched.png",
+          "sha256": "91d02abe3b4c8040df91b0404a7b499b2b0018b7ac3aaf04a2bbf686a091ed77"
+        }
+      ],
+      "source_nodes": [
+        1
+      ],
+      "review_date": "2026-12-19",
+      "adaptation": "Editorial adaptation of the embedded GPTImageEdit prompt into an exploded-view task, reference-identity plug-in and square-framing plug-in; clarifies intentional part separation and illustrative rather than verified internals.",
+      "status": "curated-instruction-text; no generation submitted"
     }
   ],
   "composition_editions": [
@@ -495,6 +511,19 @@
       ],
       "asset_provenance": "docs/compositions/luna-moonlight/asset-provenance.json",
       "generation_claim": "Existing artwork; linked prompts are reusable patterns, not exact generation logs."
+    },
+    {
+      "path": "docs/compositions/videoprojector-study/",
+      "source": "User-supplied videoprojector-set visualization collection",
+      "review_date": "2026-12-19",
+      "changes": [
+        "New industrial-design presentation with English interface and editorial text",
+        "Eight supplied reference views and three viewing surfaces",
+        "WebP delivery copies with alpha, without upscaling; three source PNGs retained unchanged",
+        "Recorded graph inspection and editorial instruction adaptation"
+      ],
+      "asset_provenance": "docs/compositions/videoprojector-study/asset-provenance.json",
+      "generation_claim": "Existing supplied images; embedded graph inspected without execution. Exploded interior is illustrative. Public task is an editorial adaptation."
     }
   ]
 }

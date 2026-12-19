@@ -1,9 +1,9 @@
 # Interactive compositions
 
-Two complete visual compositions from The Grid's desktop are available as
-static, interactive editions. They put the smaller ViperOnText examples in
-context: a persistent world, recognizable characters, complementary images,
-graphic variations and narrative sequences.
+Three static, interactive studies put the smaller ViperOnText examples in
+context: two narrative worlds from The Grid's desktop and a product visualization
+study from supplied image references. Explore character continuity, complementary
+views, graphic variations and visual sequencing.
 
 ## The Citadels of the Storm
 
@@ -57,6 +57,23 @@ watch the films, assemble a three-panel storyboard and try Signal Run.
 The story's AI systems and robots are fictional subjects. Browsing a dossier or
 playing the game does not connect to a real agent, model or external tool.
 
+## One object. Every angle.
+
+[Open the projector study](https://josua.github.io/viperontext/compositions/videoprojector-study/)
+or [inspect its source](compositions/videoprojector-study/readme.md).
+
+A light industrial-design presentation connects eight supplied reference views,
+a transparent exploded illustration, an eight-image contact sheet and the
+recorded ComfyUI capture. Switch views and viewing surfaces, enlarge images at
+native pixel size and follow the documented reference-to-image workflow.
+
+The graph embedded in the supplied output has 19 nodes and 25 links. Its direct
+prompt fixes object identity, camera and square framing. The
+[product exploded-view pattern](../examples/product-exploded-view.vipertext)
+reorganizes those constraints into reusable VIPERTEXT blocks; it is an editorial
+adaptation. The exploded interior is illustrative and does not establish a
+verified physical assembly or CAD model.
+
 ## Reuse and evidence
 
 The compositions contain existing artwork. The linked public prompts were
@@ -70,9 +87,9 @@ Video copies are compressed for the web, at up to 1280 × 720 without upscaling;
 the asset manifests record their original and published hashes. Original media
 files were retained outside this repository.
 
-Both pages work without accounts, API keys or model calls. Serve `docs/` over
+All three pages work without accounts, API keys or model calls. Serve `docs/` over
 HTTP for local use. Themes, reading progress and creative selections are stored
-in the browser. The editions retain portable HTML export and print controls;
+in the browser. The narrative editions retain portable HTML export and print controls;
 large private source archives and pre-rendered PDFs are replaced by repository
 source links and browser printing.
 

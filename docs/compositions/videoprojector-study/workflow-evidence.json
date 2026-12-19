@@ -1,0 +1,75 @@
+{
+  "source_collection": "videoprojector-set",
+  "source_filename": "videoprojector-exploded-three-quarter-front-left-view-untouched.png",
+  "source_sha256": "91d02abe3b4c8040df91b0404a7b499b2b0018b7ac3aaf04a2bbf686a091ed77",
+  "inspected_on": "2026-12-19",
+  "root_nodes": 19,
+  "links": 25,
+  "node_types": {
+    "GPTImageEdit": 1,
+    "LoadImage": 8,
+    "SaveImage": 1,
+    "PrimitiveInt": 1,
+    "ResizeImageMaskNode": 8
+  },
+  "shared_reference_longer_dimension": 1024,
+  "recorded_model_label": "gpt-image-2",
+  "recorded_output_size": "1024x1024",
+  "reference_loads": [
+    {
+      "node_id": 2,
+      "title": "Load Front View",
+      "recorded_filename": "videoprojector-front-view (2).png"
+    },
+    {
+      "node_id": 3,
+      "title": "Load Three-Quarter Front Right View",
+      "recorded_filename": "videoprojector-three-quarter-front-right-view (7).png"
+    },
+    {
+      "node_id": 4,
+      "title": "Load Back View",
+      "recorded_filename": "videoprojector-back-view.png"
+    },
+    {
+      "node_id": 5,
+      "title": "Load Three-Quarter Back Left View",
+      "recorded_filename": "videoprojector-three-quarter-back-left-view.png"
+    },
+    {
+      "node_id": 78,
+      "title": "Load Right Side View",
+      "recorded_filename": "videoprojector-right-side-view (5).png"
+    },
+    {
+      "node_id": 80,
+      "title": "Load Three-Quarter Back Right View",
+      "recorded_filename": "videoprojector-three-quarter-back-right-view.png"
+    },
+    {
+      "node_id": 82,
+      "title": "Load Left Side View",
+      "recorded_filename": "videoprojector-left-side-view (3).png"
+    },
+    {
+      "node_id": 84,
+      "title": "Load Three-Quarter Front Left View",
+      "recorded_filename": "videoprojector-three-quarter-front-left-view (3).png"
+    }
+  ],
+  "recorded_prompt_excerpts": [
+    "Generate an exploded view of a JMGO N1S Ultra video projector 4K, shown in the reference images, in three-quarter front left view",
+    "The object must be centered inside a square canvas.",
+    "Preserve proportions, materials, and colors exactly",
+    "Full projector must be visible",
+    "Camera must be orthographic"
+  ],
+  "association": "Capture and supplied reference set document the same object study. Recorded LoadImage filenames include ComfyUI duplicate suffixes; no per-input source pixel hashes were embedded.",
+  "limits": [
+    "Recorded graph inspected without execution; no model call was made.",
+    "The workflow saved a 1024 x 1024 image; the supplied transparent presentation is 2048 x 2048.",
+    "Exploded internals are an illustrative image reconstruction, not verified CAD or service documentation.",
+    "The supplied sheet is 4096 x 2048 with eight occupied 1024-pixel cells in four columns and two rows; its original filename and sidecar incorrectly say 4x4.",
+    "The public VIPERTEXT example is an editorial adaptation of recorded instructions, not the original graph prompt."
+  ]
+}

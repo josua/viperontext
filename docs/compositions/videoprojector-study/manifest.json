@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "id": "videoprojector-study-003",
+  "title": "One object. Every angle.",
+  "collection": "ViperOnText Object Studies",
+  "formats": {
+    "web": "index.html"
+  },
+  "views": [
+    {
+      "id": "front",
+      "label": "Front",
+      "position": 0,
+      "path": "assets/projector-front.webp"
+    },
+    {
+      "id": "front-right",
+      "label": "Front right",
+      "position": 45,
+      "path": "assets/projector-front-right.webp"
+    },
+    {
+      "id": "right",
+      "label": "Right",
+      "position": 90,
+      "path": "assets/projector-right.webp"
+    },
+    {
+      "id": "back-right",
+      "label": "Back right",
+      "position": 135,
+      "path": "assets/projector-back-right.webp"
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "position": 180,
+      "path": "assets/projector-back.webp"
+    },
+    {
+      "id": "back-left",
+      "label": "Back left",
+      "position": 225,
+      "path": "assets/projector-back-left.webp"
+    },
+    {
+      "id": "left",
+      "label": "Left",
+      "position": 270,
+      "path": "assets/projector-left.webp"
+    },
+    {
+      "id": "front-left",
+      "label": "Front left",
+      "position": 315,
+      "path": "assets/projector-front-left.webp"
+    }
+  ],
+  "sheet": {
+    "columns": 4,
+    "rows": 2,
+    "occupied_cells": 8,
+    "width": 4096,
+    "height": 2048
+  },
+  "media": [
+    {
+      "path": "assets/projector-front.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 126380,
+      "sha256": "2c793383de3cafc6333147e688c0252f556d02caa76b08324a94cb87460afa8b",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-front-right.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 200154,
+      "sha256": "9d340ae956c847d79e1e84e2c8678b7096c64c002be7137b8bf5a79db5121620",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-right.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 213476,
+      "sha256": "9008a812cefb94c6b5d8599a84a5b7ed6fdef9317d0114d8554309e2dfc2f8ea",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-back-right.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 206748,
+      "sha256": "8d7ad18da62ac4637c026917144b4b177268cf2621c931dc0c608bd972c30008",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-back.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 113284,
+      "sha256": "e25226fe9ec6bf8b15dcdd5c97fbb2eab5b5cf91ce4be360600b07b274867095",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-back-left.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 155960,
+      "sha256": "4f7d3049444e4210ba771f30225891e6d72dfb12e9ab1a99d790337a09926744",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-left.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 196332,
+      "sha256": "d35243f2441afc35de42c0c418377fa887029bd5f393139796908fa28b12e9a5",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-front-left.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 191138,
+      "sha256": "2ea5257931a86c1bc713ca32f4cc65add4db8b1e653ce549080f8abd24e1be28",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-exploded-preview.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 320460,
+      "sha256": "587be0759ebe9ce50be6429138ccf9979b08fe32eca3b384b1f4139bbe22c40a",
+      "width": 1600,
+      "height": 1600,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-contact-sheet-preview.webp",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 157036,
+      "sha256": "69699222c8c8c4acdfed49a4f8b6cf606501b2c9ee5080c6e4078b19e1f7e657",
+      "width": 2048,
+      "height": 1024,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-exploded.png",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 3575186,
+      "sha256": "789975ce6fb7ee081b92c9a24f4b03c0b30b5a6f1491487cc4db016ad0e337d2",
+      "width": 2048,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/projector-contact-sheet.png",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 3681277,
+      "sha256": "0043ed6a3ff7fd8a8b1b9273407620436be3c3fa3748d22436243342139787cf",
+      "width": 4096,
+      "height": 2048,
+      "has_alpha": true
+    },
+    {
+      "path": "assets/workflow-comfyui.png",
+      "kind": "image",
+      "provenance": "User-supplied object visualization study",
+      "bytes": 1443319,
+      "sha256": "c8b7c9dfeb893d4129eb85ab674cad897eaf04c5958fa9e1bb5d4cf59c773562",
+      "width": 2048,
+      "height": 1433,
+      "has_alpha": true
+    }
+  ]
+}

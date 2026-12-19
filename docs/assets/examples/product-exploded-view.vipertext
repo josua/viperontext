@@ -1,0 +1,84 @@
+vipertext: 0.2
+name: Product Exploded View
+type: task
+kind: object_visualization
+state: locked
+
+task: illustrate the referenced product as a complete exploded assembly in three-quarter front left view.
+
+viperon:
+  object:
+    identity: preserve the design established by the supplied reference views
+    proportions: preserve the housing, lens and support proportions
+    materials: preserve the reference colors, surface finish and material language
+  assembly:
+    presentation: controlled exploded arrangement with readable separation
+    orientation: retain a coherent common orientation for related parts
+    completeness: keep the complete assembly and every illustrated part inside the canvas
+  camera:
+    view: three-quarter front left
+    projection: orthographic visual treatment without perspective exaggeration
+
+rules:
+  use complementary reference views to resolve visible external design details.
+  preserve straight edges and mechanically plausible connections.
+  separate parts intentionally without bending, melting, fusing or duplicating them.
+  retain a clear relationship between the enclosure, optical axis and support.
+  treat hidden internal construction as an illustration rather than verified geometry.
+  combine this task with the identity and square-framing blocks below.
+
+validate:
+  compare silhouette, proportions and materials with the accepted references.
+  confirm that the exploded arrangement remains readable and fully in frame.
+  do not infer a verified parts list, CAD model or service procedure from the image.
+
+vipertext: 0.2
+name: Product Reference Identity
+type: plug-in
+kind: identity_control
+state: locked
+
+applies to:
+  the current product image task
+
+viperon:
+  reference authority:
+    purpose: object identity, proportions, materials and visible design details
+    camera: use the task's selected view rather than copying one reference angle
+  continuity:
+    subject: the same supplied product
+    surface language: preserve ventilation, lens placement and support silhouette
+
+never:
+  redesign the enclosure or replace the product with a similar model.
+  add hands, characters, scenery or decorative accessories.
+
+vipertext: 0.2
+name: Product Square Canvas
+type: plug-in
+kind: framing_control
+state: locked
+
+applies to:
+  the current isolated product visualization
+
+viperon:
+  canvas:
+    aspect ratio: 1:1
+    framing: complete centered assembly with balanced margins
+  background:
+    kind: uniform neutral studio background
+    color: "#141414"
+  lighting:
+    intent: soft studio light that preserves readable surfaces
+
+rules:
+  keep the square canvas independent of the subject's orientation.
+  use consistent reference scale and preserve room for separated parts.
+  keep all parts within the frame without excessive empty poster space.
+  add no ground shadow, background scenery, watermark or annotation text.
+  prepare a transparent delivery copy as a separate step when needed.
+
+validate:
+  the output remains square and every illustrated part is visible.
+  the product identity remains consistent with the accepted references.

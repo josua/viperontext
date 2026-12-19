@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-surface="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A projector object study: eight reference views, a transparent exploded illustration, an asset sheet and the recorded ComfyUI workflow.">
+  <meta name="theme-color" content="#f3f2ed">
+  <title>One object. Every angle. · ViperOnText Object Studies</title>
+  <link rel="canonical" href="https://josua.github.io/viperontext/compositions/videoprojector-study/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/project-icon.svg">
+  <link rel="stylesheet" href="styles.css?v=ae91377f2ce8">
+  <script src="app.js?v=d3e9ae03377b" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#object">Skip to the object study</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="../../#compositions"><span class="brand-symbol" aria-hidden="true">V/</span><span>ViperOnText<small>Object studies</small></span></a>
+    <nav aria-label="Study sections"><a href="#object">The object</a><a href="#exploded">The exploded view</a><a href="#workflow">The workflow</a></nav>
+    <button class="text-button theme-button" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero shell" id="object" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Visual field notes / No. 003</p>
+        <h1 id="page-title">One object.<br><em>Every angle.</em></h1>
+        <p class="hero-intro">A projector, explored through eight reference images. Follow its silhouette around the object, unfold the assembly, then see the instructions behind the image.</p>
+        <div class="hero-links"><a class="primary-link" href="#exploded">Unfold the object <span aria-hidden="true">↘</span></a><a class="plain-link" href="#workflow">Read the process ↗</a></div>
+        <div class="study-note"><span class="mini-label">The subject</span><p>A supplied JMGO projector visualization set. A study in viewpoint, framing and visual continuity.</p></div>
+        <div class="orientation" aria-hidden="true"><div class="orientation-dial"><span></span></div><div><span class="mini-label">Selected reference</span><strong id="orientation-label">Front left</strong><span>Eight images. One design.</span></div></div>
+      </div>
+
+      <div class="object-workbench">
+        <div class="stage-heading"><span class="mini-label">Reference / <span id="view-counter">08 of 08</span></span><a id="reference-download" href="assets/projector-front-left.webp" download>Save view ↓</a></div>
+        <div class="image-stage object-stage">
+          <span class="stage-corner top-left" aria-hidden="true"></span><span class="stage-corner bottom-right" aria-hidden="true"></span>
+          <button class="image-trigger" id="reference-inspect" type="button" data-inspect data-src="assets/projector-front-left.webp" data-caption="Reference 08 / Front left — supplied projector view" data-width="2048" data-height="2048" aria-label="Enlarge the selected projector reference">
+            <img id="reference-image" src="assets/projector-front-left.webp" alt="Projector in three-quarter front left view, with a square housing, lens and swivel stand" width="2048" height="2048" fetchpriority="high">
+            <span class="inspect-hint">Inspect image <span aria-hidden="true">↗</span></span>
+          </button>
+          <div class="stage-caption"><span id="reference-label" aria-live="polite">Front left</span><span>2,048 × 2,048 / alpha</span></div>
+        </div>
+        <div class="view-controls"><button type="button" class="arrow-button" id="previous-view" aria-label="Previous reference view">←</button><span>Choose a reference angle</span><button type="button" class="arrow-button" id="next-view" aria-label="Next reference view">→</button></div>
+        <div class="view-selector" role="group" aria-label="Select a projector reference view" aria-describedby="view-keyboard-hint">
+          <button type="button" data-view="front" data-source="assets/projector-front.webp" data-label="Front" data-position="0" aria-pressed="false"><span>01</span>Front</button>
+          <button type="button" data-view="front-right" data-source="assets/projector-front-right.webp" data-label="Front right" data-position="45" aria-pressed="false"><span>02</span>Front right</button>
+          <button type="button" data-view="right" data-source="assets/projector-right.webp" data-label="Right" data-position="90" aria-pressed="false"><span>03</span>Right</button>
+          <button type="button" data-view="back-right" data-source="assets/projector-back-right.webp" data-label="Back right" data-position="135" aria-pressed="false"><span>04</span>Back right</button>
+          <button type="button" data-view="back" data-source="assets/projector-back.webp" data-label="Back" data-position="180" aria-pressed="false"><span>05</span>Back</button>
+          <button type="button" data-view="back-left" data-source="assets/projector-back-left.webp" data-label="Back left" data-position="225" aria-pressed="false"><span>06</span>Back left</button>
+          <button type="button" data-view="left" data-source="assets/projector-left.webp" data-label="Left" data-position="270" aria-pressed="false"><span>07</span>Left</button>
+          <button type="button" data-view="front-left" data-source="assets/projector-front-left.webp" data-label="Front left" data-position="315" aria-pressed="true"><span>08</span>Front left</button>
+        </div>
+        <p class="keyboard-hint" id="view-keyboard-hint">Use the arrow keys to browse the eight supplied images.</p>
+        <div class="surface-toolbar"><span class="mini-label">Viewing surface</span><div role="group" aria-label="Choose an image background"><button type="button" data-surface="paper" aria-pressed="true">Paper</button><button type="button" data-surface="graphite" aria-pressed="false">Graphite</button><button type="button" data-surface="grid" aria-pressed="false">Grid</button></div></div>
+      </div>
+    </section>
+
+    <dl class="study-facts shell" aria-label="Study inventory">
+      <div><dt>Reference views</dt><dd>08<span>Front, back, sides &amp; three-quarter</span></dd></div>
+      <div><dt>Reference canvas</dt><dd>1:1<span>2,048 × 2,048 pixels</span></dd></div>
+      <div><dt>Contact sheet</dt><dd>4 × 2<span>Eight views, one transparent sheet</span></dd></div>
+      <div><dt>Recorded workflow</dt><dd>19<span>Nodes connected in ComfyUI</span></dd></div>
+    </dl>
+
+    <section class="exploded-section shell section-space" id="exploded" aria-labelledby="exploded-title">
+      <div class="section-copy"><p class="eyebrow">01 / From silhouette to structure</p><h2 id="exploded-title">An object,<br>unfolded.</h2><p>The housing lifts away. The lens elements separate. The stand and base become a sequence of parts.</p><p>The exploded illustration keeps the projector recognizable while making its construction visually readable.</p>
+        <ol class="landmark-list"><li><span>01</span><div><strong>Outer enclosure</strong><p>The perforated shell establishes the volume and surface language.</p></div></li><li><span>02</span><div><strong>Optical assembly</strong><p>The separated lens elements give the illustration a clear focal axis.</p></div></li><li><span>03</span><div><strong>Base &amp; support</strong><p>The lower structure anchors the arrangement and retains the stand’s silhouette.</p></div></li></ol>
+        <p class="context-note">An illustrative reconstruction from image references. The internal arrangement is generated, rather than verified CAD or service documentation.</p>
+      </div>
+      <figure class="exploded-figure"><div class="image-stage exploded-stage"><span class="figure-index" aria-hidden="true">FIG. 01</span><button class="image-trigger" type="button" data-inspect data-src="assets/projector-exploded.png" data-caption="Exploded illustration / Three-quarter front left — supplied transparent presentation" data-width="2048" data-height="2048" aria-label="Enlarge the exploded projector illustration"><img src="assets/projector-exploded-preview.webp" alt="Exploded projector illustration with the enclosure, lens assembly, electronics and support separated" width="1600" height="1600" loading="lazy"><span class="inspect-hint">Inspect the exploded view ↗</span></button></div><figcaption><span>Three-quarter front left / Transparent presentation</span><a href="assets/projector-exploded.png" download>Download original PNG ↓</a></figcaption></figure>
+    </section>
+
+    <section class="sheet-section shell section-space" id="contact-sheet" aria-labelledby="sheet-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / A common visual language</p><h2 id="sheet-title">The whole set,<br>together.</h2></div><p>A single sheet makes differences easier to spot. Compare scale, materials, lens position, ventilation and the way the stand meets the body.</p></div>
+      <figure><div class="image-stage sheet-stage"><button class="image-trigger" type="button" data-inspect data-src="assets/projector-contact-sheet.png" data-caption="Projector contact sheet / Eight supplied views in four columns and two rows" data-width="4096" data-height="2048" aria-label="Enlarge the projector contact sheet"><img src="assets/projector-contact-sheet-preview.webp" alt="Eight projector reference images arranged in four columns and two rows on a transparent sheet" width="2048" height="1024" loading="lazy"><span class="inspect-hint">Read the sheet at full size ↗</span></button></div><figcaption><span>4 columns × 2 rows / 4,096 × 2,048 pixels</span><a href="assets/projector-contact-sheet.png" download>Download original PNG ↓</a></figcaption></figure>
+    </section>
+
+    <section class="workflow-section section-space" id="workflow" aria-labelledby="workflow-title"><div class="shell">
+      <div class="section-heading"><div><p class="eyebrow">03 / Behind the image</p><h2 id="workflow-title">Eight references.<br>One clear instruction.</h2></div><p>The recorded ComfyUI graph connects eight loaded views to an image-edit node. A shared resize value prepares the references; the prompt fixes identity, viewpoint and framing.</p></div>
+      <ol class="process-line"><li><span>01</span><strong>Gather the views</strong><p>Eight image inputs describe the same object from complementary directions.</p></li><li><span>02</span><strong>Set a common size</strong><p>One linked value sets the longer reference dimension to 1,024 pixels.</p></li><li><span>03</span><strong>Lock the intent</strong><p>Request the exploded view while preserving proportions, materials and square framing.</p></li><li><span>04</span><strong>Save &amp; prepare</strong><p>The graph saves a 1,024-square image. The supplied transparent presentation is 2,048-square.</p></li></ol>
+      <figure class="workflow-figure"><button class="image-trigger" type="button" data-inspect data-src="assets/workflow-comfyui.png" data-caption="Recorded ComfyUI workflow / Eight image loads, eight resizes, one shared integer, one image-edit node and one save node" data-width="2048" data-height="1433" aria-label="Enlarge the ComfyUI workflow capture"><img src="assets/workflow-comfyui.png" alt="ComfyUI capture showing eight projector references connected through resize nodes to an image-edit prompt and an exploded-view output" width="2048" height="1433" loading="lazy"><span class="inspect-hint">Inspect the nodes at 100% ↗</span></button><figcaption><span>19 nodes / 25 links / Recorded graph inspected without running it</span><a href="assets/workflow-comfyui.png" download>Download capture PNG ↓</a></figcaption></figure>
+      <div class="instruction-grid">
+        <details open><summary><span class="mini-label">The recorded prompt</span>Read the constraints</summary><p>The saved prompt makes the requested camera, object identity and canvas explicit.</p><blockquote>“The object must be centered inside a square canvas.”</blockquote><ul><li>Three-quarter front left view.</li><li>Preserve proportions, materials and colors.</li><li>Keep the complete object in the frame.</li><li>Use an orthographic camera without perspective exaggeration.</li></ul><p class="small-text">These are recorded instructions, not a guarantee of exact reconstruction.</p></details>
+        <details open><summary><span class="mini-label">A reusable ViperOnText pattern</span>Separate the task from its rules</summary><p>This graph uses a direct text prompt. The reusable VIPERTEXT version reorganizes its constraints into a task, an identity block and a framing block.</p><pre><code>vipertext: 0.2
+name: Product Exploded View
+type: task
+state: locked
+
+task: illustrate the referenced object
+  as a complete exploded assembly.
+
+viperon:
+  object:
+    identity: preserve reference design
+  camera:
+    view: three-quarter front left
+  canvas:
+    aspect ratio: 1:1</code></pre><a class="plain-link" href="../../assets/examples/product-exploded-view.vipertext" download>Download the complete pattern ↗</a></details>
+      </div>
+      <div class="evidence-line"><p>Image references, generated illustration and workflow capture from the supplied projector set. The study presents recorded images; it does not generate a model or execute the graph.</p><a href="workflow-evidence.json">Workflow evidence ↗</a><a href="asset-provenance.json">Asset provenance ↗</a></div>
+    </div></section>
+
+    <section class="closing shell"><p class="eyebrow">A small object. A repeatable method.</p><h2>Describe what changes.<br><em>Keep what matters.</em></h2><div class="closing-links"><a class="primary-link" href="../../#compositions">Explore the other studies ↗</a><button type="button" class="plain-link" id="print-study">Print this study ↓</button></div></section>
+  </main>
+  <footer class="site-footer shell"><a href="../../">ViperOnText / Object Studies</a><p>Supplied visualization set · JMGO marks belong to their owners.<br>Editorial and media: CC BY 4.0 · Reusable page code: MIT.</p><a href="https://github.com/josua/viperontext/blob/main/license.md">License &amp; source ↗</a></footer>
+
+  <dialog id="image-dialog" aria-labelledby="dialog-caption"><div class="dialog-toolbar"><button type="button" id="capture-zoom" aria-pressed="false">Read at 100%</button><a id="dialog-download" download>Download image ↓</a><button type="button" id="close-image" aria-label="Close image">Close ×</button></div><div class="image-stage inspector-frame" id="inspector-frame" tabindex="0" aria-label="Image viewing area"><img id="dialog-image" alt=""></div><p id="dialog-caption"></p></dialog>
+  <noscript><p class="noscript-note shell">The supplied images and workflow remain readable. Enable JavaScript to switch reference views and open the image inspector.</p></noscript>
+</body>
+</html>

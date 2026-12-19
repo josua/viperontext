@@ -71,6 +71,8 @@ EXAMPLES = {
     },
 }
 
+EXTRA_DOWNLOADS = ("product-exploded-view.vipertext",)
+
 
 def render_code(text):
     rendered = []
@@ -142,10 +144,10 @@ def main():
         page, "example-data", '<script type="application/json" id="example-data">'
         + encoded + "</script>"
     )
-    for metadata in EXAMPLES.values():
-        target = ROOT / "docs/assets/examples" / metadata["file"]
+    for filename in [metadata["file"] for metadata in EXAMPLES.values()] + list(EXTRA_DOWNLOADS):
+        target = ROOT / "docs/assets/examples" / filename
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes((ROOT / "examples" / metadata["file"]).read_bytes())
+        target.write_bytes((ROOT / "examples" / filename).read_bytes())
     for asset in ("site.css", "site.js"):
         version = hashlib.sha256((ROOT / "docs/assets" / asset).read_bytes()).hexdigest()[:12]
         page = re.sub(

@@ -104,10 +104,10 @@ The earlier [panel cleanup](examples/panel-typography-cleanup.vipertext),
 [material targets](examples/material-targets-resolved.txt) remain available
 for more specialized asset work.
 
-## Explore two complete visual compositions
+## Explore complete visual studies
 
-These interactive editions bring together existing artwork, character references,
-short films and small creative tools from The Grid's desktop:
+Explore two narrative worlds from The Grid's desktop and an object study built
+from supplied image references:
 
 - **[The Citadels of the Storm](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/)**:
   Balthazar Gorgath, castle and village continuity, storm and fire variations,
@@ -115,11 +115,14 @@ short films and small creative tools from The Grid's desktop:
 - **[Luna Moonlight — District 2137](https://josua.github.io/viperontext/compositions/luna-moonlight/)**:
   an illustrated story, character dossiers, a searchable comparison gallery,
   cinematics, a three-panel storyboard editor and a signal-routing game.
+- **[One object. Every angle.](https://josua.github.io/viperontext/compositions/videoprojector-study/)**:
+  an industrial-design presentation with eight projector views, a transparent
+  exploded illustration, a contact sheet and the recorded ComfyUI workflow.
 
 The [composition guide](docs/compositions.md) connects these visual studies to
 the relevant ViperOnText examples. The public prompts are reusable instruction
 patterns; they are not presented as the exact prompts behind every historical
-image. Both editions run as static pages, with English interface and editorial
+image. All studies run as static pages, with English interface and editorial
 text. Existing text inside artwork and recorded dialogue retain their original
 language. No API key or model call is needed to explore them.
 
