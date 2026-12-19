@@ -189,3 +189,5 @@ body.josua{padding:0;color-scheme:dark}body.josua[data-theme=light]{color-scheme
 
 .viperontext-example{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding:12px 24px;background:#0c1524;color:#bdcce1;font:12px/1.6 system-ui,sans-serif;border-bottom:1px solid #3b506b}.viperontext-example a{color:#8fb6e9;text-decoration:underline;text-underline-offset:3px}.viperontext-example>a:first-child{color:#ffae68;font-weight:700}@media print{.viperontext-example{display:none}}
 @media screen and (max-width:460px){body #main,body.josua main{width:calc(100% - 24px);max-width:100%;column-width:auto;column-count:1;margin:16px auto}body #main>*,body.josua main>*{min-width:0;max-width:100%;overflow-wrap:anywhere}}
+#dragon-portrait{overflow:hidden;background:#000}
+#dragon-art[src$="/defender-dragon.webp"]{transform:translate(-5%,8%) scale(1.2)}
