@@ -1750,5 +1750,61 @@
     "height": 666,
     "copyright": "© Philippe Jos / Retromatics",
     "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-knight-textured-view.webp",
+    "source_collection": "retromatics-character-presets/sys-screen-shots",
+    "source_filename": "Screenshot 2026-08-11 195235.png",
+    "source_sha256": "f23fb3a8c1bfdebb1b9b7d4ac8314e475e522fe0dd4d4b00f781c41f956bb566",
+    "source_bytes": 1999428,
+    "operation": "Lossless WebP delivery copy; identical pixels and dimensions; embedded metadata omitted",
+    "sha256": "cc4c9e04f7ee2d17a2741b8954502f916501c8fa00e26a24caff309b98a40ec6",
+    "bytes": 1051856,
+    "width": 1595,
+    "height": 1670,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-knight-textured-view-preview.webp",
+    "source_collection": "retromatics-character-presets/sys-screen-shots",
+    "source_filename": "Screenshot 2026-08-11 195235.png",
+    "source_sha256": "f23fb3a8c1bfdebb1b9b7d4ac8314e475e522fe0dd4d4b00f781c41f956bb566",
+    "source_bytes": 1999428,
+    "operation": "WebP preview; quality 92; maximum 1280 x 1280 without upscaling; embedded metadata omitted",
+    "sha256": "f4ebf4ce77ca388d831924c2b89d2549acf4355652d00c5d111dbff6065d7f40",
+    "bytes": 199472,
+    "width": 1223,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-knight-mesh-view.webp",
+    "source_collection": "retromatics-character-presets/sys-screen-shots",
+    "source_filename": "Screenshot 2026-08-11 195401.png",
+    "source_sha256": "99e2b1e4fda8a7f93ebd6e2064d6c2f9c15c5951840f630073d7eafbf29918ba",
+    "source_bytes": 2861403,
+    "operation": "Lossless WebP delivery copy; identical pixels and dimensions; embedded metadata omitted",
+    "sha256": "8553b5f168218033913ffc01b487c50b88f6b64a3eb549ccc0fa5157702329e6",
+    "bytes": 1471388,
+    "width": 1226,
+    "height": 1588,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-knight-mesh-view-preview.webp",
+    "source_collection": "retromatics-character-presets/sys-screen-shots",
+    "source_filename": "Screenshot 2026-08-11 195401.png",
+    "source_sha256": "99e2b1e4fda8a7f93ebd6e2064d6c2f9c15c5951840f630073d7eafbf29918ba",
+    "source_bytes": 2861403,
+    "operation": "WebP preview; quality 92; maximum 1280 x 1280 without upscaling; embedded metadata omitted",
+    "sha256": "005591d0dbc75639cf025d7a3f17d8b2d2d3c6878087f557ec38016ce91553d2",
+    "bytes": 367584,
+    "width": 988,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   }
 ]

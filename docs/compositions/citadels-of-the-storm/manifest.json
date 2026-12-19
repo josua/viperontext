@@ -1454,6 +1454,54 @@
       "height": 666,
       "copyright": "© Philippe Jos / Retromatics",
       "license": "All rights reserved"
+    },
+    {
+      "path": "assets/kinematics-knight-textured-view.webp",
+      "kind": "image",
+      "provenance": "User-provided chibi knight viewport capture",
+      "historicalStatus": "recorded-workflow",
+      "bytes": 1051856,
+      "sha256": "cc4c9e04f7ee2d17a2741b8954502f916501c8fa00e26a24caff309b98a40ec6",
+      "width": 1595,
+      "height": 1670,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
+    },
+    {
+      "path": "assets/kinematics-knight-textured-view-preview.webp",
+      "kind": "image",
+      "provenance": "User-provided chibi knight viewport capture",
+      "historicalStatus": "recorded-workflow",
+      "bytes": 199472,
+      "sha256": "f4ebf4ce77ca388d831924c2b89d2549acf4355652d00c5d111dbff6065d7f40",
+      "width": 1223,
+      "height": 1280,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
+    },
+    {
+      "path": "assets/kinematics-knight-mesh-view.webp",
+      "kind": "image",
+      "provenance": "User-provided chibi knight viewport capture",
+      "historicalStatus": "recorded-workflow",
+      "bytes": 1471388,
+      "sha256": "8553b5f168218033913ffc01b487c50b88f6b64a3eb549ccc0fa5157702329e6",
+      "width": 1226,
+      "height": 1588,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
+    },
+    {
+      "path": "assets/kinematics-knight-mesh-view-preview.webp",
+      "kind": "image",
+      "provenance": "User-provided chibi knight viewport capture",
+      "historicalStatus": "recorded-workflow",
+      "bytes": 367584,
+      "sha256": "005591d0dbc75639cf025d7a3f17d8b2d2d3c6878087f557ec38016ce91553d2",
+      "width": 988,
+      "height": 1280,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     }
   ],
   "missions": [

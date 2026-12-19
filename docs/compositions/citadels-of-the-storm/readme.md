@@ -47,8 +47,9 @@ The [storm landscapes](https://josua.github.io/viperontext/compositions/citadels
 bring together all seven supplied views from TheFourSeasonsGamer's dota collection.
 Each study is open by default and offers a 3840 × 2143 WebP for native-size
 inspection and download. The first four reuse the existing reduced JPEGs as
-previews; the last three use lightweight WebP previews. The two landscape links
-above this archive also open the full-size images. Source JPEGs remain unchanged
+previews; the last three use lightweight WebP previews. The earlier pair of
+thumbnail cards has been removed; the same landscapes remain in this archive.
+Source JPEGs remain unchanged
 outside the repository, and embedded metadata is omitted from the new web copies.
 The image archives and their downloads are included in portable HTML exports.
 
@@ -62,6 +63,14 @@ the supplied lettering and branding. These are illustrated presentation boards;
 the page does not distribute the advertised 3D asset packages. All three groups
 start open and are included in portable exports with the image copyright notice.
 
+Two supplied chibi-knight viewport captures extend this collection with a shaded
+character view and a dense mesh overlay. Both panels start open and offer
+native-size inspection and download. Their lossless WebP delivery copies preserve
+the source pixels and dimensions (1595 × 1670 and 1226 × 1588), omit embedded
+metadata, and use separate previews limited to 1280 × 1280. The source PNGs remain
+unchanged outside the repository. These are recorded images of the character;
+the page does not distribute a model file with them.
+
 The [timber-fort studies](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#timber-fort-studies)
 extend the construction chapter with seven supplied images: two line studies,
 one material study, two monochrome treatments and two snow-and-storm scenes.
@@ -69,6 +78,8 @@ Each study starts open and offers native-size inspection and download. The
 dimension labels and grids remain artwork annotations; they are not extracted
 measurements of verified geometry. Source filenames are recorded in the
 provenance inventory without distributing their embedded workflow metadata.
+The two final storm-and-snow studies are ordered with the GPT 00103 view first
+and the Grok 00094 view second, with their visible numbering and captions updated.
 
 The [cottage studies](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#cottage-studies)
 add six views of a planted-roof house and its garden, moving through monochrome,
