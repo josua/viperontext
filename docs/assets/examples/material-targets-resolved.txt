@@ -1,0 +1,5 @@
+Apply lightly brushed cool silver-grey titanium to the panel and external frame only.
+Apply dark charcoal-grey gunmetal to the buttons and knobs only.
+Preserve the geometry of every target and preserve all non-target materials.
+Keep the two materials visually distinct.
+Do not print material identifiers or material names on the image.

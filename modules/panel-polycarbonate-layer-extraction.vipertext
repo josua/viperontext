@@ -1,0 +1,131 @@
+vipertext: 0.2
+name: Panel Polycarbonate Layer Extraction
+type: task
+kind: extraction
+state: locked
+
+task: [TASK]
+option: [OPTION]
+
+viperon:
+  objects:
+    front panel:
+      role: target layer
+      material: frosted polycarbonate
+      state: extract
+
+    internal content:
+      role: underlying object group
+      state: remove
+
+    preserved controls:
+      role: selected physical controls
+      state: keep
+
+  output:
+    kind: Photoshop overlay source
+
+    frame:
+      crop: no
+
+    subject:
+      visibility: complete
+      placement: center
+
+    background:
+      mode: opaque white placeholder
+      color: #FFFFFF
+
+    alpha:
+      generated: no
+      actual transparency: no
+
+    photoshop:
+      transparent-ready: yes
+      intended processing: opacity, blend mode, Blend If or masking.
+
+subtasks:
+  isolate the transparent structural material.
+  identify and remove all underlying objects.
+  remove transmitted colors and lighting contamination.
+  remove reflections caused only by removed objects.
+  reconstruct material hidden behind removed objects.
+  infer plausible thickness, bevels, ribs and depth.
+  restore continuous material relief.
+  preserve transparency cues, refraction and surface continuity.
+  preserve original panel identity and proportions.
+  output one reusable Photoshop overlay source.
+
+source:
+  use the original panel structure.
+  preserve outer dimensions and structural proportions.
+  preserve original frontal organization.
+  preserve recognizable panel identity.
+
+keep:
+  external frame,
+  internal support frame,
+  screws,
+  joints,
+  panel ribs,
+  explicitly preserved controls,
+  existing thin structural edge lines.
+
+remove:
+  typography,
+  internal machinery,
+  screens,
+  fans,
+  circuit boards,
+  decorative content,
+  labels not explicitly preserved,
+  colors transmitted from removed objects,
+  reflections caused only by removed objects,
+  lighting contamination caused by removed objects.
+
+openings:
+  preserve original shapes and alignment.
+  keep every requested opening empty.
+  expose exact pure white #FFFFFF.
+
+material:
+  preserve a frosted transparent polycarbonate appearance.
+  preserve plausible material thickness and controlled refraction.
+  preserve visible internal edges and continuous reconstructed relief.
+  remain readable on bright and dark backgrounds.
+  remove color contamination from deleted objects.
+  do not become flat opaque plastic.
+
+geometry:
+  preserve the requested view.
+  preserve symmetry, alignment and opening dimensions.
+  preserve concentric forms.
+  do not deform the panel.
+
+lighting:
+  use soft, neutral and even lighting.
+  reveal material depth.
+  create no cast shadow or background contamination.
+  inherit no lighting from removed objects.
+
+never:
+  remaining underlying objects,
+  underlying color pollution,
+  inherited reflections from removed objects,
+  inherited lighting from removed objects,
+  invented unrelated controls,
+  altered outer proportions,
+  altered opening alignment,
+  flat opaque plastic appearance,
+  checkerboard transparency,
+  claimed generated alpha.
+
+validate:
+  requested openings use exact pure white #FFFFFF.
+  preserved elements remain intact.
+  no unwanted internal content remains.
+  no underlying color or reflection contamination remains.
+  hidden material areas are reconstructed continuously.
+  frame geometry remains symmetrical.
+  material depth remains believable.
+  alpha remains absent.

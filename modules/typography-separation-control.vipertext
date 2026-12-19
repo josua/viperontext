@@ -1,0 +1,192 @@
+vipertext: 0.2
+name: Typography Separation Control
+type: module
+  - task
+  - plug-in
+kind: separation
+state: locked
+
+task: [TASK]
+textures: [TEXTURES]
+option: [OPTION]
+
+scope:
+  remove: typography only
+  reconstruct: complete panel
+  retexture: [TEXTURES] targets only
+  preserve: all physical components
+
+intent:
+  remove every visible typographic mark from the complete panel.
+  preserve every physical component and non-text graphic.
+  reconstruct the complete panel without typography.
+  apply requested textures only to named targets.
+  output one complete textless panel.
+
+order:
+  preserve the physical component map.
+  remove every typographic mark.
+  reconstruct text-free label surfaces.
+  retexture named targets only.
+  validate the final panel.
+
+priority:
+  physical component preservation over text removal.
+  text removal over source surface appearance.
+  material styling after text removal.
+
+classification:
+  typography:
+    letters,
+    words,
+    numbers,
+    units,
+    abbreviations,
+    titles,
+    labels,
+    captions,
+    serial markings,
+    meter values,
+    scale numbers,
+    screen text,
+    button text,
+    control text,
+    engraved text,
+    embossed text,
+    illuminated text,
+    text logos,
+    pseudo-text.
+
+  physical components:
+    panel,
+    frame,
+    plates,
+    bezels,
+    buttons,
+    knobs,
+    encoders,
+    sliders,
+    faders,
+    switches,
+    interrupters,
+    levers,
+    connectors,
+    sockets,
+    ports,
+    screens,
+    analog meters,
+    LEDs,
+    screws,
+    bolts,
+    cables,
+    handles,
+    vents,
+    grilles,
+    openings.
+
+  non-text graphics:
+    icons,
+    symbols,
+    arrows,
+    diagrams,
+    waveforms,
+    graphs,
+    graduation ticks,
+    meter needles,
+    meter arcs,
+    panel lines,
+    borders,
+    separators.
+
+rules:
+  source panel defines the immutable component map.
+  typography is removable surface content, never component identity.
+  physical components are never typography.
+  erase every readable or unreadable typographic glyph.
+  restore every former label area with its surrounding material and no typography.
+  never regenerate, correct, translate or approximate source text.
+  preserve component type, count, shape, size, position and function.
+  preserve all non-text graphics.
+  reconstruct surfaces and relief hidden by removed typography.
+  apply [TEXTURES] only to named targets.
+  preserve all non-target materials and colors.
+  do not simplify, empty or redesign the panel.
+
+surface recovery:
+  rebuild only surfaces previously occupied by typography.
+  match or replace material according to [TEXTURES].
+  preserve continuity, grain, transparency, roughness, reflections and depth.
+  remove text-shaped color, light, shadow, glow, reflection and refraction traces.
+  keep former label areas text-free and reconstructed with their surrounding material.
+
+screens:
+  preserve screen hardware, bezel, background and non-text graphics.
+  remove all letters, words, numbers and units.
+  restore removed text areas with the existing screen background and non-text graphics.
+  never generate replacement text.
+  never remove or empty the screen hardware.
+
+meters:
+  preserve body, bezel, glass, illuminated face, face color, needle, arc and non-text ticks.
+  remove every letter, word, number, unit and scale value.
+  reconstruct only the areas formerly occupied by glyphs.
+  never blank, whiten, empty or replace the meter face.
+
+controls:
+  preserve every button, knob, encoder, slider, fader, switch and lever.
+  remove only printed, engraved, embossed or illuminated captions.
+  preserve icons unless explicitly targeted.
+  allow material changes only when targeted by [TEXTURES].
+
+behavior:
+  as task:
+    remove all typography.
+    reconstruct and retexture the complete panel.
+    preserve every physical component.
+    output one cleaned panel.
+
+  as plug-in:
+    remove typography required by the current task.
+    preserve current task output and intent.
+
+output:
+  as task:
+    one complete cleaned and retextured panel.
+    no separate typography layer.
+
+  as plug-in:
+    follow current task output.
+
+never:
+  remaining typography,
+  regenerated typography,
+  readable text,
+  unreadable pseudo-text,
+  gibberish,
+  ghost letters,
+  blurred text,
+  replacement labels,
+  removed physical components,
+  moved or resized components,
+  changed component count,
+  blank controls,
+  empty modules,
+  simplified layout,
+  changed non-target materials,
+  blank meter windows,
+  empty meter faces,
+  white meter faces,
+  meters replaced by screens,
+  separate typography layer.
+
+validate:
+  no readable typography remains.
+  no pseudo-text remains.
+  former label areas are text-free and reconstructed.
+  every physical component remains.
+  component count and placement are unchanged.
+  analog meters remain complete.
+  screens remain physically complete.
+  requested textures affect only named targets.
+  non-text graphics remain intact.
+  the complete panel is reconstructed.

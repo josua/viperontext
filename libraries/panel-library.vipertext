@@ -1,0 +1,144 @@
+vipertext: 0.2
+name: Panel Library
+type: data
+kind: list
+state: auto
+
+entries:
+  auto: detect and preserve the source panel family
+
+  analog: analog processor with patching, meters, knobs, switches and cables
+
+  rack: stacked rack-mounted audio or technical modules
+
+  modular: panel assembled from separate functional plates
+
+  mixer: mixing console with channels, faders, buses and meters
+
+  mastering: mastering console with meters, equalizers, dynamics and monitoring
+
+  equalizer: frequency processor with bands, sliders and spectrum displays
+
+  synth: synthesizer with oscillators, filters, envelopes and modulation
+
+  sequencer: step sequencer with tracks, timing, patterns and pads
+
+  sampler: sampling workstation with pads, waveforms and transport controls
+
+  drum: drum machine with trigger pads and rhythm sequencing
+
+  dj: performance deck with jog wheel, channels and transport controls
+
+  turntable: record player with platter, tonearm and playback controls
+
+  reel: reel-to-reel recorder with reels, heads, transport and meters
+
+  cassette: cassette deck with tape transport and level controls
+
+  recorder: multitrack recorder with tracks, transport and monitoring
+
+  broadcast: broadcast console with routing, communication and live controls
+
+  streaming: streaming console with scenes, switching, chat and broadcast controls
+
+  podcast: podcast console with microphones, channels, recording and monitoring
+
+  camera: camera system with feeds, lenses, tracking and switching
+
+  media: media processor with playback, routing, encoding and conversion
+
+  archive: archive panel with capture, cleaning, repair and recovery controls
+
+  restoration: restoration workstation with analysis and reconstruction tools
+
+  laboratory: research panel with instruments, diagnostics and experimental controls
+
+  frosted: frosted polycarbonate laboratory panel with translucent structures
+
+  core: central circular sound, data or energy core with radial controls
+
+  field: field, resonance, waveform or harmonic processing instrument
+
+  vortex: circular generative interface based on waves, portals or fluid motion
+
+  mechanical: mechanical or clockwork panel with gears and precision instruments
+
+  audiophile: premium hi-fi panel with restrained controls and meters
+
+  amplifier: amplifier panel with gain, tone, channels and outputs
+
+  speaker: speaker system with drivers, crossovers and acoustic controls
+
+  hifi: integrated player, amplifier, equalizer and monitoring system
+
+  transparent: transparent or open chassis exposing internal electronics
+
+  electronic: electronics panel with boards, cables, modules and test controls
+
+  builder: construction interface for assembling devices or modular systems
+
+  robot: robotics interface with parts, assembly, diagnostics and control
+
+  city: city-system panel with maps, sectors, simulation and management
+
+  game: game-like construction or management interface with actions and resources
+
+  product: clean commercial product presentation panel
+
+  sheet: product sheet, exploded view, component library or reference board
+
+  interactive: interactive system with screen, controls, states and user actions
+
+  command: command console with status, actions, alerts and system control
+
+  tactical: tactical interface with targets, sectors, units and mission controls
+
+  mission: mission planning and execution panel with objectives and telemetry
+
+  vehicle: vehicle, drone, spacecraft or combat-platform control interface
+
+  navigation: navigation panel with routes, coordinates, heading and spatial data
+
+  map: map or grid interface with locations, zones, paths and overlays
+
+  simulation: simulation panel with world state, entities, events and parameters
+
+  network: network operations panel with nodes, links, traffic and diagnostics
+
+  security: security interface with surveillance, access, alerts and system states
+
+  protocol: transfer, synchronization, deployment or procedural control panel
+
+  constructor: interactive constructor for scenes, beats, machines or systems
+
+  editor: interactive editor with viewport, tools, parameters and asset controls
+
+  operator: operator workstation with live state, commands and feedback
+
+  monitor: monitoring system with telemetry, charts, alerts and live data
+
+  control: general control panel with modes, parameters, actions and status
+
+  console: screen-centered console with physical controls and system feedback
+
+  terminal: technical terminal with data views, commands and navigation controls
+
+  dashboard: dashboard with multiple status cards, metrics and actions
+
+  workstation: complete interactive workstation combining display and controls
+
+  ai: AI system console with agent state, reasoning views and operator controls
+
+  avatar: character, operator or agent control interface
+
+  world: world-building or world-state interface with objects, zones and rules
+
+  scene: scene construction and control interface with layers and assets
+
+  grid: spatial grid system with selectable cells, coordinates and entities
+
+  node: node-based interactive system with connections, routing and states
+
+  holographic: holographic control system with spatial projections and controls
+
+  cockpit: immersive control panel for piloting, navigation and system management

@@ -1,0 +1,53 @@
+vipertext: 0.2
+name: Panel Stroke Control
+type: plug-in
+kind: rules
+state: locked
+
+applies to:
+  current task
+
+stroke:
+  mode: preserve source edges
+  do not add a global black outline.
+
+  external panel silhouette:
+    ultra-thin hairline.
+    continuous.
+    no thicker than the original source edge.
+
+  opening borders:
+    ultra-thin hairline only.
+    do not exaggerate.
+    do not outline every cavity twice.
+
+  internal construction lines:
+    preserve source character.
+    use pale blue-grey only when appropriate to the source or task.
+    keep low contrast and translucent appearance when present.
+    never convert all internal lines to solid black.
+
+  colored controls:
+    preserve original contour weight.
+    do not increase line thickness.
+
+  named controls:
+    preserve their original visible outline.
+
+never:
+  thick black outlines,
+  uniform black stroke around every opening,
+  doubled contours,
+  cartoon ink outlines,
+  icon-style outlines,
+  technical blueprint outlines,
+  heavy CAD linework,
+  global black contour,
+  solid black internal construction lines.
+
+validate:
+  external silhouette remains thin and continuous.
+  opening borders remain thin.
+  internal lines preserve their intended source character.
+  control contours keep their original weight.
+  no global black outline is added.

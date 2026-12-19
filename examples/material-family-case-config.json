@@ -1,0 +1,14 @@
+[
+  {
+    "label": "metals",
+    "expression": "selector == \"Metals\""
+  },
+  {
+    "label": "glass",
+    "expression": "selector == \"Glass\""
+  },
+  {
+    "label": "wood",
+    "expression": "selector == \"Wood\""
+  }
+]

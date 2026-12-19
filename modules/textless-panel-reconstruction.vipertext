@@ -1,0 +1,240 @@
+vipertext: 0.2
+name: Textless Panel Reconstruction
+type: task
+kind: reconstruction
+state: locked
+
+task: [TASK]
+textures: [TEXTURES]
+option: [OPTION]
+
+viperon:
+  source panel:
+    role: master structure and functional reference
+    state: preserve
+
+  typography:
+    role: removable surface content
+    state: remove all
+
+  physical components:
+    role: functional construction
+    state: preserve all
+
+  textures:
+    role: material assignments
+    state: apply to named targets only
+
+  panel:
+    role: complete reconstructed result
+    state: rebuild
+
+goal:
+  reconstruct the complete source panel without any visible typography.
+  preserve the original design, layout, geometry and functional components.
+  apply [TEXTURES] to their named targets.
+  preserve all non-target materials.
+  output one clean textless and retextured Photoshop production source.
+
+scope:
+  reconstruction: complete panel
+  removal: typography only
+  retexturing: named targets in [TEXTURES] only
+  preservation: every physical component and non-text graphic
+
+remove typography:
+  titles,
+  subtitles,
+  brand names,
+  text logos,
+  words,
+  letters,
+  numbers,
+  units,
+  abbreviations,
+  serial numbers,
+  control labels,
+  port labels,
+  button captions,
+  meter labels,
+  scale numbers,
+  screen text,
+  interface text,
+  engraved text,
+  embossed text,
+  illuminated text,
+  decorative typography,
+  pseudo-text,
+  unreadable generated glyphs.
+
+preserve structure:
+  complete panel silhouette,
+  external frame,
+  panel subdivisions,
+  mounting plates,
+  screws,
+  bolts,
+  bezels,
+  openings,
+  displays,
+  screens,
+  meters,
+  buttons,
+  knobs,
+  encoders,
+  sliders,
+  faders,
+  switches,
+  levers,
+  connectors,
+  sockets,
+  ports,
+  cables,
+  indicator lights,
+  handles,
+  vents,
+  grilles,
+  material boundaries,
+  bevels,
+  recesses,
+  engraved non-text geometry.
+
+preserve non-text graphics:
+  icons,
+  symbols,
+  arrows,
+  waveform graphics,
+  diagrams,
+  graphs,
+  meter arcs,
+  graduation marks,
+  scale ticks,
+  needles,
+  LED indicators,
+  decorative lines,
+  borders,
+  separators.
+
+physical component lock:
+  physical components are never typography.
+  preserve every component count, shape, size, position and alignment.
+  remove a label's typography without removing or emptying its supporting component.
+  do not replace controls with holes, blank circles or flat patches.
+  do not empty modules.
+  do not simplify or redesign the interface.
+
+full reconstruction:
+  rebuild the complete panel coherently from the source.
+  retain the original functional organization.
+  restore surfaces and relief hidden by typography.
+  restore unclear non-target material by matching its surrounding material.
+  preserve all non-target material zones.
+  apply each material in [TEXTURES] only to its named target.
+  allow requested material and color changes on targeted panel parts and controls.
+  keep geometry independent from material changes.
+
+surface reconstruction:
+  restore continuous material beneath every removed glyph.
+  continue or replace color according to [TEXTURES].
+  preserve or reproduce surface finish.
+  preserve brushed material direction.
+  preserve plastic or polycarbonate transparency.
+  preserve roughness and reflection behavior.
+  preserve panel seams and construction details.
+  preserve local lighting consistency.
+  preserve plausible surface depth.
+  remove text-shaped color, light, shadow, glow, reflection and refraction traces.
+
+embossed or engraved text:
+  remove the complete glyph and its raised or recessed relief.
+  rebuild a continuous undamaged surface.
+  do not leave letter cavities or text-shaped relief.
+
+printed or illuminated text:
+  remove ink, paint, glow and emitted light belonging to glyphs.
+  restore the underlying substrate or requested target material.
+  remove text-shaped reflections and color contamination.
+
+transparent material:
+  remove visible typography and transmitted typography colors.
+  remove text-shaped refraction contamination.
+  reconstruct continuous transparent material.
+  preserve material thickness, refraction and transparency cues.
+
+screens:
+  preserve complete screen hardware and bezel.
+  preserve requested non-text graphs, diagrams and waveforms.
+  remove all letters, words, numbers and units.
+  do not remove, blank or simplify the screen.
+  do not invent replacement interface text.
+
+meters:
+  preserve body, glass, face color, needle, arc and graduation ticks.
+  remove letters, words, numbers, units and scale values.
+  preserve the original mechanical layout.
+  do not remove, blank or simplify the meter.
+
+controls:
+  preserve every button, knob, encoder, slider, fader, switch and lever.
+  preserve control count, geometry, position and function.
+  remove captions without removing their controls.
+  apply material or color changes only when targeted by [TEXTURES].
+  preserve icons unless explicitly targeted for removal.
+
+never:
+  remaining typography,
+  replacement text,
+  invented labels,
+  pseudo-letters,
+  gibberish,
+  placeholder words,
+  random symbols replacing letters,
+  blurred text remnants,
+  painted-over smudges,
+  ghost lettering,
+  text-shaped halos,
+  blank replacement patches,
+  visible cloning repetitions,
+  removed physical components,
+  missing controls,
+  changed component count,
+  changed component positions,
+  altered panel layout,
+  empty modules,
+  flattened controls,
+  damaged panel geometry,
+  changed non-target material zones,
+  flattened panel depth,
+  separate typography layer.
+
+output:
+  kind: textless retextured Photoshop panel source
+
+  frame:
+    crop: no
+
+  subject:
+    visibility: complete
+    placement: center
+
+  background:
+    mode: opaque white placeholder
+    color: #FFFFFF
+
+  alpha:
+    generated: no
+    actual transparency: no
+
+  photoshop:
+    transparent-ready: yes
+    intended processing: opacity, blend mode, Blend If or masking.
+
+validate:
+  no visible typography remains anywhere.
+  every physical component remains present and complete.
+  component count, geometry and placement remain unchanged.
+  requested materials are applied to named targets only.
+  non-target materials remain preserved.
+  non-text graphics remain intact.
+  reconstructed surfaces and relief are continuous.
+  panel depth and functional organization remain believable.

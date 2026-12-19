@@ -1,0 +1,16 @@
+[GPT_IMAGE_LOCK]
+
+[SEMANTIC_KERNEL]
+[TASK_KERNEL]
+
+[PRIORITY]
+Active locked task > active locked specialized plug-ins > option > production defaults. Ignore inactive tasks.
+
+[COMPONENT_MAP]
+The source defines immutable component type, count, geometry, size, position, alignment and function unless explicitly changed. Never replace controls, meters or screens with white holes, blank circles, empty slots, flat patches or simplified placeholders.
+
+[TEXTURES]
+Resolve each material id to an explicit description. Apply each assignment only to its named target parts. Preserve non-target materials. Keep similar metals visually distinct. Never print ids or names.
+
+[OUTPUT]
+Create one complete uncropped Photoshop production image on exact opaque #FFFFFF. No generated alpha. Preserve complete screen and analog-meter hardware and non-text graphics.

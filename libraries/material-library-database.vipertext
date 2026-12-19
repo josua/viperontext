@@ -1,0 +1,226 @@
+vipertext: 0.2
+name: Material Library Database List
+type: data
+kind: list
+state: auto
+
+name: MAT-METALS-01
+family: metals
+entries:
+  MET-001: anodized aluminium
+  MET-002: brushed aluminium
+  MET-003: satin aluminium
+  MET-004: bronze armor
+  MET-005: bronze statue
+  MET-006: chrome
+  MET-007: chrome blue tint
+  MET-008: cobalt
+  MET-009: copper
+  MET-010: polished copper
+  MET-011: gold armor
+  MET-012: forged iron
+  MET-013: iron
+  MET-014: silver armor
+  MET-015: steel
+  MET-016: bright layered steel
+  MET-017: gunmetal
+  MET-018: matte gun steel
+  MET-019: painted gun steel
+  MET-020: medieval steel
+  MET-021: painted steel
+  MET-022: painted tank steel
+  MET-023: polished brass
+  MET-024: brushed brass
+  MET-025: titanium
+  MET-026: nickel
+  MET-027: blackened steel
+
+
+name: MAT-METALS-WORN-01
+family: worn metals
+entries:
+  MWR-001: corroded bronze
+  MWR-002: damaged cobalt
+  MWR-003: red bleached copper
+  MWR-004: worn copper
+  MWR-005: oxidized copper
+  MWR-006: damaged gold
+  MWR-007: damaged metal hull
+  MWR-008: old forged iron
+  MWR-009: old iron
+  MWR-010: worn machinery metal
+  MWR-011: dark aged steel
+  MWR-012: dark stained steel
+  MWR-013: chipped painted steel
+  MWR-014: worn clearcoat steel
+  MWR-015: rough painted steel
+  MWR-016: scraped painted steel
+  MWR-017: scratched painted steel
+  MWR-018: stained painted steel
+  MWR-019: worn painted steel
+  MWR-020: ruined steel
+  MWR-021: rusted steel
+  MWR-022: scratched steel
+  MWR-023: stained steel
+  MWR-024: scratched aluminium
+  MWR-025: aged brass
+
+
+name: MAT-POLYCARBONATE-01
+family: polycarbonate
+entries:
+  PCB-001: clear polycarbonate
+  PCB-002: frosted clear polycarbonate
+  PCB-003: frosted pale blue polycarbonate
+  PCB-004: marine blue polycarbonate
+  PCB-005: smoked grey polycarbonate
+  PCB-006: translucent white polycarbonate
+  PCB-007: translucent orange polycarbonate
+  PCB-008: translucent red polycarbonate
+  PCB-009: translucent cyan polycarbonate
+  PCB-010: translucent magenta polycarbonate
+  PCB-011: glossy clear polycarbonate
+  PCB-012: satin clear polycarbonate
+  PCB-013: ribbed polycarbonate
+  PCB-014: micro-textured polycarbonate
+  PCB-015: scratched polycarbonate
+  PCB-016: worn polycarbonate
+  PCB-017: layered polycarbonate
+  PCB-018: edge-lit polycarbonate
+  PCB-019: thick structural polycarbonate
+  PCB-020: blurry frosted polycarbonate
+
+
+name: MAT-PLASTICS-01
+family: plastics
+entries:
+  PLS-001: glossy armor plastic
+  PLS-002: matte armor plastic
+  PLS-003: simple armor plastic
+  PLS-004: dirty scratched plastic
+  PLS-005: dusty plastic
+  PLS-006: fake leather plastic
+  PLS-007: glossy plastic
+  PLS-008: scuffed glossy plastic
+  PLS-009: stained glossy plastic
+  PLS-010: soft grainy plastic
+  PLS-011: hexagon plastic
+  PLS-012: matte plastic
+  PLS-013: rough scratched plastic
+  PLS-014: soft dirty plastic
+  PLS-015: thermoformed plastic
+  PLS-016: thick cracked plastic
+  PLS-017: tool-worn plastic
+  PLS-018: used plastic
+  PLS-019: shiny used plastic
+  PLS-020: soft used plastic
+  PLS-021: translucent plastic
+  PLS-022: injection-molded plastic
+  PLS-023: satin technical plastic
+  PLS-024: rugged industrial plastic
+
+
+name: MAT-RUBBER-01
+family: rubber
+entries:
+  RUB-001: dry rubber
+  RUB-002: tire rubber
+  RUB-003: dirty tire rubber
+  RUB-004: matte rubber
+  RUB-005: glossy rubber
+  RUB-006: soft rubber
+  RUB-007: hard rubber
+  RUB-008: worn rubber
+  RUB-009: cracked rubber
+  RUB-010: industrial rubber
+  RUB-011: ribbed rubber
+  RUB-012: textured grip rubber
+  RUB-013: rubberized coating
+  RUB-014: black sealing rubber
+  RUB-015: translucent silicone rubber
+
+
+name: MAT-FABRICS-01
+family: fabrics
+entries:
+  FAB-001: baseball hat fabric
+  FAB-002: burlap
+  FAB-003: creased canvas
+  FAB-004: reinforced composite fabric
+  FAB-005: washed denim
+  FAB-006: aged dobby
+  FAB-007: tartan flannel
+  FAB-008: creased linen
+  FAB-009: worn linen
+  FAB-010: stretchy sci-fi fabric
+  FAB-011: superhero fabric
+  FAB-012: synthetic dotted fabric
+  FAB-013: synthetic sports fabric
+  FAB-014: UCP camouflage
+  FAB-015: dirty UCP camouflage
+  FAB-016: used UCP camouflage
+  FAB-017: woodland camouflage
+  FAB-018: dirty woodland camouflage
+  FAB-019: used woodland camouflage
+  FAB-020: technical mesh
+  FAB-021: ballistic nylon
+  FAB-022: neoprene
+  FAB-023: woven carbon fabric
+  FAB-024: padded technical fabric
+  FAB-025: acoustic fabric
+  FAB-026: speaker grille fabric
+
+
+name: MAT-LEATHER-01
+family: leather
+entries:
+  LEA-001: calf grain leather
+  LEA-002: creased leather
+  LEA-003: damaged leather
+  LEA-004: fine aged leather
+  LEA-005: natural leather
+  LEA-006: rough leather
+  LEA-007: dark rough leather
+  LEA-008: beige seat leather
+  LEA-009: old seat leather
+  LEA-010: sofa leather
+  LEA-011: stylized leather
+  LEA-012: weathered leather
+  LEA-013: leatherette
+  LEA-014: damaged leatherette
+  LEA-015: black leather
+  LEA-016: perforated leather
+  LEA-017: padded leather
+  LEA-018: glossy leather
+  LEA-019: matte technical leather
+  LEA-020: worn industrial leather
+
+
+name: MAT-STONE-WOOD-01
+family: stone and wood
+entries:
+  STN-001: fine white marble
+  STN-002: polished marble
+  STN-003: verde alpi marble
+  STN-004: jade
+  STN-005: sapphire corundum
+  STN-006: polished granite
+  STN-007: rough granite
+  STN-008: dark slate
+  STN-009: polished stone
+  STN-010: carved stone
+  STN-011: concrete
+  STN-012: polished concrete
+
+  WOD-001: acajou wood
+  WOD-002: veined beech wood
+  WOD-003: stylized chest wood
+  WOD-004: normal ship hull wood
+  WOD-005: old ship hull wood
+  WOD-006: polished oak
+  WOD-007: dark walnut
+  WOD-008: pale birch
+  WOD-009: technical plywood
+  WOD-010: laminated wood
+  WOD-011: worn painted wood
+  WOD-012: aged industrial wood

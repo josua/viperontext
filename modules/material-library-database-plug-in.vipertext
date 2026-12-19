@@ -1,0 +1,84 @@
+vipertext: 0.2
+name: Material Library Database Plug-in
+type: plug-in
+kind: rules
+state: locked
+
+textures:
+  material: [MATERIAL_ID]
+  target: [TARGET_PARTS]
+
+  material: [MATERIAL_ID]
+  target: [TARGET_PARTS]
+  ...
+
+option: [OPTION]
+
+viperon:
+  source:
+    database: connected
+    image library: connected
+
+  selection:
+    id: [MATERIAL_ID]
+    resolve entry from database.
+    read matching image sample only.
+
+  target:
+    parts: [TARGET_PARTS]
+    geometry: preserve
+    proportions: preserve
+    camera: preserve
+
+  for each texture assignment:
+    resolve its material id from the database.
+    read only its matching image sample.
+    apply it only to its named target parts.
+
+interpret:
+  use only the selected entry.
+  ignore adjacent samples and labels.
+  infer color, metal or dielectric response, roughness, gloss, reflection character, grain and surface scale.
+  infer wear or damage only when present.
+  adapt material scale to the target.
+
+apply:
+  modify only requested parts.
+  preserve construction and panel identity.
+  preserve openings, controls, screws and edges.
+  preserve functional color coding unless overridden.
+  keep lighting compatible with the current task.
+  apply option when provided.
+  keep separate texture assignments visually distinct.
+
+model prompt compilation:
+  replace each internal material id with its resolved material description.
+  retain the target mapping.
+  do not expose unused database entries.
+  do not instruct the model to print material ids or names.
+
+do not copy:
+  sample sphere,
+  sphere grooves,
+  sample lighting,
+  library background,
+  labels,
+  neighboring samples.
+
+never:
+  mix unrequested entries,
+  repaint the whole image,
+  alter geometry,
+  invent wear,
+  invent damage,
+  copy sample shape,
+  apply labels as text,
+  display material ids on the image.
+
+validate:
+  selected entry is recognizable.
+  target geometry is unchanged.
+  only requested parts are modified.
+  material scale is plausible.
+  no adjacent sample contamination remains.
+  no material id is rendered as visible typography.

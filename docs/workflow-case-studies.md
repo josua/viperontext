@@ -1,0 +1,178 @@
+# Concrete ComfyUI workflow studies
+
+These studies connect the language documentation to existing saved workflows,
+inspected on **December 18, 2026**. They describe stored instructions, node
+types, and connections. No graph was submitted and no new provider image
+generation was performed for this audit.
+
+The original workflow exports remain outside this repository. They depend on
+custom nodes, reference images, and installation-specific configuration. The
+[evidence record](workflow-evidence.json) contains their source filenames,
+SHA-256 hashes, node counts, selected connections, and expression checks.
+It contains no reference-image data or complete provider configuration.
+
+## The selected workflows
+
+| Saved workflow | Root nodes | Stored subgraph definitions | Nodes including definitions | Main pattern |
+| --- | ---: | ---: | ---: | --- |
+| `Music Frame Workflow.json` | 74 | 0 | 74 | Modular image-editing instructions, palettes, adapters, and guards. |
+| `3D Isometric Workflow V2.9 Compact Prompts and Names.json` | 69 | 35 | 587 | Render, spatial-support, detail, and material selections. |
+| `3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json` | 42 | 3 | 61 | Select one of eight camera instruction blocks while preserving character design. |
+| `Multi Models Edit Chain Workflow.json` | 63 | 10 | 238 | Shared prompt preparation and optional model-processing branches. |
+| `Retro Cyber City Filter Robot Transform Workflow.json` | 44 | 0 | 44 | Multiple image transformation stages with typography and reporting instructions. |
+| `Grok Panel Workflow.json` | 25 | 1 | 26 | Layer extraction, typography removal, panel reconstruction, and constrained output. |
+
+Subgraph definitions are counted once as stored definitions. They are not
+expanded per instance, and their presence does not establish that every
+branch is reachable or enabled. These numbers must not be interpreted as
+model-call counts. Node IDs below are local to the stated graph or subgraph.
+
+## Music Frame: compose instructions for several editing stages
+
+This graph contains six `MFDIGETextBlock` nodes, 28 plug-in file loaders,
+two palette-prefix nodes, and four **legacy** `MFDIGEPromptAssembler` nodes.
+It also contains four prompt-debug savers, four target-model adapters, and
+four prompt guards.
+
+The text describes distinct jobs: source-preserving cleanup, a main visual
+transformation, and finishing constraints such as typography preservation
+and an accompanying technical report. These are instructions to the model,
+not independent image-analysis guarantees.
+
+One stored path is:
+
+```mermaid
+flowchart LR
+  B[Base text and plug-ins] --> A[Assembler 164]
+  A --> C[Target-model adapter 264]
+  C --> G[Prompt guard 265]
+  G --> M[GPT Image Edit node 106]
+  A --> D[Prompt debug saver 206]
+```
+
+Another branch connects assembler 165 to adapter 267, guard 268, and
+`GeminiImageEditExtended` 107. These connections demonstrate modular prompt
+preparation and a distinct adapter/guard stage. They do not establish which
+model the operator ran most recently.
+
+The legacy assembler must not be assigned the separately tested V2 contract.
+The [integration reference](integrations.md) identifies which behaviors were
+verified specifically for V2.
+
+## Isometric characters: select rules before assembling text
+
+The isometric file stores 28 text blocks, ten V2 assemblers, one legacy
+assembler, two Boolean branches, 21 fixed expression switches, and five
+dynamic expression switches, counting its subgraph definitions.
+
+Inside `Plug-ins Assembler - Render Settings V2.7`, dynamic switch 815 selects
+among Shaded, Flat, Albedo, Occlusion, Xray, Wireframe, and Depth. Fixed switch
+825 selects spatial-support cases including No Support, Contact Plane, and
+Terrain Tile. Material subgraphs include family selection for Metals,
+Polymers and resins, Glass, Wood, and other material groups.
+
+The graph also stores actual VIPERTEXT 0.2 rules. Examples include keeping
+microdetail attached to physical surfaces and containing an entire isometric
+terrain tile inside the image. This is a concrete use of reusable rules
+alongside the subject description supplied in VRPL.
+
+The selection mechanism is executable graph logic. The selected prose is
+still interpreted by an image model. A selector named Albedo or Depth does
+not certify that its generated image is a physically correct map.
+
+The repository includes reviewed [render cases](../examples/render-case-config.json)
+and a focused [material-family example](../examples/material-family-case-config.json).
+They are node-configuration fragments, not complete workflow exports.
+
+## Orthographic views: isolate the camera instruction
+
+The orthographic file stores 15 text blocks, four V2 assemblers, one legacy
+assembler, and a dynamic expression switch. Root switch 942 has eight cases:
+
+| Camera azimuth | Selector value |
+| --- | --- |
+| 0 degrees | `0° Front View` |
+| 45 degrees | `45° Front Left View` |
+| 90 degrees | `90° Anatomical Left View` |
+| 135 degrees | `135° Back Left View` |
+| 180 degrees | `180° Back View` |
+| 225 degrees | `225° Back Right View` |
+| 270 degrees | `270° Anatomical Right View` |
+| 315 degrees | `315° Front Right View` |
+
+For example, right-profile text block 949 explicitly asks for the character's
+anatomical right side, with nose and toes toward image-right. It treats the
+azimuth as an absolute camera position and asks the model to preserve
+asymmetric costume details rather than horizontally flip a reference.
+
+This addresses an instruction ambiguity: the graph can select distinct left
+and right text. It does not make an image-generation node a geometric camera
+renderer. The resulting side, silhouette, asymmetric details, and pose still
+need inspection. Passing the selector-expression checks does not prove that
+a historical right-profile image has the correct orientation.
+
+## Multi-model editing: conditional processing branches
+
+The multi-model file stores 26 text blocks, nine V2 assemblers, two legacy
+assemblers, seven Boolean gates, one fixed expression switch, and one dynamic
+expression switch, including subgraph definitions.
+
+The saved graph includes GPT Image, Gemini, Grok, Flux, and Stable Diffusion
+processing components. Some branches are disabled or bypassed in the saved
+configuration. Their presence does not imply that every model runs in one
+submission.
+
+This case illustrates two independent mechanisms: reusable text preparation
+and host-controlled routing. Boolean gates can suppress a node's own lazy
+dependency when disabled; other graph consumers still determine whether the
+same upstream work is needed elsewhere.
+
+## Retro Cyber City: transformation and output contracts
+
+The city-transformation graph contains two MF-DIGE text blocks and eight
+legacy assemblers, alongside GPT Image and Gemini editing nodes. Its stored
+rules include using a typography control sheet as a reference aid and asking
+for an edited image accompanied by a concise technical report.
+
+This extends the examples beyond isolated panels and characters. It also
+shows why the documentation separates an output contract from a verified
+result: a request for an image and a report does not guarantee both will be
+returned, or that a model's report accurately describes the visible changes.
+
+## Grok panels: tasks, plug-ins, and named material targets
+
+This smaller graph stores 12 text blocks, two legacy assemblers, one adapter,
+one prompt guard, and a Grok editing node. Its blocks include the VIPERTEXT
+Photoshop sprite module, polycarbonate layer extraction, panel stroke rules,
+typography separation, textless reconstruction, and material-library rules.
+
+The root graph connects assembler 136 into assembler 8, then adapter 137,
+guard 138, and `GrokImageEditExtended` 2. A subgraph also supplies text to
+assembler 8. This is a concrete layered-instruction pattern.
+
+Some stored templates contain placeholders such as `[TASK]`, `[TEXTURES]`,
+or `[TARGET_PARTS]`. A placeholder in a saved block is not evidence that the
+generic assembler resolves it. Fill these values or identify the host nodes
+that supply them before submitting the assembled prompt.
+
+The corresponding curated material is available under
+[modules and libraries](modules-and-libraries.md). Start with the
+[complete panel-cleanup example](../examples/panel-typography-cleanup.vipertext)
+or [resolved material-target text](../examples/material-targets-resolved.txt)
+when an introductory example without unresolved placeholders is preferable.
+
+## What was checked
+
+All **121 non-empty stored case expressions** extracted from the isometric,
+orthographic, and multi-model samples passed the installed evaluator's syntax
+and subset validation: 103, 8, and 10 expressions respectively. This checks
+expression validity, not every possible selector value or graph outcome.
+
+The two reviewed JSON examples were additionally exercised for matching
+cases and fallback selection. Together with allowed/rejected expression
+checks, this produced 20 direct expression/resolver checks. Five existing
+Boolean runtime unit tests also passed with their SDK doubles.
+
+The [verification record](verification.json) records these checks separately
+from the assembler, adapter, and execution-monitor tests. Original workflow
+exports were read and hashed without modification.

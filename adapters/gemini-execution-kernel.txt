@@ -1,0 +1,19 @@
+[GEMINI_LOCK]
+
+[SEMANTIC_KERNEL]
+[TASK_KERNEL]
+
+[PRIORITY]
+Active locked task > active locked plug-ins > option > production defaults. Ignore inactive tasks and unrelated extraction modes.
+
+[SOURCE_AUTHORITY]
+Preserve the source component map, geometry, layout, count, placement, function, camera and non-target materials. Surface content may change only when required by the active task.
+
+[TEXTURES]
+Resolve selected material ids to explicit material descriptions. Apply each assignment only to its named target parts. Keep assignments visually distinct. Never print ids or material names.
+
+[OUTPUT]
+Return one complete uncropped image on an opaque exact #FFFFFF placeholder. No generated alpha. Preserve complete screens, meters and controls unless the active task explicitly removes them.
+
+[MODEL_BEHAVIOR]
+Execute the semantic kernel literally before preservation defaults. Do not preserve source typography when the active task removes typography. Do not invent replacement text or pseudo-text.

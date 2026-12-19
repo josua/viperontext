@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-18",
+  "scope": "Local code and contract checks; no provider image generation; external integration source code is not distributed in this repository.",
+  "sources": [
+    {
+      "id": "comfyui-mf-dige",
+      "file": "run.py",
+      "sha256": "cb6e6866cccff700718f88533b2ddc2adc420184e8a9ff4f15ab004b81f21ea6"
+    },
+    {
+      "id": "comfyui-panel-workflow",
+      "file": "panel_workflow.py",
+      "sha256": "edabdff396f2bb509eac8d5d13ee8aa91cd4d2681577d5ef531d6b1b93286c8a"
+    },
+    {
+      "id": "grid-assembler",
+      "file": "graph-mfdige-assembler.ts",
+      "sha256": "088850fc0a6715819ec9b31d461015df861608039affb009a2e9923b7bbdb579"
+    },
+    {
+      "id": "vrpl-mfdige-adapter",
+      "file": "mfdige_adapter.py",
+      "sha256": "d6571fe90d30c5fefe3f32ff4382a7a2c3f50c7c2189dca9330ac7093bd75d83"
+    },
+    {
+      "id": "aim3e-monitor",
+      "file": "vipertext-monitor.ts",
+      "sha256": "061421099feaba351130a176322e46a4622b6e3085d17e1a8556fd8e9f9bd4e9"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "viper_logic/expression/parser.py",
+      "sha256": "956ad2bf0d1267ff8f1fd845442add6808b056b66c300514e98b197e5ba777ff"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "viper_logic/expression/validator.py",
+      "sha256": "13d2aa230d36e250d909fd28eadb6afd57279c6610856db01a7bebf5930c1e5b"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "viper_logic/expression/evaluator.py",
+      "sha256": "50efca9a69cd8b628b4294811784adfc0e9f745a5ba6f8f3f13b54d69573c843"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "viper_logic/expression/resolver.py",
+      "sha256": "a18ccbea0706c73e0166c0a5020a51d2dbdd88f6c606f5482206aae2b4fe7af4"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "viper_logic/nodes/boolean_routing.py",
+      "sha256": "aa09ef8423f9c7820076d8ef2af8349f95a24fd9d855e587288025a1a3f76091"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "viper_logic/nodes/expression_switch_case.py",
+      "sha256": "bb4c2a67ab1b9b840e76e2140ff7d105d439c8487856f28cde34cb69bdba4d0e"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "viper_logic/nodes/expression_switch_case_dynamic.py",
+      "sha256": "edb1c156791dfd95172f67ed4527a7ac619346dae9e8c875c07ec739d26153cd"
+    },
+    {
+      "id": "comfyui-viper-logic",
+      "file": "web/js/expression_switch_case_dynamic.js",
+      "sha256": "e6b4d43b3df0820338fad0a08dd26da216c5dc563633f2521e2592d98beec1a1"
+    }
+  ],
+  "checks": [
+    {
+      "component": "Python installed assembler V2",
+      "passed": 29,
+      "kind": "parity with existing reference fixtures"
+    },
+    {
+      "component": "The Grid graph integration",
+      "passed": 34,
+      "kind": "29 parity cases plus graph contract tests"
+    },
+    {
+      "component": "Installed MF-DIGE adapter",
+      "passed": 3,
+      "kind": "targeted preservation, blocking and format checks"
+    },
+    {
+      "component": "AIM3E execution tracking",
+      "passed": 13,
+      "kind": "existing store and Swarm/Comfy adapter tests"
+    },
+    {
+      "component": "VIPER Logic expression engine",
+      "passed": 20,
+      "kind": "direct case-resolution checks for the reviewed JSON examples plus selected accepted/rejected expressions"
+    },
+    {
+      "component": "VIPER Boolean routing",
+      "passed": 5,
+      "kind": "existing runtime unit tests executed with their lightweight Comfy SDK doubles"
+    },
+    {
+      "component": "Saved workflow case expressions",
+      "passed": 121,
+      "kind": "syntax and accepted-subset validation; 103 isometric, 8 orthographic, 10 multi-model; not runtime outcome validation"
+    },
+    {
+      "component": "Running local ComfyUI node registry",
+      "passed": 4,
+      "kind": "read-only object_info lookup of the four node classes used in the representative samples; no graph submitted"
+    }
+  ],
+  "limits": [
+    "Counts overlap for the shared parity cases.",
+    "No complete language parser or standalone runtime was validated.",
+    "New editorial examples were not submitted to an image provider.",
+    "The original full VIPER Logic pytest suite was not run; pytest is not installed in the inspected audit environments.",
+    "Boolean unit tests use SDK doubles, not an end-to-end ComfyUI worker run.",
+    "Workflow definitions and node registration do not establish which graph branches executed or the quality of generated images."
+  ],
+  "workflow_evidence": "workflow-evidence.json",
+  "registry_checks": [
+    {
+      "node_class": "VIPER_BooleanGate",
+      "registered": true,
+      "input_sections": [
+        "required"
+      ],
+      "outputs": [
+        "COMFY_MATCHTYPE_V3"
+      ],
+      "display_name": "VIPER Boolean Gate"
+    },
+    {
+      "node_class": "VIPER_BooleanBranch",
+      "registered": true,
+      "input_sections": [
+        "required"
+      ],
+      "outputs": [
+        "COMFY_MATCHTYPE_V3",
+        "COMFY_MATCHTYPE_V3"
+      ],
+      "display_name": "VIPER Boolean Branch"
+    },
+    {
+      "node_class": "VIPER_ExpressionSwitchCase",
+      "registered": true,
+      "input_sections": [
+        "required",
+        "optional"
+      ],
+      "outputs": [
+        "COMFY_MATCHTYPE_V3",
+        "INT",
+        "STRING",
+        "STRING",
+        "BOOLEAN",
+        "STRING"
+      ],
+      "display_name": "VIPER Expression Switch Case"
+    },
+    {
+      "node_class": "VIPER_ExpressionSwitchCaseDynamic",
+      "registered": true,
+      "input_sections": [
+        "required"
+      ],
+      "outputs": [
+        "COMFY_MATCHTYPE_V3",
+        "INT",
+        "STRING",
+        "STRING",
+        "BOOLEAN",
+        "STRING"
+      ],
+      "display_name": "VIPER Expression Switch Case Dynamic"
+    }
+  ]
+}

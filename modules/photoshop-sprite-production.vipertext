@@ -1,0 +1,141 @@
+vipertext: 0.2
+name: Photoshop Sprite Production
+type: module
+  - task
+  - plug-in
+kind: production
+state: auto
+
+subject: [SUBJECT]
+count: [SUBJECT_COUNT]
+textures: [TEXTURES]
+view: [REQUESTED_VIEW]
+task: [TASK]
+option: [OPTION]
+
+viperon:
+  subject:
+    description: [SUBJECT]
+    count: [SUBJECT_COUNT]
+
+  camera:
+    requested view: [REQUESTED_VIEW]
+    projection when front: orthographic
+
+  output:
+    kind: isolated sprite
+    use: Photoshop cutout and assembly
+
+    frame:
+      crop: no
+
+    subject:
+      visibility: complete
+      placement: center
+
+    background:
+      mode: opaque white placeholder
+      color: #FFFFFF
+
+    alpha:
+      generated: no
+      actual transparency: no
+
+    photoshop:
+      transparent-ready: yes
+      intended processing: opacity, blend mode, Blend If or masking.
+
+  outline:
+    mode: default unless overridden
+    width: 1
+    unit: pixel
+    color: black
+    scope: full external silhouette
+
+rules:
+  keep the sprite fully visible.
+  preserve exact geometry.
+  use soft neutral lighting.
+  keep the background perfectly uniform.
+
+behavior:
+  as task:
+    perform the requested sprite production task.
+    apply the selected option.
+    generate one complete production result.
+
+  as plug-in:
+    apply this ruleset to the current task.
+    do not replace the current task intent.
+    allow locked task rules and locked specialized plug-ins to override auto defaults.
+
+background rules:
+  use exact pure white #FFFFFF.
+  keep the background flat and uniform.
+  use no texture, noise, grain, gradient, vignette, floor, wall, horizon or studio surface.
+  create no lighting variation or color contamination.
+
+shadow rules:
+  create no cast, contact, ambient, grounding, drop or floor shadow on the background.
+  create no grey halo or background ambient occlusion.
+
+outline rules:
+  keep contours crisp and continuous.
+  create no fuzzy fringe, doubled contour or sketch-like contour.
+  follow active locked stroke plug-ins.
+
+geometry:
+  use precise technical construction.
+  keep circles circular and concentric parts centered.
+  preserve spacing, parallel lines, symmetry, angles and smooth curves.
+  create no warped geometry or hand-drawn wobble.
+
+lighting:
+  use soft, broad, diffuse, neutral and even illumination.
+  preserve controlled material readability.
+  create no harsh highlights, dramatic contrast, strong bloom or overexposure.
+
+when viperon.camera.requested view is front:
+  camera:
+    projection: orthographic
+    rotation: none
+    perspective: none
+    tilt: none
+    visible side faces: none
+
+when viperon.subject.count is more than 1:
+  layout:
+    keep every sprite separate.
+    allow no overlap, contact or occlusion.
+    use equal white spacing.
+
+never:
+  cast shadows,
+  contact shadows,
+  ambient shadows,
+  floor shadows,
+  grey halo,
+  background texture,
+  noise,
+  grain,
+  gradient,
+  vignette,
+  rough sketch lines,
+  pencil strokes,
+  construction lines,
+  perspective distortion,
+  camera rotation,
+  three-quarter view when front is requested,
+  overlap,
+  crop,
+  extra objects,
+  false alpha transparency claims.
+
+validate:
+  background remains exact pure white #FFFFFF around every contour.
+  no shadow or grey halo is visible.
+  every sprite is fully visible.
+  external outlines are clean and continuous.
+  requested orthographic views remain orthographic.
+  viperon.output.alpha.generated remains no.
+  viperon.output.alpha.actual transparency remains no.

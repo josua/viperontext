@@ -1,0 +1,4390 @@
+{
+  "date": "2026-12-18",
+  "scope": "Saved graph inspection; not successful-run evidence or importable workflow exports.",
+  "workflows": [
+    {
+      "id": "music-frame",
+      "source": "Music Frame Workflow.json",
+      "sha256": "f0d8712f8c9f145824d4ae31476f811da3c5add4475489612fb25827cae97b6b",
+      "root_nodes": 74,
+      "subgraph_definitions": 0,
+      "stored_nodes_including_definitions": 74,
+      "node_types": {
+        "LoadImage": 2,
+        "SaveImage": 4,
+        "GPTImageEditExtended": 3,
+        "GeminiImageEditExtended": 1,
+        "MFDIGETextBlock": 6,
+        "MFDIGEPluginFileLoader": 28,
+        "MFDIGEPalettePrefix": 2,
+        "MFDIGEPromptAssembler": 4,
+        "Note": 5,
+        "PrimitiveString": 2,
+        "MFDIGEPromptDebugSaver": 4,
+        "PreviewAny": 5,
+        "VRPLTargetModelAdapterCompiler": 4,
+        "MFDIGEPromptGuard": 4
+      },
+      "logic_expression_checks": [],
+      "relevant_edges": [
+        {
+          "scope": "root",
+          "source_id": 128,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 161,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 164,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 206,
+          "target_type": "MFDIGEPromptDebugSaver"
+        },
+        {
+          "scope": "root",
+          "source_id": 129,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 156,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 154,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 139,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 218,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 219,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 220,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 164,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 231,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 240,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 241,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 230,
+          "target_type": "MFDIGEPromptDebugSaver"
+        },
+        {
+          "scope": "root",
+          "source_id": 232,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 233,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 234,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 235,
+          "source_type": "MFDIGEPalettePrefix",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 151,
+          "source_type": "MFDIGEPalettePrefix",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 237,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 246,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 242,
+          "target_type": "MFDIGEPromptDebugSaver"
+        },
+        {
+          "scope": "root",
+          "source_id": 245,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 252,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 247,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 253,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 248,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 249,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 241,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 250,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 251,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 238,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 239,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 246,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 165,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 205,
+          "target_type": "MFDIGEPromptDebugSaver"
+        },
+        {
+          "scope": "root",
+          "source_id": 186,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 201,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 225,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 258,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 155,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 179,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 177,
+          "source_type": "MFDIGEPluginFileLoader",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 262,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 261,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 165,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 164,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 264,
+          "target_type": "VRPLTargetModelAdapterCompiler"
+        },
+        {
+          "scope": "root",
+          "source_id": 264,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 265,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 264,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 265,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 265,
+          "source_type": "MFDIGEPromptGuard",
+          "target_id": 106,
+          "target_type": "GPTImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 165,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 267,
+          "target_type": "VRPLTargetModelAdapterCompiler"
+        },
+        {
+          "scope": "root",
+          "source_id": 267,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 268,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 267,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 268,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 268,
+          "source_type": "MFDIGEPromptGuard",
+          "target_id": 107,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 241,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 270,
+          "target_type": "VRPLTargetModelAdapterCompiler"
+        },
+        {
+          "scope": "root",
+          "source_id": 270,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 271,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 270,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 271,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 271,
+          "source_type": "MFDIGEPromptGuard",
+          "target_id": 229,
+          "target_type": "GPTImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 246,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 273,
+          "target_type": "VRPLTargetModelAdapterCompiler"
+        },
+        {
+          "scope": "root",
+          "source_id": 273,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 274,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 273,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 274,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 274,
+          "source_type": "MFDIGEPromptGuard",
+          "target_id": 243,
+          "target_type": "GPTImageEditExtended"
+        }
+      ]
+    },
+    {
+      "id": "isometric-character",
+      "source": "3D Isometric Workflow V2.9 Compact Prompts and Names.json",
+      "sha256": "b3b0da2192a7e0914626f9685cb6da2803182fbc6f22be1be56991588a985faa",
+      "root_nodes": 69,
+      "subgraph_definitions": 35,
+      "stored_nodes_including_definitions": 587,
+      "node_types": {
+        "MarkdownNote": 126,
+        "117199eb-6b28-5025-b10a-4409f6f0994f": 1,
+        "SaveText": 2,
+        "PreviewAny": 59,
+        "PrimitiveStringMultiline": 43,
+        "5148d2f5-5383-5ca1-b131-516cf0347a18": 1,
+        "ca4cb339-46c2-5bbe-894a-77ecc8af9530": 1,
+        "LoadImage": 3,
+        "PreviewImage": 1,
+        "MFDIGETextBlock": 28,
+        "25e16527-41d7-5a77-8a9d-5c1dbee30724": 1,
+        "fa638c03-adf7-54ee-895a-e6218bda5951": 1,
+        "MFDIGEPromptAssemblerV2": 10,
+        "170803a7-5bf0-572f-8706-e19f7718c903": 1,
+        "da0153f5-b81c-534f-bcd3-74b1a6062f27": 1,
+        "Note": 4,
+        "53e76f2d-aef4-5a6b-ba5c-cb9bd7e7ad0f": 1,
+        "6f744f29-4fd6-55e9-a670-5e7f1071f399": 1,
+        "c396fed9-3f34-58f6-899c-57579d8d6994": 1,
+        "682a5129-08b9-518d-a747-43da6da7bd8c": 1,
+        "01f639c8-8047-5b55-ad0a-7075d08090e3": 1,
+        "0bb92fff-6f3a-5e2f-929a-bd9abcacd180": 1,
+        "313679e2-4b42-5d1a-9f8b-4ed11b0a069c": 1,
+        "VRPLObjectReviewV25": 1,
+        "VRPLObjectReviewGateV25": 1,
+        "VRPLFilenameFromPromptV27": 1,
+        "VRPLPresetReviewGateV27": 3,
+        "StringConcatenate": 47,
+        "MFDIGESaveImage": 1,
+        "PrimitiveBoolean": 2,
+        "8a9312b8-34f6-42f2-9324-33be10271ce5": 1,
+        "ComfySwitchNode": 3,
+        "VIPER_BooleanBranch": 2,
+        "PrimitiveString": 2,
+        "MFDIGEPromptAssembler": 1,
+        "SolGPTImageAnalyzerToVRPLGenerator": 2,
+        "UpscaleModelLoader": 1,
+        "ImageUpscaleWithModel": 1,
+        "ImageSharpen": 2,
+        "ResizeAndPadImage": 1,
+        "CustomCombo": 110,
+        "VIPER_ExpressionSwitchCaseDynamic": 5,
+        "VIPER_ExpressionSwitchCase": 21,
+        "StringFormat": 9,
+        "7ca0e403-e745-5628-bfc9-bca18d8db9e6": 1,
+        "37e165fc-f9f2-5f61-b397-e18d4af0c726": 1,
+        "d02615a8-0f74-5fd6-a8b6-7ff255594670": 1,
+        "7e46e2d8-eb0d-531e-a19f-be322fabe43c": 1,
+        "ebdbaf5e-246b-5598-85e9-214533a50af3": 1,
+        "adb78f2a-1cfb-5dbc-bdad-3487d1d50eaf": 1,
+        "fab92b4e-540b-566c-81fb-43f106e55f04": 1,
+        "5036c0d1-71b2-5cf9-91e1-aec0524a6ff2": 1,
+        "a486e205-2367-5063-aa05-8e9eb8afa21f": 1,
+        "b2ecf572-aa0d-55f7-a2f8-f2671cce983e": 1,
+        "006d07cd-cbaa-5230-bfd6-f83af34b0060": 1,
+        "91c8ab4a-ae26-5f66-9fd5-c0c6c02008a4": 1,
+        "de5504f9-bf82-5a8b-b029-e54d8ac8d9af": 1,
+        "1cded8ac-2576-547f-b49a-c61f8bc1fc45": 1,
+        "4e3b90aa-7812-5705-aee9-ee20cf45965e": 1,
+        "b35e3916-c36d-5fe8-a7d2-dd1f03300292": 1,
+        "10e209a9-09b5-5213-8aef-307b4ebaaae1": 1,
+        "13928d69-5fee-5c4a-9887-d365f4011f73": 1,
+        "fed80ab6-78e8-5ebd-9a91-f1d06cd481dd": 1,
+        "StringReplace": 4,
+        "VRPLCompilePluginV2": 3,
+        "VRPLFixedRulesV2": 3,
+        "VRPLCharacterBundleV2": 1,
+        "VRPLLegacyPoseGateV2": 1,
+        "VRPLAppearanceProfileV25": 1,
+        "VRPLExecutionCompilerV27": 1,
+        "ColorToRGBInt": 18,
+        "VRPLClothingPresetV2": 1,
+        "VRPLTShirtSettingsV23": 1,
+        "VRPLShirtSettingsV23": 1,
+        "VRPLPulloverSettingsV23": 1,
+        "VRPLOuterwearSettingsV23": 1,
+        "VRPLBottomSettingsV23": 1,
+        "VRPLHeadwearSettingsV23": 1,
+        "VRPLFootwearSettingsV23": 1,
+        "VRPLHandwearSettingsV23": 1,
+        "VRPLOnePieceSettingsV23": 1,
+        "VRPLClothingPresetInfoV27": 1,
+        "VRPLPoseSettingsV2": 1,
+        "VRPLPosePresetInfoV27": 1,
+        "VRPLObjectPresetV2": 1,
+        "VRPLObjectSettingsV2": 5,
+        "VRPLObjectPresetInfoV27": 1,
+        "df0c4221-fd61-4e78-aa77-348578b49897": 1,
+        "VRPLTargetModelAdapterCompiler": 1,
+        "GeminiImageEditSTD_v04": 1,
+        "VRPLFinalPromptV27": 1,
+        "VRPLPromptBudgetGateV27": 1,
+        "StringLength": 1,
+        "PrimitiveInt": 2,
+        "GPTImageEditSTD_v04": 1
+      },
+      "logic_expression_checks": [
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 815,
+          "label": "shaded",
+          "expression": "selector == \"Shaded\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 815,
+          "label": "flat",
+          "expression": "selector == \"Flat\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 815,
+          "label": "albedo",
+          "expression": "selector == \"Albedo\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 815,
+          "label": "occlusion",
+          "expression": "selector == \"Occlusion\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 815,
+          "label": "xray",
+          "expression": "selector == \"Xray\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 815,
+          "label": "wireframe",
+          "expression": "selector == \"Wireframe\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 815,
+          "label": "depth",
+          "expression": "selector == \"Depth\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 825,
+          "label": "no_support",
+          "expression": "selector == \"No Support\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 825,
+          "label": "contact_plane",
+          "expression": "selector == \"Contact Plane\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 825,
+          "label": "terrain_tile",
+          "expression": "selector == \"Terrain Tile\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 1735,
+          "label": "A-Pose",
+          "expression": "selector == \"A-Pose\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 1735,
+          "label": "T-Pose",
+          "expression": "selector == \"T-Pose\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "node_id": 1735,
+          "label": "Preserve Source",
+          "expression": "selector == \"Preserve Source\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "metals",
+          "expression": "selector == \"Metals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "polymers_and_resins",
+          "expression": "selector == \"Polymers and resins\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "flexible_materials",
+          "expression": "selector == \"Flexible materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "glass",
+          "expression": "selector == \"Glass\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "wood",
+          "expression": "selector == \"Wood\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "stone_and_minerals",
+          "expression": "selector == \"Stone and minerals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "ceramics",
+          "expression": "selector == \"Ceramics\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "construction_materials",
+          "expression": "selector == \"Construction materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "textiles",
+          "expression": "selector == \"Textiles\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "leather",
+          "expression": "selector == \"Leather\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "paper_and_cardboard",
+          "expression": "selector == \"Paper and cardboard\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "composites",
+          "expression": "selector == \"Composites\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Primary Material",
+          "node_id": 1300,
+          "label": "artistic_surfaces",
+          "expression": "selector == \"Artistic surfaces\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "metals",
+          "expression": "selector == \"Metals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "polymers_and_resins",
+          "expression": "selector == \"Polymers and resins\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "flexible_materials",
+          "expression": "selector == \"Flexible materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "glass",
+          "expression": "selector == \"Glass\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "wood",
+          "expression": "selector == \"Wood\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "stone_and_minerals",
+          "expression": "selector == \"Stone and minerals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "ceramics",
+          "expression": "selector == \"Ceramics\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "construction_materials",
+          "expression": "selector == \"Construction materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "textiles",
+          "expression": "selector == \"Textiles\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "leather",
+          "expression": "selector == \"Leather\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "paper_and_cardboard",
+          "expression": "selector == \"Paper and cardboard\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "composites",
+          "expression": "selector == \"Composites\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Secondary Material",
+          "node_id": 1356,
+          "label": "artistic_surfaces",
+          "expression": "selector == \"Artistic surfaces\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "metals",
+          "expression": "selector == \"Metals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "polymers_and_resins",
+          "expression": "selector == \"Polymers and resins\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "flexible_materials",
+          "expression": "selector == \"Flexible materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "glass",
+          "expression": "selector == \"Glass\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "wood",
+          "expression": "selector == \"Wood\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "stone_and_minerals",
+          "expression": "selector == \"Stone and minerals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "ceramics",
+          "expression": "selector == \"Ceramics\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "construction_materials",
+          "expression": "selector == \"Construction materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "textiles",
+          "expression": "selector == \"Textiles\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "leather",
+          "expression": "selector == \"Leather\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "paper_and_cardboard",
+          "expression": "selector == \"Paper and cardboard\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "composites",
+          "expression": "selector == \"Composites\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ternary Material",
+          "node_id": 1466,
+          "label": "artistic_surfaces",
+          "expression": "selector == \"Artistic surfaces\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "metals",
+          "expression": "selector == \"Metals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "polymers_and_resins",
+          "expression": "selector == \"Polymers and resins\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "flexible_materials",
+          "expression": "selector == \"Flexible materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "glass",
+          "expression": "selector == \"Glass\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "wood",
+          "expression": "selector == \"Wood\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "stone_and_minerals",
+          "expression": "selector == \"Stone and minerals\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "ceramics",
+          "expression": "selector == \"Ceramics\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "construction_materials",
+          "expression": "selector == \"Construction materials\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "textiles",
+          "expression": "selector == \"Textiles\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "leather",
+          "expression": "selector == \"Leather\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "paper_and_cardboard",
+          "expression": "selector == \"Paper and cardboard\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "composites",
+          "expression": "selector == \"Composites\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Quaternary Material",
+          "node_id": 1524,
+          "label": "artistic_surfaces",
+          "expression": "selector == \"Artistic surfaces\"",
+          "status": "valid"
+        },
+        {
+          "scope": "3D Isometric Projection Transformation Settings",
+          "node_id": 1557,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "3D Isometric Projection Transformation Settings",
+          "node_id": 1557,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Shaded Render Settings",
+          "node_id": 1566,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Shaded Render Settings",
+          "node_id": 1566,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Flat Shading Render Settings",
+          "node_id": 1575,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Flat Shading Render Settings",
+          "node_id": 1575,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ambient Occlusion Map Generation Settings",
+          "node_id": 1584,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Ambient Occlusion Map Generation Settings",
+          "node_id": 1584,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Screen-Space Albedo Map Generation Settings",
+          "node_id": 1593,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Screen-Space Albedo Map Generation Settings",
+          "node_id": 1593,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric X-Ray Render Settings",
+          "node_id": 1602,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric X-Ray Render Settings",
+          "node_id": 1602,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Wireframe Render Settings",
+          "node_id": 1611,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Wireframe Render Settings",
+          "node_id": 1611,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Depth Map Settings",
+          "node_id": 1620,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Depth Map Settings",
+          "node_id": 1620,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Measurement Plane Settings",
+          "node_id": 1629,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Measurement Plane Settings",
+          "node_id": 1629,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Ground Grid Settings",
+          "node_id": 1638,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Ground Grid Settings",
+          "node_id": 1638,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Construction Box Settings",
+          "node_id": 1647,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Construction Box Settings",
+          "node_id": 1647,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Exploded View Settings",
+          "node_id": 1656,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Isometric Exploded View Settings",
+          "node_id": 1656,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "VFX Visual Effects Settings",
+          "node_id": 1665,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "VFX Visual Effects Settings",
+          "node_id": 1665,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Character Proportion Lock Settings",
+          "node_id": 1674,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Character Proportion Lock Settings",
+          "node_id": 1674,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Terrain Tile Settings",
+          "node_id": 1683,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Terrain Tile Settings",
+          "node_id": 1683,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Contact Plane Settings",
+          "node_id": 1692,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Contact Plane Settings",
+          "node_id": 1692,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Skeleton Only Settings",
+          "node_id": 1701,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Skeleton Only Settings",
+          "node_id": 1701,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Character A-Pose Auto-Rig Preparation Settings",
+          "node_id": 1710,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Character A-Pose Auto-Rig Preparation Settings",
+          "node_id": 1710,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Character T-Pose Auto-Rig Preparation Settings",
+          "node_id": 1719,
+          "label": "Default",
+          "expression": "selector == \"Default\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Character T-Pose Auto-Rig Preparation Settings",
+          "node_id": 1719,
+          "label": "Custom",
+          "expression": "selector == \"Custom\"",
+          "status": "valid"
+        }
+      ],
+      "relevant_edges": [
+        {
+          "scope": "root",
+          "source_id": 1302,
+          "source_type": "fa638c03-adf7-54ee-895a-e6218bda5951",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1307,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 835,
+          "target_type": "ca4cb339-46c2-5bbe-894a-77ecc8af9530"
+        },
+        {
+          "scope": "root",
+          "source_id": 1308,
+          "source_type": "PreviewAny",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1360,
+          "source_type": "PreviewAny",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1359,
+          "source_type": "170803a7-5bf0-572f-8706-e19f7718c903",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1361,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 835,
+          "target_type": "ca4cb339-46c2-5bbe-894a-77ecc8af9530"
+        },
+        {
+          "scope": "root",
+          "source_id": 1307,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1365,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "root",
+          "source_id": 1361,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1368,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1189,
+          "source_type": "25e16527-41d7-5a77-8a9d-5c1dbee30724",
+          "target_id": 1307,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1410,
+          "source_type": "da0153f5-b81c-534f-bcd3-74b1a6062f27",
+          "target_id": 1361,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1488,
+          "source_type": "PreviewAny",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1487,
+          "source_type": "53e76f2d-aef4-5a6b-ba5c-cb9bd7e7ad0f",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1491,
+          "source_type": "6f744f29-4fd6-55e9-a670-5e7f1071f399",
+          "target_id": 1489,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1489,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1490,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "root",
+          "source_id": 1489,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 835,
+          "target_type": "ca4cb339-46c2-5bbe-894a-77ecc8af9530"
+        },
+        {
+          "scope": "root",
+          "source_id": 1546,
+          "source_type": "PreviewAny",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1545,
+          "source_type": "c396fed9-3f34-58f6-899c-57579d8d6994",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1549,
+          "source_type": "682a5129-08b9-518d-a747-43da6da7bd8c",
+          "target_id": 1547,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1547,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1548,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "root",
+          "source_id": 1547,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 835,
+          "target_type": "ca4cb339-46c2-5bbe-894a-77ecc8af9530"
+        },
+        {
+          "scope": "root",
+          "source_id": 1982,
+          "source_type": "MFDIGESaveImage",
+          "target_id": 777,
+          "target_type": "117199eb-6b28-5025-b10a-4409f6f0994f"
+        },
+        {
+          "scope": "root",
+          "source_id": 851,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 2015,
+          "target_type": "8a9312b8-34f6-42f2-9324-33be10271ce5"
+        },
+        {
+          "scope": "root",
+          "source_id": 2015,
+          "source_type": "8a9312b8-34f6-42f2-9324-33be10271ce5",
+          "target_id": 1982,
+          "target_type": "MFDIGESaveImage"
+        },
+        {
+          "scope": "root",
+          "source_id": 1982,
+          "source_type": "MFDIGESaveImage",
+          "target_id": 2061,
+          "target_type": "VIPER_BooleanBranch"
+        },
+        {
+          "scope": "root",
+          "source_id": 2061,
+          "source_type": "VIPER_BooleanBranch",
+          "target_id": 782,
+          "target_type": "5148d2f5-5383-5ca1-b131-516cf0347a18"
+        },
+        {
+          "scope": "root",
+          "source_id": 1908,
+          "source_type": "VRPLFilenameFromPromptV27",
+          "target_id": 1982,
+          "target_type": "MFDIGESaveImage"
+        },
+        {
+          "scope": "Generated Image to VRPL Analysis",
+          "source_id": 766,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 767,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        },
+        {
+          "scope": "Generated Image to VRPL Analysis",
+          "source_id": 771,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 766,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 810,
+          "source_type": "CustomCombo",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 811,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 811,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 817,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 807,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 806,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 813,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 814,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 816,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 821,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 823,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 824,
+          "source_type": "CustomCombo",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 823,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 803,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 804,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 818,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 809,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 825,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 812,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 805,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 829,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 828,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 829,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 815,
+          "source_type": "VIPER_ExpressionSwitchCaseDynamic",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 822,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 831,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 808,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 831,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 831,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 802,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 819,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 852,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1158,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1371,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 1735,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1372,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 1735,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1735,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1841,
+          "target_type": "VRPLLegacyPoseGateV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1562,
+          "source_type": "7ca0e403-e745-5628-bfc9-bca18d8db9e6",
+          "target_id": 805,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1571,
+          "source_type": "37e165fc-f9f2-5f61-b397-e18d4af0c726",
+          "target_id": 811,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1580,
+          "source_type": "d02615a8-0f74-5fd6-a8b6-7ff255594670",
+          "target_id": 817,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1589,
+          "source_type": "7e46e2d8-eb0d-531e-a19f-be322fabe43c",
+          "target_id": 806,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1598,
+          "source_type": "ebdbaf5e-246b-5598-85e9-214533a50af3",
+          "target_id": 807,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1607,
+          "source_type": "adb78f2a-1cfb-5dbc-bdad-3487d1d50eaf",
+          "target_id": 813,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1616,
+          "source_type": "fab92b4e-540b-566c-81fb-43f106e55f04",
+          "target_id": 814,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1625,
+          "source_type": "5036c0d1-71b2-5cf9-91e1-aec0524a6ff2",
+          "target_id": 816,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1634,
+          "source_type": "a486e205-2367-5063-aa05-8e9eb8afa21f",
+          "target_id": 818,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1643,
+          "source_type": "b2ecf572-aa0d-55f7-a2f8-f2671cce983e",
+          "target_id": 812,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1652,
+          "source_type": "006d07cd-cbaa-5230-bfd6-f83af34b0060",
+          "target_id": 809,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1661,
+          "source_type": "91c8ab4a-ae26-5f66-9fd5-c0c6c02008a4",
+          "target_id": 819,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1670,
+          "source_type": "de5504f9-bf82-5a8b-b029-e54d8ac8d9af",
+          "target_id": 802,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1679,
+          "source_type": "1cded8ac-2576-547f-b49a-c61f8bc1fc45",
+          "target_id": 820,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1688,
+          "source_type": "4e3b90aa-7812-5705-aee9-ee20cf45965e",
+          "target_id": 822,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1697,
+          "source_type": "b35e3916-c36d-5fe8-a7d2-dd1f03300292",
+          "target_id": 823,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1706,
+          "source_type": "10e209a9-09b5-5213-8aef-307b4ebaaae1",
+          "target_id": 852,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1715,
+          "source_type": "13928d69-5fee-5c4a-9887-d365f4011f73",
+          "target_id": 1371,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1724,
+          "source_type": "fed80ab6-78e8-5ebd-9a91-f1d06cd481dd",
+          "target_id": 1372,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1725,
+          "source_type": "StringConcatenate",
+          "target_id": 1158,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1734,
+          "source_type": "CustomCombo",
+          "target_id": 1735,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1736,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1735,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1736,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1735,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 820,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1737,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1761,
+          "source_type": "VRPLCharacterBundleV2",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1841,
+          "source_type": "VRPLLegacyPoseGateV2",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1873,
+          "source_type": "StringConcatenate",
+          "target_id": 1874,
+          "target_type": "MFDIGETextBlock"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1874,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 1875,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 1874,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Plug-ins Assembler - Render Settings V2.7",
+          "source_id": 830,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1898,
+          "target_type": "VRPLExecutionCompilerV27"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1273,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1274,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1275,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1276,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1274,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1277,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1278,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1279,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1280,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1281,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1282,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1283,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1284,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1285,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1286,
+          "source_type": "CustomCombo",
+          "target_id": 1300,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Primary Material",
+          "source_id": 1300,
+          "source_type": "VIPER_ExpressionSwitchCaseDynamic",
+          "target_id": 1306,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1329,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1330,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1331,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1332,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1330,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1333,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1334,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1335,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1336,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1337,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1338,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1339,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1340,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1341,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1342,
+          "source_type": "CustomCombo",
+          "target_id": 1356,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Secondary Material",
+          "source_id": 1356,
+          "source_type": "VIPER_ExpressionSwitchCaseDynamic",
+          "target_id": 1357,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1439,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1440,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1441,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1442,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1440,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1443,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1444,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1445,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1446,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1447,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1448,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1449,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1450,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1451,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1452,
+          "source_type": "CustomCombo",
+          "target_id": 1466,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Ternary Material",
+          "source_id": 1466,
+          "source_type": "VIPER_ExpressionSwitchCaseDynamic",
+          "target_id": 1467,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1497,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1498,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1499,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1500,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1498,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1501,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1502,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1503,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1504,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1505,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1506,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1507,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1508,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1509,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1510,
+          "source_type": "CustomCombo",
+          "target_id": 1524,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Quaternary Material",
+          "source_id": 1524,
+          "source_type": "VIPER_ExpressionSwitchCaseDynamic",
+          "target_id": 1525,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "3D Isometric Projection Transformation Settings",
+          "source_id": 1556,
+          "source_type": "CustomCombo",
+          "target_id": 1557,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "3D Isometric Projection Transformation Settings",
+          "source_id": 1554,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1557,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "3D Isometric Projection Transformation Settings",
+          "source_id": 1554,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1557,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "3D Isometric Projection Transformation Settings",
+          "source_id": 1555,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1557,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "3D Isometric Projection Transformation Settings",
+          "source_id": 1557,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1558,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Shaded Render Settings",
+          "source_id": 1565,
+          "source_type": "CustomCombo",
+          "target_id": 1566,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Shaded Render Settings",
+          "source_id": 1563,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1566,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Shaded Render Settings",
+          "source_id": 1563,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1566,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Shaded Render Settings",
+          "source_id": 1564,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1566,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Shaded Render Settings",
+          "source_id": 1566,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1567,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Flat Shading Render Settings",
+          "source_id": 1574,
+          "source_type": "CustomCombo",
+          "target_id": 1575,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Flat Shading Render Settings",
+          "source_id": 1572,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1575,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Flat Shading Render Settings",
+          "source_id": 1572,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1575,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Flat Shading Render Settings",
+          "source_id": 1573,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1575,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Flat Shading Render Settings",
+          "source_id": 1575,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1576,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Ambient Occlusion Map Generation Settings",
+          "source_id": 1583,
+          "source_type": "CustomCombo",
+          "target_id": 1584,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Ambient Occlusion Map Generation Settings",
+          "source_id": 1581,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1584,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Ambient Occlusion Map Generation Settings",
+          "source_id": 1581,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1584,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Ambient Occlusion Map Generation Settings",
+          "source_id": 1582,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1584,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Ambient Occlusion Map Generation Settings",
+          "source_id": 1584,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1585,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Screen-Space Albedo Map Generation Settings",
+          "source_id": 1592,
+          "source_type": "CustomCombo",
+          "target_id": 1593,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Screen-Space Albedo Map Generation Settings",
+          "source_id": 1590,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1593,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Screen-Space Albedo Map Generation Settings",
+          "source_id": 1590,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1593,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Screen-Space Albedo Map Generation Settings",
+          "source_id": 1591,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1593,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Screen-Space Albedo Map Generation Settings",
+          "source_id": 1593,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1594,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric X-Ray Render Settings",
+          "source_id": 1601,
+          "source_type": "CustomCombo",
+          "target_id": 1602,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric X-Ray Render Settings",
+          "source_id": 1599,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1602,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric X-Ray Render Settings",
+          "source_id": 1599,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1602,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric X-Ray Render Settings",
+          "source_id": 1600,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1602,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric X-Ray Render Settings",
+          "source_id": 1602,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1603,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Wireframe Render Settings",
+          "source_id": 1610,
+          "source_type": "CustomCombo",
+          "target_id": 1611,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Wireframe Render Settings",
+          "source_id": 1608,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1611,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Wireframe Render Settings",
+          "source_id": 1608,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1611,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Wireframe Render Settings",
+          "source_id": 1609,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1611,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Wireframe Render Settings",
+          "source_id": 1611,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1612,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Depth Map Settings",
+          "source_id": 1619,
+          "source_type": "CustomCombo",
+          "target_id": 1620,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Depth Map Settings",
+          "source_id": 1617,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1620,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Depth Map Settings",
+          "source_id": 1617,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1620,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Depth Map Settings",
+          "source_id": 1618,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1620,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Depth Map Settings",
+          "source_id": 1620,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1621,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Measurement Plane Settings",
+          "source_id": 1628,
+          "source_type": "CustomCombo",
+          "target_id": 1629,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Measurement Plane Settings",
+          "source_id": 1626,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1629,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Measurement Plane Settings",
+          "source_id": 1626,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1629,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Measurement Plane Settings",
+          "source_id": 1627,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1629,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Measurement Plane Settings",
+          "source_id": 1629,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1630,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Ground Grid Settings",
+          "source_id": 1637,
+          "source_type": "CustomCombo",
+          "target_id": 1638,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Ground Grid Settings",
+          "source_id": 1635,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1638,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Ground Grid Settings",
+          "source_id": 1635,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1638,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Ground Grid Settings",
+          "source_id": 1636,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1638,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Ground Grid Settings",
+          "source_id": 1638,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1639,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Construction Box Settings",
+          "source_id": 1646,
+          "source_type": "CustomCombo",
+          "target_id": 1647,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Construction Box Settings",
+          "source_id": 1644,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1647,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Construction Box Settings",
+          "source_id": 1644,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1647,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Construction Box Settings",
+          "source_id": 1645,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1647,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Construction Box Settings",
+          "source_id": 1647,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1648,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Isometric Exploded View Settings",
+          "source_id": 1655,
+          "source_type": "CustomCombo",
+          "target_id": 1656,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Exploded View Settings",
+          "source_id": 1653,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1656,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Exploded View Settings",
+          "source_id": 1653,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1656,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Exploded View Settings",
+          "source_id": 1654,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1656,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Isometric Exploded View Settings",
+          "source_id": 1656,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1657,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "VFX Visual Effects Settings",
+          "source_id": 1664,
+          "source_type": "CustomCombo",
+          "target_id": 1665,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "VFX Visual Effects Settings",
+          "source_id": 1662,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1665,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "VFX Visual Effects Settings",
+          "source_id": 1662,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1665,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "VFX Visual Effects Settings",
+          "source_id": 1663,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1665,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "VFX Visual Effects Settings",
+          "source_id": 1665,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1666,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Character Proportion Lock Settings",
+          "source_id": 1673,
+          "source_type": "CustomCombo",
+          "target_id": 1674,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character Proportion Lock Settings",
+          "source_id": 1671,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1674,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character Proportion Lock Settings",
+          "source_id": 1671,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1674,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character Proportion Lock Settings",
+          "source_id": 1672,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1674,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character Proportion Lock Settings",
+          "source_id": 1674,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1675,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Terrain Tile Settings",
+          "source_id": 1682,
+          "source_type": "CustomCombo",
+          "target_id": 1683,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Terrain Tile Settings",
+          "source_id": 1680,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1683,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Terrain Tile Settings",
+          "source_id": 1680,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1683,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Terrain Tile Settings",
+          "source_id": 1681,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1683,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Terrain Tile Settings",
+          "source_id": 1683,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1684,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Contact Plane Settings",
+          "source_id": 1691,
+          "source_type": "CustomCombo",
+          "target_id": 1692,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Contact Plane Settings",
+          "source_id": 1689,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1692,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Contact Plane Settings",
+          "source_id": 1689,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1692,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Contact Plane Settings",
+          "source_id": 1690,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1692,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Contact Plane Settings",
+          "source_id": 1692,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1693,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Skeleton Only Settings",
+          "source_id": 1700,
+          "source_type": "CustomCombo",
+          "target_id": 1701,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Skeleton Only Settings",
+          "source_id": 1698,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1701,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Skeleton Only Settings",
+          "source_id": 1698,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1701,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Skeleton Only Settings",
+          "source_id": 1699,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1701,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Skeleton Only Settings",
+          "source_id": 1701,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1702,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Character A-Pose Auto-Rig Preparation Settings",
+          "source_id": 1709,
+          "source_type": "CustomCombo",
+          "target_id": 1710,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character A-Pose Auto-Rig Preparation Settings",
+          "source_id": 1707,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1710,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character A-Pose Auto-Rig Preparation Settings",
+          "source_id": 1707,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1710,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character A-Pose Auto-Rig Preparation Settings",
+          "source_id": 1708,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1710,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character A-Pose Auto-Rig Preparation Settings",
+          "source_id": 1710,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1711,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "Character T-Pose Auto-Rig Preparation Settings",
+          "source_id": 1718,
+          "source_type": "CustomCombo",
+          "target_id": 1719,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character T-Pose Auto-Rig Preparation Settings",
+          "source_id": 1716,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1719,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character T-Pose Auto-Rig Preparation Settings",
+          "source_id": 1716,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1719,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character T-Pose Auto-Rig Preparation Settings",
+          "source_id": 1717,
+          "source_type": "PrimitiveStringMultiline",
+          "target_id": 1719,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Character T-Pose Auto-Rig Preparation Settings",
+          "source_id": 1719,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 1720,
+          "target_type": "StringConcatenate"
+        },
+        {
+          "scope": "GPT or Gemini SubGraph",
+          "source_id": 1993,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1994,
+          "target_type": "df0c4221-fd61-4e78-aa77-348578b49897"
+        },
+        {
+          "scope": "GPT or Gemini SubGraph",
+          "source_id": 1995,
+          "source_type": "SaveText",
+          "target_id": 1998,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "GPT or Gemini SubGraph",
+          "source_id": 1998,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 2003,
+          "target_type": "VRPLFinalPromptV27"
+        },
+        {
+          "scope": "GPT or Gemini SubGraph",
+          "source_id": 2032,
+          "source_type": "VIPER_BooleanBranch",
+          "target_id": 2030,
+          "target_type": "GPTImageEditSTD_v04"
+        },
+        {
+          "scope": "GPT or Gemini SubGraph",
+          "source_id": 2032,
+          "source_type": "VIPER_BooleanBranch",
+          "target_id": 2001,
+          "target_type": "GeminiImageEditSTD_v04"
+        },
+        {
+          "scope": "GPT or Gemini SubGraph",
+          "source_id": 2033,
+          "source_type": "PrimitiveBoolean",
+          "target_id": 2032,
+          "target_type": "VIPER_BooleanBranch"
+        },
+        {
+          "scope": "Reference Image to VRPL Analysis",
+          "source_id": 2013,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 2014,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Reference Image to VRPL Analysis",
+          "source_id": 2014,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 2009,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        }
+      ]
+    },
+    {
+      "id": "orthographic-views",
+      "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+      "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598",
+      "root_nodes": 42,
+      "subgraph_definitions": 3,
+      "stored_nodes_including_definitions": 61,
+      "node_types": {
+        "MarkdownNote": 2,
+        "GPTImageEditSTD_v04": 1,
+        "GeminiImageEditSTD_v04": 1,
+        "LoadImage": 5,
+        "MFDIGESaveImage": 2,
+        "PrimitiveBoolean": 3,
+        "MFDIGETextBlock": 15,
+        "MFDIGEPromptAssemblerV2": 4,
+        "bc20f3cf-bc3b-4c02-9061-8c08c102040d": 1,
+        "SaveText": 1,
+        "PreviewAny": 13,
+        "PrimitiveStringMultiline": 1,
+        "VIPER_ExpressionSwitchCaseDynamic": 1,
+        "CustomCombo": 1,
+        "ComfySwitchNode": 1,
+        "Note": 3,
+        "0bb5cf27-17be-4db8-ae19-0936482758c5": 1,
+        "MFDIGEPromptAssembler": 1,
+        "SolGPTImageAnalyzerToVRPLGenerator": 2,
+        "286ba497-accf-4dc8-ac32-463ed5a8dc85": 1,
+        "VRPLTargetModelAdapterCompiler": 1
+      },
+      "logic_expression_checks": [
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "front",
+          "expression": "selector == \"0° Front View\"",
+          "status": "valid"
+        },
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "front_left",
+          "expression": "selector == \"45° Front Left View\"",
+          "status": "valid"
+        },
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "left",
+          "expression": "selector == \"90° Anatomical Left View\"",
+          "status": "valid"
+        },
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "back_left",
+          "expression": "selector == \"135° Back Left View\"",
+          "status": "valid"
+        },
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "back",
+          "expression": "selector == \"180° Rear Back View\"",
+          "status": "valid"
+        },
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "back_right",
+          "expression": "selector == \"225° Back Right View\"",
+          "status": "valid"
+        },
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "right",
+          "expression": "selector == \"270° Anatomical Right View\"",
+          "status": "valid"
+        },
+        {
+          "scope": "root",
+          "node_id": 942,
+          "label": "frontright",
+          "expression": "selector == \"315° Font Right View\"",
+          "status": "valid"
+        }
+      ],
+      "relevant_edges": [
+        {
+          "scope": "root",
+          "source_id": 858,
+          "source_type": "GeminiImageEditSTD_v04",
+          "target_id": 865,
+          "target_type": "MFDIGESaveImage"
+        },
+        {
+          "scope": "root",
+          "source_id": 857,
+          "source_type": "GPTImageEditSTD_v04",
+          "target_id": 866,
+          "target_type": "MFDIGESaveImage"
+        },
+        {
+          "scope": "root",
+          "source_id": 943,
+          "source_type": "CustomCombo",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 944,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 944,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 945,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 941,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 946,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 947,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 948,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 949,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 950,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 942,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "root",
+          "source_id": 942,
+          "source_type": "VIPER_ExpressionSwitchCaseDynamic",
+          "target_id": 895,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1006,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 1009,
+          "target_type": "ComfySwitchNode"
+        },
+        {
+          "scope": "root",
+          "source_id": 1007,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 1009,
+          "target_type": "ComfySwitchNode"
+        },
+        {
+          "scope": "root",
+          "source_id": 1009,
+          "source_type": "ComfySwitchNode",
+          "target_id": 895,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 894,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 895,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 1017,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 895,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 895,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1024,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "root",
+          "source_id": 895,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1043,
+          "target_type": "0bb5cf27-17be-4db8-ae19-0936482758c5"
+        },
+        {
+          "scope": "root",
+          "source_id": 1046,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 1043,
+          "target_type": "0bb5cf27-17be-4db8-ae19-0936482758c5"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 901,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 902,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 906,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 901,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 1047,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1026,
+          "target_type": "286ba497-accf-4dc8-ac32-463ed5a8dc85"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 1026,
+          "source_type": "286ba497-accf-4dc8-ac32-463ed5a8dc85",
+          "target_id": 1045,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 1045,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1063,
+          "target_type": "VRPLTargetModelAdapterCompiler"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 1041,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 1042,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 1042,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 1037,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        }
+      ]
+    },
+    {
+      "id": "multi-model-editing",
+      "source": "Multi Models Edit Chain Workflow.json",
+      "sha256": "42f81694f228e2843ad73c58b479c9ecb0e6ad63b909f532726ad3fa48217552",
+      "root_nodes": 63,
+      "subgraph_definitions": 10,
+      "stored_nodes_including_definitions": 238,
+      "node_types": {
+        "33575aaf-ffcc-4cf5-a5f9-c6dbef6548ba": 1,
+        "PrimitiveString": 10,
+        "GeminiImageEditSTD_v04": 1,
+        "GPTImageEditSTD_v04": 1,
+        "32facc54-3e37-418b-9592-8ab99b44ea98": 1,
+        "MarkdownNote": 2,
+        "LoadImage": 4,
+        "dd3232e8-4931-484c-bd2e-1bc102842962": 1,
+        "PreviewAny": 28,
+        "d40a50ff-ea2a-4f5b-bebe-d181b6bbe394": 1,
+        "38eaa23a-4e7c-4cfa-8c2c-eaa3d9e64ea2": 1,
+        "SaveText": 4,
+        "PrimitiveStringMultiline": 4,
+        "SaveImage": 2,
+        "VRPLTargetModelAdapterCompiler": 4,
+        "GrokImageEditSTD_v04": 1,
+        "MFDIGETextBlock": 26,
+        "2c7ea42c-05f8-4177-94c0-90a1ca94fa8e": 1,
+        "6ecc0932-433c-42ab-b7fb-e73bdc129970": 1,
+        "60837f04-fe29-425d-872c-2c75543f40ed": 1,
+        "MFDIGEPromptAssemblerV2": 9,
+        "d9dd880e-a831-45b6-812f-dee6afec4f7a": 1,
+        "e2ad88f9-f88b-4415-bd09-c6e9a5abe24e": 1,
+        "PreviewImage": 2,
+        "FluxKontextImageScale": 3,
+        "UNETLoader": 1,
+        "CLIPLoader": 1,
+        "LoraLoaderModelOnly": 1,
+        "PrimitiveBoolean": 3,
+        "PrimitiveInt": 11,
+        "ComfySwitchNode": 8,
+        "FluxGuidance": 1,
+        "CLIPTextEncode": 1,
+        "VAELoader": 2,
+        "VAEEncode": 7,
+        "ReferenceLatent": 5,
+        "RandomNoise": 1,
+        "BasicGuider": 2,
+        "KSamplerSelect": 1,
+        "Flux2Scheduler": 1,
+        "EmptyFlux2LatentImage": 1,
+        "SamplerCustomAdvanced": 1,
+        "VAEDecode": 3,
+        "ComfyMathExpression": 2,
+        "PrimitiveFloat": 1,
+        "CustomCombo": 17,
+        "VIPER_BooleanGate": 7,
+        "Note": 5,
+        "KSampler": 1,
+        "ApplyIPAdapterSD3": 2,
+        "IPAdapterSD3Loader": 2,
+        "CheckpointLoaderSimple": 4,
+        "CLIPVisionLoader": 2,
+        "CLIPVisionEncode": 2,
+        "TripleCLIPLoader": 2,
+        "CLIPTextEncodeSD3": 4,
+        "ResizeAndPadImage": 6,
+        "SDTurboScheduler": 1,
+        "ModelSamplingSD3": 1,
+        "KSamplerAdvanced": 1,
+        "UpscaleModelLoader": 2,
+        "ImageUpscaleWithModel": 2,
+        "ImageSharpen": 4,
+        "MFDIGEPromptAssembler": 2,
+        "SolGPTImageAnalyzerToVRPLGenerator": 4,
+        "VIPER_ExpressionSwitchCaseDynamic": 1,
+        "VIPER_ExpressionSwitchCase": 1
+      },
+      "logic_expression_checks": [
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 815,
+          "label": "shaded",
+          "expression": "selector == \"Shaded\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 815,
+          "label": "flat",
+          "expression": "selector == \"Flat\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 815,
+          "label": "albedo",
+          "expression": "selector == \"Albedo\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 815,
+          "label": "occlusion",
+          "expression": "selector == \"Occlusion\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 815,
+          "label": "xray",
+          "expression": "selector == \"Xray\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 815,
+          "label": "wireframe",
+          "expression": "selector == \"Wireframe\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 815,
+          "label": "depth",
+          "expression": "selector == \"Depth\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 825,
+          "label": "no_supoport",
+          "expression": "selector == \"No Support\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 825,
+          "label": "contact_plane",
+          "expression": "selector == \"Contact Plane\"",
+          "status": "valid"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "node_id": 825,
+          "label": "terrain_tile",
+          "expression": "selector == \"Terrain Tile\"",
+          "status": "valid"
+        }
+      ],
+      "relevant_edges": [
+        {
+          "scope": "root",
+          "source_id": 794,
+          "source_type": "SaveText",
+          "target_id": 793,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 700,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 795,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 795,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 790,
+          "target_type": "60837f04-fe29-425d-872c-2c75543f40ed"
+        },
+        {
+          "scope": "root",
+          "source_id": 793,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 591,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "root",
+          "source_id": 836,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 832,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 835,
+          "source_type": "e2ad88f9-f88b-4415-bd09-c6e9a5abe24e",
+          "target_id": 832,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 832,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 833,
+          "target_type": "d9dd880e-a831-45b6-812f-dee6afec4f7a"
+        },
+        {
+          "scope": "root",
+          "source_id": 834,
+          "source_type": "SaveText",
+          "target_id": 840,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 835,
+          "source_type": "e2ad88f9-f88b-4415-bd09-c6e9a5abe24e",
+          "target_id": 840,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 840,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 841,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "root",
+          "source_id": 835,
+          "source_type": "e2ad88f9-f88b-4415-bd09-c6e9a5abe24e",
+          "target_id": 795,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "root",
+          "source_id": 835,
+          "source_type": "e2ad88f9-f88b-4415-bd09-c6e9a5abe24e",
+          "target_id": 793,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Flux Image Edit STD",
+          "source_id": 553,
+          "source_type": "VIPER_BooleanGate",
+          "target_id": 204,
+          "target_type": "FluxKontextImageScale"
+        },
+        {
+          "scope": "Flux Image Edit STD",
+          "source_id": 552,
+          "source_type": "VIPER_BooleanGate",
+          "target_id": 432,
+          "target_type": "FluxKontextImageScale"
+        },
+        {
+          "scope": "Flux Image Edit STD",
+          "source_id": 551,
+          "source_type": "VIPER_BooleanGate",
+          "target_id": 437,
+          "target_type": "FluxKontextImageScale"
+        },
+        {
+          "scope": "Stable Diffusion Single Image Edit STD",
+          "source_id": 401,
+          "source_type": "VIPER_BooleanGate",
+          "target_id": 412,
+          "target_type": "ResizeAndPadImage"
+        },
+        {
+          "scope": "Stable Diffusion Edit STD",
+          "source_id": 479,
+          "source_type": "VIPER_BooleanGate",
+          "target_id": 483,
+          "target_type": "ResizeAndPadImage"
+        },
+        {
+          "scope": "Stable Diffusion Edit STD",
+          "source_id": 489,
+          "source_type": "VIPER_BooleanGate",
+          "target_id": 490,
+          "target_type": "ResizeAndPadImage"
+        },
+        {
+          "scope": "Stable Diffusion Edit STD",
+          "source_id": 502,
+          "source_type": "VIPER_BooleanGate",
+          "target_id": 503,
+          "target_type": "ResizeAndPadImage"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 651,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 652,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 656,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 651,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 766,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 767,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 771,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 766,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 788,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 789,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 789,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 784,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 800,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 801,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator",
+          "source_id": 801,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 796,
+          "target_type": "SolGPTImageAnalyzerToVRPLGenerator"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 810,
+          "source_type": "CustomCombo",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 811,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 811,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 817,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 807,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 806,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 813,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 814,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 816,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 815,
+          "target_type": "VIPER_ExpressionSwitchCaseDynamic"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 821,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 823,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 824,
+          "source_type": "CustomCombo",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 823,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 803,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 804,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 818,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 809,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 825,
+          "source_type": "VIPER_ExpressionSwitchCase",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 812,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 805,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 829,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 829,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 828,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 829,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 815,
+          "source_type": "VIPER_ExpressionSwitchCaseDynamic",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 819,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 802,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 830,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 830,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 827,
+          "target_type": "PreviewAny"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 822,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 831,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 808,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 831,
+          "target_type": "MFDIGEPromptAssemblerV2"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 831,
+          "source_type": "MFDIGEPromptAssemblerV2",
+          "target_id": 825,
+          "target_type": "VIPER_ExpressionSwitchCase"
+        }
+      ]
+    },
+    {
+      "id": "retro-cyber-city",
+      "source": "Retro Cyber City Filter Robot Transform Workflow.json",
+      "sha256": "fa2a358075a03fab0f22a6ee1e6ebfc077da64919b0da332a08e8e46725a7275",
+      "root_nodes": 44,
+      "subgraph_definitions": 0,
+      "stored_nodes_including_definitions": 44,
+      "node_types": {
+        "LoadImage": 2,
+        "SaveImage": 12,
+        "GPTImageEditExtended": 4,
+        "GeminiImageEditExtended": 8,
+        "PreviewAny": 8,
+        "MFDIGETextBlock": 2,
+        "MFDIGEPromptAssembler": 8
+      },
+      "logic_expression_checks": [],
+      "relevant_edges": [
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 139,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 139,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 107,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 140,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 140,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 121,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 142,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 123,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 142,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 143,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 120,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 143,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 144,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 119,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 144,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 145,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 124,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 145,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 146,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 113,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 146,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 147,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 111,
+          "target_type": "GeminiImageEditExtended"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 147,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 139,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 140,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 144,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 143,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 142,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 147,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 146,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 148,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 145,
+          "target_type": "MFDIGEPromptAssembler"
+        }
+      ]
+    },
+    {
+      "id": "grok-panel",
+      "source": "Grok Panel Workflow.json",
+      "sha256": "45674b4434206ae3b52a06357bcba75c6285be7dd698cce7ad5a769e4160ab01",
+      "root_nodes": 25,
+      "subgraph_definitions": 1,
+      "stored_nodes_including_definitions": 26,
+      "node_types": {
+        "LoadImage": 3,
+        "GrokImageEditExtended": 1,
+        "SaveImage": 1,
+        "MFDIGEPromptAssembler": 2,
+        "MFDIGETextBlock": 12,
+        "Note": 2,
+        "519c886c-0d05-4246-a31d-6463f7c4711e": 1,
+        "VRPLTargetModelAdapterCompiler": 1,
+        "MFDIGEPromptGuard": 1,
+        "PreviewAny": 1,
+        "CustomCombo": 1
+      },
+      "logic_expression_checks": [],
+      "relevant_edges": [
+        {
+          "scope": "root",
+          "source_id": 10,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 8,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 14,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 8,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 27,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 8,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 29,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 8,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 134,
+          "source_type": "519c886c-0d05-4246-a31d-6463f7c4711e",
+          "target_id": 8,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 135,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 136,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 25,
+          "source_type": "MFDIGETextBlock",
+          "target_id": 136,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 136,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 8,
+          "target_type": "MFDIGEPromptAssembler"
+        },
+        {
+          "scope": "root",
+          "source_id": 8,
+          "source_type": "MFDIGEPromptAssembler",
+          "target_id": 137,
+          "target_type": "VRPLTargetModelAdapterCompiler"
+        },
+        {
+          "scope": "root",
+          "source_id": 137,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 138,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 137,
+          "source_type": "VRPLTargetModelAdapterCompiler",
+          "target_id": 138,
+          "target_type": "MFDIGEPromptGuard"
+        },
+        {
+          "scope": "root",
+          "source_id": 138,
+          "source_type": "MFDIGEPromptGuard",
+          "target_id": 2,
+          "target_type": "GrokImageEditExtended"
+        }
+      ]
+    }
+  ]
+}

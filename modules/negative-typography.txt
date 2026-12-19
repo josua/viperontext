@@ -1,0 +1,5 @@
+[NEGATIVE_TYPOGRAPHY]
+
+remaining or regenerated text, pseudo-text, letters, numbers, units, labels, captions, serials, screen text, meter text, engraved, embossed or illuminated glyphs, gibberish, replacement text, ghost or blurred text, text-shaped color, light, shadow or reflection.
+
+removed controls, missing components, empty screens or meters, white holes, flat replacement patches.

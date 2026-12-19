@@ -1,0 +1,18 @@
+vipertext: 0.2
+name: Two Target Material Assignment
+type: plug-in
+kind: material
+state: locked
+
+textures:
+  material: MET-025
+  target: panel, external frame
+
+  material: MET-017
+  target: buttons, knobs
+
+rules:
+  apply each material only to its named targets.
+  preserve target geometry and all non-target materials.
+  keep the two materials visually distinct.
+  never print material names or identifiers on the image.

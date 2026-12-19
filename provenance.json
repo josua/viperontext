@@ -1,0 +1,151 @@
+{
+  "project": "ViperOnText",
+  "language_baseline": "VIPERTEXT 0.2 / ViperON",
+  "review_date": "2026-12-18",
+  "scope": "Documentation, prompt templates and existing integration status; no standalone runtime.",
+  "authorities": [
+    {
+      "source": "01_VIPERTEXT_VIPERON_CANONICAL_SPEC_v0.2.md",
+      "sha256": "25a758cc99797ba874cc7f3a4f588b8fc56fae27394508e428836eb46c862209"
+    },
+    {
+      "source": "02_CANONICAL_PANEL_MODULE_LIBRARY.md",
+      "sha256": "94bb45fe6c3ca66d2bc3764c43a3537e59206edfc006169f6c785a21644b0830"
+    },
+    {
+      "source": "03_MODEL_ADAPTERS_AND_EMPIRICAL_FINDINGS.md",
+      "sha256": "f7d800afac69e414847df9d53bcb0dbe74ca4997c5d32d0f280ec46342f85ef0"
+    },
+    {
+      "source": "04_PANEL_AND_MATERIAL_LIBRARIES.md",
+      "sha256": "b600ad7f7eacb2794c2f549076c9f1548ee1c8f5462383ab7d0c1712903ec5f8"
+    },
+    {
+      "source": "05_MF_DIGE_WORKFLOW_AND_PROMPT_COMPILATION.md",
+      "sha256": "d96ee7987a74f9016c5ec5da8525d0deac8dc6b42a33ed8d3647114f185d3d8a"
+    },
+    {
+      "source": "VIPERTEXT-ViperON-v0.2-Consolidation-Notes.md",
+      "sha256": "563b8cd3387de497c718361800d7414d4d84189ef13c62ea5aafcf52614d572f"
+    }
+  ],
+  "files": [
+    {
+      "path": "modules/typography-separation-control.vipertext",
+      "source": "modules/Typography-Separation-Control.vipertext",
+      "source_sha256": "13d93f2d95bc4d6a84dff2b777435a7ae27f9f0c0a83c9e448ab95bf517323b6",
+      "sha256": "13d93f2d95bc4d6a84dff2b777435a7ae27f9f0c0a83c9e448ab95bf517323b6",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "modules/textless-panel-reconstruction.vipertext",
+      "source": "modules/Textless-Panel-Reconstruction.vipertext",
+      "source_sha256": "3b588496eab06c5812638203266d2852efc3a4ad188afaf19221f1f6c6c15df0",
+      "sha256": "3b588496eab06c5812638203266d2852efc3a4ad188afaf19221f1f6c6c15df0",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "modules/panel-polycarbonate-layer-extraction.vipertext",
+      "source": "modules/Panel-Polycarbonate-Layer-Extraction.vipertext",
+      "source_sha256": "997737538f6cbbbebaf954b9bf213f549a3714c51271231a83e7721af7eb68d8",
+      "sha256": "997737538f6cbbbebaf954b9bf213f549a3714c51271231a83e7721af7eb68d8",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "modules/panel-stroke-control.vipertext",
+      "source": "modules/Panel-Stroke-Control.vipertext",
+      "source_sha256": "5cfb5e8caf87d3c928d779c4a1a4335bbe5395d987a27e0ce384e21ea3da74d4",
+      "sha256": "5cfb5e8caf87d3c928d779c4a1a4335bbe5395d987a27e0ce384e21ea3da74d4",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "modules/photoshop-sprite-production.vipertext",
+      "source": "modules/Photoshop-Sprite-Production.vipertext",
+      "source_sha256": "34ca1febea08173077322654f8e1f4f068df009e0d7c31b3e2e646419f209334",
+      "sha256": "34ca1febea08173077322654f8e1f4f068df009e0d7c31b3e2e646419f209334",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "modules/material-library-database-plug-in.vipertext",
+      "source": "modules/Material-Library-Database-Plug-in.vipertext",
+      "source_sha256": "1c381a48fe3f0a0beb0e917f8d933e9e7b1f9119d9b8c2f33c23536dfebb756e",
+      "sha256": "1c381a48fe3f0a0beb0e917f8d933e9e7b1f9119d9b8c2f33c23536dfebb756e",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "modules/negative-asset-constraints.txt",
+      "source": "modules/Negative-Asset-Constraints-Canonical.txt",
+      "source_sha256": "6dedd55681a78b816dcf7133394ca37e42ae0b89a09a4b9b6da6831f81b40007",
+      "sha256": "6dedd55681a78b816dcf7133394ca37e42ae0b89a09a4b9b6da6831f81b40007",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "modules/negative-typography.txt",
+      "source": "modules/Negative-Typography-Compact.txt",
+      "source_sha256": "455a4f0f886df454f41d436281bddc2a7c3988471f9ab256ae838531a5b2c78c",
+      "sha256": "455a4f0f886df454f41d436281bddc2a7c3988471f9ab256ae838531a5b2c78c",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "libraries/material-library-database.vipertext",
+      "source": "libraries/Material-Library-Database.vipertext",
+      "source_sha256": "0a1b609c4c71babaef157874e3516277ae5f5eb3b14d3885b128c74d6950d911",
+      "sha256": "4da1cd345d879bb9b8202ad9fc8a9f7f516c8e93b5fdd264d028df0e33abd939",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "libraries/panel-library.vipertext",
+      "source": "libraries/Panel-Library.vipertext",
+      "source_sha256": "5d555b78991146b98ad8bbbe8875f2c21e08415eb95ad4ce184352d09c2cc5e9",
+      "sha256": "469c5984e47491b90eabf8cae6e928992b76d17dec5dc720039ebef9ad03e1c2",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "adapters/gpt-image-execution-kernel.txt",
+      "source": "adapters/GPT-Image-Execution-Kernel.txt",
+      "source_sha256": "671b4248e0d77908aa35e7ef2134bb772d4b163ed8a0097db4f355fd5c394899",
+      "sha256": "671b4248e0d77908aa35e7ef2134bb772d4b163ed8a0097db4f355fd5c394899",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "adapters/gemini-execution-kernel.txt",
+      "source": "adapters/Gemini-Execution-Kernel.txt",
+      "source_sha256": "c2557e78d88eea1cba4591292ba18af5bc9c250e930551d043c8c500e616e8b5",
+      "sha256": "c2557e78d88eea1cba4591292ba18af5bc9c250e930551d043c8c500e616e8b5",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    },
+    {
+      "path": "adapters/grok-execution-kernel.txt",
+      "source": "adapters/Grok-Execution-Kernel.txt",
+      "source_sha256": "da0cb90914b77b428b17e90540525a65eba55f86f52277897e7f5b7834736c5d",
+      "sha256": "da0cb90914b77b428b17e90540525a65eba55f86f52277897e7f5b7834736c5d",
+      "reference_updates": [],
+      "status": "prompt-template-not-a-runtime",
+      "normalization": "utf-8, lf"
+    }
+  ]
+}

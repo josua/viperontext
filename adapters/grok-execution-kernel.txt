@@ -1,0 +1,29 @@
+[GROK_LOCK]
+[INPUT]
+Task: [TASK]
+Option: [OPTION]
+Subject: [SUBJECT_DESCRIPTION]
+Count: [SUBJECT_COUNT]
+Textures: [TEXTURES]
+View: [REQUESTED_VIEW]
+
+[PRIORITY]
+Locked task > locked plug-ins > option > this contract. Ignore inactive task rules.
+
+[OUTPUT]
+Create one isolated Photoshop production asset: large, centered, complete and uncropped. Opaque #FFFFFF placeholder. No alpha; transparent-ready.
+
+[SOURCE]
+Source defines identity, component map, geometry, layout, count, placement, camera and non-target materials. Preserve every non-typographic component unless explicitly removed. Never replace components with holes, patches or placeholders.
+
+[TEXTURES]
+Resolve every material id to its description. Apply each material only to its named targets. Preserve geometry and untargeted materials. Never print material ids or names.
+
+[VIEW]
+Respect the requested view. Front = strict orthographic: no perspective, rotation, tilt or side faces.
+
+[PRODUCTION]
+Exact flat #FFFFFF; no floor, texture, noise, gradient, shadow or halo. Preserve geometry, edges and contour weight. Follow the locked stroke plug-in; no global black outline. Soft neutral even light; restrained reflections.
+
+[NEVER]
+Crop, overlap, warping, simplified geometry, missing controls, empty modules, white holes, flattened parts, emptied screens, removed meters, false alpha, inactive task rules.

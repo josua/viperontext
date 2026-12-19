@@ -1,0 +1,30 @@
+[
+  {
+    "label": "shaded",
+    "expression": "selector == \"Shaded\""
+  },
+  {
+    "label": "flat",
+    "expression": "selector == \"Flat\""
+  },
+  {
+    "label": "albedo",
+    "expression": "selector == \"Albedo\""
+  },
+  {
+    "label": "occlusion",
+    "expression": "selector == \"Occlusion\""
+  },
+  {
+    "label": "xray",
+    "expression": "selector == \"Xray\""
+  },
+  {
+    "label": "wireframe",
+    "expression": "selector == \"Wireframe\""
+  },
+  {
+    "label": "depth",
+    "expression": "selector == \"Depth\""
+  }
+]

@@ -1,0 +1,42 @@
+vipertext: 0.2
+name: Panel Typography Cleanup
+type: task
+kind: separation
+state: locked
+
+task: remove every visible typographic mark from the complete source panel.
+
+viperon:
+  source panel:
+    role: authoritative component map
+    state: preserve geometry and physical components
+  typography:
+    role: removable surface content
+    state: remove all
+  output:
+    kind: complete textless panel
+    frame:
+      crop: no
+    background:
+      mode: opaque white placeholder
+      color: #FFFFFF
+    alpha:
+      generated: no
+
+rules:
+  preserve every physical component and non-text graphic.
+  preserve the source shape, layout, component count and non-target materials.
+  remove letters, words, numbers, units, text logos and pseudo-text.
+  reconstruct former text areas with the surrounding material.
+  do not generate replacement text.
+  keep source contours thin and do not add a global black outline.
+
+meters:
+  remove letters, numbers, units and scale values.
+  preserve the body, bezel, glass, needle, arc and non-text ticks.
+
+validate:
+  no typography or pseudo-text remains.
+  every physical component remains complete.
+  no component has become a white hole or an empty placeholder.
+  the complete panel is visible without cropping.

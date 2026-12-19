@@ -1,0 +1,46 @@
+vipertext: 0.2
+name: Isolated Audio Controller
+type: task
+kind: production
+state: locked
+
+task: create one compact desktop audio controller as a complete isolated production image.
+
+viperon:
+  subject:
+    description: rectangular audio controller with two rotary knobs and one small rectangular screen
+    count: 1
+  camera:
+    requested view: front
+    projection: orthographic
+    rotation: none
+    perspective: none
+  output:
+    frame:
+      crop: no
+    subject:
+      visibility: complete
+      placement: center
+    background:
+      mode: opaque white placeholder
+      color: #FFFFFF
+    alpha:
+      generated: no
+
+materials:
+  enclosure: lightly brushed silver-grey titanium
+  knobs: dark charcoal-grey gunmetal
+  screen: dark glass with one simple non-text horizontal signal line
+
+rules:
+  show exactly two knobs and one screen.
+  keep the subject centered with a visible white margin on every side.
+  use soft neutral even light and restrained reflections.
+  do not add typography, logos or decorative text.
+  do not add a floor, horizon, cast shadow or grey halo to the white background.
+
+validate:
+  there is exactly one complete controller.
+  two knobs and one screen are visible.
+  the view is frontal without visible side faces.
+  the background is uniform opaque white.
