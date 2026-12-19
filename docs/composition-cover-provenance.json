@@ -19,5 +19,14 @@
     "bytes": 845318,
     "width": 1600,
     "height": 1600
+  },
+  {
+    "path": "compositions/videoprojector-study/assets/projector-exploded-preview.webp",
+    "source_provenance": "compositions/videoprojector-study/asset-provenance.json",
+    "operation": "Existing transparent exploded projector preview reused as the homepage cover; full framing and alpha retained; asset bytes unchanged",
+    "sha256": "587be0759ebe9ce50be6429138ccf9979b08fe32eca3b384b1f4139bbe22c40a",
+    "bytes": 320460,
+    "width": 1600,
+    "height": 1600
   }
 ]
