@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 2,
+  "id": "atlas-citadel-001",
+  "title": "The Citadels of the Storm",
+  "collection": "The Unfolding Atlas",
+  "signature": "Explore · Create · Develop",
+  "formats": {
+    "web": "index.html",
+    "portable": "Created by the page's Export HTML control"
+  },
+  "media": [
+    {
+      "path": "assets/ambience-exploration.mp3",
+      "kind": "audio",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 4321196,
+      "sha256": "b7465f888628d094daef0312b7b2a7a9dc05f155b605d3ab3932a526e40dedd2"
+    },
+    {
+      "path": "assets/ambience-siege.mp3",
+      "kind": "audio",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 4321196,
+      "sha256": "8efd0f6e32993c1f0dfbffa6bed175cb4fb7ddd9b33a79254f54daa447cd6eb5"
+    },
+    {
+      "path": "assets/balthazar-gorgath-dragon-negotiation.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 250119,
+      "sha256": "33348c4459aa4e93aeb9f99a477e57b82e100f1d96b159b3d245ba8030d8baa4"
+    },
+    {
+      "path": "assets/balthazar-gorgath-dragon-negotiation.mp4",
+      "kind": "video",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 4751991,
+      "sha256": "ee1b8b6b669818179fff253591ae57463cdbe39e4e1eff56801cd52ea455d03c"
+    },
+    {
+      "path": "assets/balthazar-gorgath-hydra-dragon-treasure.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 361770,
+      "sha256": "1fbb642f0cd56ab4f4cbdf14bc7139588105c922338c400c71f65756a7071da9"
+    },
+    {
+      "path": "assets/balthazar-gorgath-hydra-dragon-treasure.mp4",
+      "kind": "video",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 2853897,
+      "sha256": "02322d863249769b1e16250b1aa22db28471682d8fb7967dd0b565c195ba34c0"
+    },
+    {
+      "path": "assets/balthazar-gorgath-hydra-fly-through.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 82161,
+      "sha256": "ac344ea4d2309720f6ceb1d0b78878a21c70c98ab8cbecce06bec1edd32f211b"
+    },
+    {
+      "path": "assets/balthazar-gorgath-hydra-fly-through.mp4",
+      "kind": "video",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 5026828,
+      "sha256": "7ecf69a4ee157d136bced21d46e12c426c276e2d1789489e1bac548c3ffa3f6f"
+    },
+    {
+      "path": "assets/camelot-castle-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 821449,
+      "sha256": "71c0c1956c2aed77f52303eebbae04d4ef74078f183233f90af4859e529778fb"
+    },
+    {
+      "path": "assets/camelot-castle-josua.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 1045655,
+      "sha256": "220ca7ea00dfd40cc91d209c3cbafea5b322c000f483eb2a31ded0adf01e2a7f"
+    },
+    {
+      "path": "assets/camelot-pass-one.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 695676,
+      "sha256": "8912892c4a279ea905b3b6897bb9c0edbc9e878e23d39be9d8810bf44986ad0a"
+    },
+    {
+      "path": "assets/camelot-pass-three.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 747116,
+      "sha256": "700cd8cf566290783935cc2a8e92d89b8ec6c50d099e78b4a5757de485bddd3e"
+    },
+    {
+      "path": "assets/camelot-pass-two.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 706601,
+      "sha256": "77d959a51311ba657b65877cf67d3e278e6edb4ccb1f933f59f02e2990dde1f8"
+    },
+    {
+      "path": "assets/castle-ao-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 298373,
+      "sha256": "6999af980bee8e742f984e56f14e1930f61f568b0a5b6396e8f6ab0dee4ade60"
+    },
+    {
+      "path": "assets/castle-ao-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 512632,
+      "sha256": "e18c2a9ac0642887191e4d99559090b6fa4d2e9f32832deb4e5cc9c9b2207573"
+    },
+    {
+      "path": "assets/castle-explode.mp4",
+      "kind": "video",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 2767558,
+      "sha256": "f5e0adb909274b3c4bcbc9e90b73352eb15f2bf1b8e1572eae5ec8a84d93e16f"
+    },
+    {
+      "path": "assets/castle-final-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 652630,
+      "sha256": "e52aaa226f26fe08effa914c837f0c5f1b84d1cdfbffc9d6f4e0f5f71a55cfc4"
+    },
+    {
+      "path": "assets/castle-final-gpt.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 914989,
+      "sha256": "cda98d44d969e1692230d8ea1ff9cb8a2226015d3490b9786af7bcdaf53ce706"
+    },
+    {
+      "path": "assets/castle-final-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 693977,
+      "sha256": "09983ddf01516079269858ee35d96aa117ed83e9ea6c33a14c6617376b4f6dff"
+    },
+    {
+      "path": "assets/castle-six-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 454507,
+      "sha256": "94e71cf7c63abba94ac006f8585bd48d19ccd0653821fb5e69e90d6fcb876506"
+    },
+    {
+      "path": "assets/castle-six-gpt.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 818296,
+      "sha256": "2421b59af87ee31ffe1606f5c670929840b726dbda7db032122e3b44ec573ee8"
+    },
+    {
+      "path": "assets/castle-six-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 718283,
+      "sha256": "060e7e6b96a832f10cf63092c0a14aeb980ccc3514ee4ee97d2c739042f021e2"
+    },
+    {
+      "path": "assets/castle-white-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 658121,
+      "sha256": "b0ae731f6bcf3d64d2163f2139334c8f36aa45aba2006573cb7505f5974de986"
+    },
+    {
+      "path": "assets/castle-white-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 622816,
+      "sha256": "ca27b877855ebd3a794cd8f66ce1c393246723420bdd140df150f7ed8187a337"
+    },
+    {
+      "path": "assets/catapult-concept.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 386069,
+      "sha256": "4344a262ce11dbd0a289a2caecc2dfee82b2c1805d14aa37a90730bc3309de66"
+    },
+    {
+      "path": "assets/catapult-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 469324,
+      "sha256": "7e61bc5a87e4a2bbfc6694b3410266dd7be9293d2413dc6c14fd7c00f53e9eeb"
+    },
+    {
+      "path": "assets/catapult-gpt.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 793982,
+      "sha256": "0975bd3a5861a38d898ee3308c0e800eecb34b8730d28baa713936a802fea5a8"
+    },
+    {
+      "path": "assets/catapult-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 385347,
+      "sha256": "e2fc4edbbbe9544c0eba8434469ee44d7e5e88b680c529f5ccd5ef9205eaffd8"
+    },
+    {
+      "path": "assets/defender-dragon-awakened.webp",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 131886,
+      "sha256": "8a1791455bf306dd61f01c9df94fdfdf64ae7016f40453f2c70e6f9fd23bf4b0"
+    },
+    {
+      "path": "assets/defender-dragon.webp",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 90672,
+      "sha256": "77496d66f80160a421ea9f3d58610d2e326c0995f85f77c8c75355bf0bf6eb96"
+    },
+    {
+      "path": "assets/defender-knight.webp",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 154448,
+      "sha256": "6c3700fba503d32cc19f42a9758889d2e806b95d7a448028cccafe5b9957629c"
+    },
+    {
+      "path": "assets/negotiation-balthazar-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 977057,
+      "sha256": "ac9c10d11f4130c998e827569a8fb308111e4c5c48a3eecaed75e51140a7fd9d"
+    },
+    {
+      "path": "assets/negotiation-city-guardian.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 850002,
+      "sha256": "96e81cb519d72f0e733b49d943996c62a03977d2cccd06e2cbda758c47222839"
+    },
+    {
+      "path": "assets/negotiation-dragon-gold.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 831406,
+      "sha256": "85846df743b4ae2014b49f5477cc81f1c24c75d08d7298ba285599aad83a94ba"
+    },
+    {
+      "path": "assets/negotiation-guardian-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 963244,
+      "sha256": "87b84366219d07323413f30df0829d597ed2ef4e9bcfd2a51827c4f6e223f0b8"
+    },
+    {
+      "path": "assets/negotiation-horned-guardian.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 962655,
+      "sha256": "cb6120e2d96ce82ea766ebebc7ca45b77d9022189c14d8722db69a0e6c0b459a"
+    },
+    {
+      "path": "assets/negotiation-stormforged.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 1033704,
+      "sha256": "c0f8008a6044c9fea0335ad46d17463bd65ee4fa5f6b5ad780880b9372ec64f9"
+    },
+    {
+      "path": "assets/raider-goblin.webp",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 191132,
+      "sha256": "055ebd81494e90213b027ef1277ba9b43d209ae6f8fef3f16bcf50b7d278c827"
+    },
+    {
+      "path": "assets/raider-orc.webp",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 235320,
+      "sha256": "7b2d9467120b2682bbab05f3918ab9e8b0a333108e55a9e336e555f09f65c080"
+    },
+    {
+      "path": "assets/realm-01.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 409056,
+      "sha256": "fb079683019441d1b419ebbad25e2cde1fab548ac55f85da83a66d311eb9aa94"
+    },
+    {
+      "path": "assets/realm-02.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 400863,
+      "sha256": "f968e00dda6332d691135223c25c2fce7b784306993712b62d6bef030bad6266"
+    },
+    {
+      "path": "assets/realm-03.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 581040,
+      "sha256": "2a457913d1e28bd1faa499bf4785b8bc051cea3cd58807f60c2fa6fbd0aa59ec"
+    },
+    {
+      "path": "assets/realm-04.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 414366,
+      "sha256": "99bd6b868bc000fc05e0a10b49f3aee53ba3301cbdbd176bb6f44adccfde3aa0"
+    },
+    {
+      "path": "assets/trebuchet-concept.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 248639,
+      "sha256": "ba749081e43b3805c6fb223df0d37b8ac33c27c3ebb15d5cc9a85fea566ce88d"
+    },
+    {
+      "path": "assets/trebuchet-gemini.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 578327,
+      "sha256": "0161700d23309c6ae2bc6298b1854f58718b0f38a71c28adc2f462517368b874"
+    },
+    {
+      "path": "assets/trebuchet-gpt.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 906856,
+      "sha256": "9b93c8a9b093ba41a6b2eae06d428203459cd770eead1f83a1418ce72ff56258"
+    },
+    {
+      "path": "assets/trebuchet-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 558235,
+      "sha256": "be3a092e73227a92378b8aa974439af0f43e015ccd30fb4f0a2e7021e3ff7f82"
+    },
+    {
+      "path": "assets/village-balthazar.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 613226,
+      "sha256": "0a2b3032d21fcaf466cd17910ee73bc18c61be4865b1bb98cbfc76d6ce378745"
+    },
+    {
+      "path": "assets/village-guardian.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 711422,
+      "sha256": "07eb2bd8fc1502cc75a5d89102ed113f479ec4136d1561ed04e0eb1966fd098b"
+    },
+    {
+      "path": "assets/village-hydra-grok.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 673245,
+      "sha256": "a55bf158f08e159963216a5defc980d314239cc5da98487427c09e304a39d6cf"
+    },
+    {
+      "path": "assets/village-hydra-mount.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 692182,
+      "sha256": "ca9bb1d98d376257d62f4e57b079043a3ee2fa91ba1fb781b24686798c706b7b"
+    },
+    {
+      "path": "assets/village-snow.jpg",
+      "kind": "image",
+      "provenance": "User-provided generated collection",
+      "historicalStatus": "fiction",
+      "bytes": 582271,
+      "sha256": "031585e7aaa25003f855efa7db544f9b6bd14bc68062b2b58627a350ac67d628"
+    }
+  ],
+  "missions": [
+    "Observe three landmarks",
+    "Assemble four structural stages",
+    "Hit a 100 m target within 4 m"
+  ],
+  "ballistics": "RK4 at 120 Hz with terrain collision; flat ideal mode, hill mode and wind/gust mode with linear air drag 0.12 per second. Catapult/trebuchet maxima 36/46 m/s in initiation, 65/80 m/s in relief and tempest. Game presets, not historical performance.",
+  "audioTracks": [
+    "The Voyage of Night Signals",
+    "The Return of Forgotten Constellations"
+  ],
+  "cinematics": [
+    {
+      "path": "assets/castle-explode.mp4",
+      "player": "screening",
+      "width": 720,
+      "height": 720,
+      "durationSeconds": 10.005
+    },
+    {
+      "path": "assets/balthazar-gorgath-hydra-fly-through.mp4",
+      "player": "village-player",
+      "durationSeconds": 10.005,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "assets/balthazar-gorgath-dragon-negotiation.mp4",
+      "player": "negotiation-player",
+      "durationSeconds": 10.041667,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "assets/balthazar-gorgath-hydra-dragon-treasure.mp4",
+      "player": "treasure-player",
+      "durationSeconds": 10.041667,
+      "width": 720,
+      "height": 720
+    }
+  ],
+  "negotiation": {
+    "character": "Balthazar Gorgath, the Tomb Profaner",
+    "quest": "The key to the gate of the realm of the dead",
+    "guardian": "The city's guardian dragon refuses any share of its treasure",
+    "images": [
+      "assets/negotiation-balthazar-grok.jpg",
+      "assets/negotiation-city-guardian.jpg",
+      "assets/negotiation-dragon-gold.jpg",
+      "assets/negotiation-guardian-gemini.jpg",
+      "assets/negotiation-horned-guardian.jpg",
+      "assets/negotiation-stormforged.jpg"
+    ],
+    "dialogue": "Balthazar's lines are original fiction for the codex; the dragon's line was supplied by the user from the video",
+    "dragonQuote": "No deal, not a coin, never."
+  },
+  "continuityImages": [
+    "assets/camelot-pass-one.jpg",
+    "assets/camelot-pass-two.jpg",
+    "assets/camelot-pass-three.jpg"
+  ],
+  "chronicle": [
+    "Snow-covered village",
+    "Balthazar Gorgath",
+    "Treasure guardian",
+    "Three-headed hydra mount",
+    "Hydra variant"
+  ],
+  "factions": {
+    "attackers": [
+      "Goblin",
+      "Orc-goblin"
+    ],
+    "defenders": [
+      "Little knight",
+      "Dragon knight with awakened variant"
+    ]
+  },
+  "players": {
+    "video": "native HTML5 + local JS/CSS controls; playsinline",
+    "audio": "native HTML5 controls",
+    "svg": "inline, local JS step selection"
+  },
+  "optionalMedia": "Added locally by the reader; included as data URLs when exporting fiche.html.",
+  "sources": [
+    {
+      "title": "History of the Chateau de Pierrefonds - CMN",
+      "url": "https://www.chateau-pierrefonds.fr/decouvrir/histoire-du-chateau-de-pierrefonds",
+      "checked": "2026-10-11"
+    },
+    {
+      "title": "Guedelon - experimental construction site and mill",
+      "url": "https://www.guedelon.fr/presse/",
+      "checked": "2026-10-11"
+    }
+  ],
+  "language": "en",
+  "edition": "English web edition, 2026-12-19",
+  "mediaLanguage": "Original text inside artwork and recorded dialogue retained.",
+  "licenses": {
+    "editorial_text_and_documentation_media": "CC-BY-4.0",
+    "reusable_page_code": "MIT",
+    "scope": "../../../license.md"
+  }
+}

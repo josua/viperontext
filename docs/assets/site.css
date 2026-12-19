@@ -145,6 +145,16 @@ details code { font-family: var(--mono); font-size: .92em; color: #d8e6f4; }
 .project-quote span { color: var(--orange); }
 .site-footer { display: flex; justify-content: space-between; gap: 40px; padding-block: 35px; }
 .site-footer .wordmark { font-size: 17px; }
+.composition-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.composition-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--panel-deep); }
+.composition-preview { display: block; overflow: hidden; background: var(--panel); }
+.composition-preview img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: center 35%; }
+.composition-copy { padding: 28px; }
+.composition-copy h3 { margin: 0 0 14px; font-size: 25px; letter-spacing: -.6px; }
+.composition-copy p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.8; }
+.composition-copy .composition-patterns { margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--line); font-size: 12px; }
+.composition-patterns a, .composition-note a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.composition-note { max-width: 950px; margin: 25px 0 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
 .site-footer p { font-size: 11px; line-height: 1.9; color: var(--muted); margin-bottom: 0; }
 .footer-links { display: flex; flex-wrap: wrap; align-content: start; gap: 16px 24px; max-width: 420px; font-size: 11px; line-height: 2; color: var(--muted); padding-top: 8px; }
 .footer-links span { width: 100%; font-size: 10px; }
@@ -205,6 +215,8 @@ details code { font-family: var(--mono); font-size: .92em; color: #d8e6f4; }
   .integration-names { font-size: 12px; gap: 22px; }
   .integration-strip a { width: 100%; }
   .role-grid, .workflow-grid, .resource-grid { grid-template-columns: 1fr; }
+  .composition-grid { grid-template-columns: 1fr; }
+  .composition-copy { padding: 22px; }
   .role { padding: 21px; }
   .role code { font-size: 11px; }
   .example-facts { grid-template-columns: 1fr; gap: 0; }

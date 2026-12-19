@@ -159,6 +159,13 @@ require their own downstream checks.
 
 ## Assemble the selected blocks in ComfyUI
 
+For complete visual context, explore the [two interactive compositions](compositions.md).
+The Citadels of the Storm connects Balthazar's identity, castle-to-village
+continuity and controlled effects. District 2137 connects Luna Moonlight's
+character references with urban restyling and visual storytelling. The guide
+identifies useful instruction patterns without claiming an exact generation
+history for each artwork.
+
 For an existing MF-DIGE V2 installation, put the task in `node_prompt`, an
 optional incoming VRPL subject description in `incoming_prompt`, and selected
 rule blocks in `plugin_input_01` through `plugin_input_10`. Connect the actual

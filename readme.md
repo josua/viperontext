@@ -17,8 +17,9 @@ properties, and desired states. This repository documents their use in
 Retromatics workflows, based on the consolidated **VIPERTEXT 0.2** material.
 
 This repository contains a language reference, examples, text modules,
-libraries, and an implementation status. Application and custom-node source
-code is not distributed here. Integration checks are dated **December 18, 2026**;
+libraries, interactive documentation studies, and an implementation status.
+Production application backends and custom-node source code are not distributed
+here. Integration checks are dated **December 18, 2026**;
 the graphics-workflow review was extended on **December 19, 2026**.
 
 Explore the [project website](https://josua.github.io/viperontext/), with a
@@ -103,6 +104,25 @@ The earlier [panel cleanup](examples/panel-typography-cleanup.vipertext),
 [material targets](examples/material-targets-resolved.txt) remain available
 for more specialized asset work.
 
+## Explore two complete visual compositions
+
+These interactive editions bring together existing artwork, character references,
+short films and small creative tools from The Grid's desktop:
+
+- **[The Citadels of the Storm](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/)**:
+  Balthazar Gorgath, castle and village continuity, storm and fire variations,
+  a construction diagram, a playable siege challenge, films and soundtracks.
+- **[Luna Moonlight — District 2137](https://josua.github.io/viperontext/compositions/luna-moonlight/)**:
+  an illustrated story, character dossiers, a searchable comparison gallery,
+  cinematics, a three-panel storyboard editor and a signal-routing game.
+
+The [composition guide](docs/compositions.md) connects these visual studies to
+the relevant ViperOnText examples. The public prompts are reusable instruction
+patterns; they are not presented as the exact prompts behind every historical
+image. Both editions run as static pages, with English interface and editorial
+text. Existing text inside artwork and recorded dialogue retain their original
+language. No API key or model call is needed to explore them.
+
 ## Available material
 
 - Reusable graphics modules for scene continuity, surface detail, Balthazar
@@ -128,6 +148,7 @@ VIPERTEXT interpreter.
 | --- | --- |
 | [Quick start](docs/getting-started.md) | Use an example with a visual reference or an existing assembler. |
 | [Graphics examples](docs/graphics-examples.md) | Effects, world expansion, character identity, graphic edit chains and turnarounds. |
+| [Interactive compositions](docs/compositions.md) | Explore complete visual studies and connect them to reusable instructions. |
 | [Language reference](docs/language-reference.md) | Canonical conventions, objects, variables, priorities, and execution boundaries. |
 | [Modules and libraries](docs/modules-and-libraries.md) | Select the rules and data relevant to a task. |
 | [Integrations](docs/integrations.md) | ComfyUI, The Grid, the VRPL adapter, and the AIM3E monitor. |

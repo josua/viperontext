@@ -1,0 +1,562 @@
+[
+  {
+    "path": "assets/ambience-exploration.mp3",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "ambience-exploration.mp3",
+    "source_sha256": "b7465f888628d094daef0312b7b2a7a9dc05f155b605d3ab3932a526e40dedd2",
+    "source_bytes": 4321196,
+    "operation": "Unchanged media copy",
+    "sha256": "b7465f888628d094daef0312b7b2a7a9dc05f155b605d3ab3932a526e40dedd2",
+    "bytes": 4321196
+  },
+  {
+    "path": "assets/ambience-siege.mp3",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "ambience-siege.mp3",
+    "source_sha256": "8efd0f6e32993c1f0dfbffa6bed175cb4fb7ddd9b33a79254f54daa447cd6eb5",
+    "source_bytes": 4321196,
+    "operation": "Unchanged media copy",
+    "sha256": "8efd0f6e32993c1f0dfbffa6bed175cb4fb7ddd9b33a79254f54daa447cd6eb5",
+    "bytes": 4321196
+  },
+  {
+    "path": "assets/balthazar-gorgath-dragon-negotiation.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "balthazar-gorgath-dragon-negociation.jpg",
+    "source_sha256": "33348c4459aa4e93aeb9f99a477e57b82e100f1d96b159b3d245ba8030d8baa4",
+    "source_bytes": 250119,
+    "operation": "Unchanged media copy",
+    "sha256": "33348c4459aa4e93aeb9f99a477e57b82e100f1d96b159b3d245ba8030d8baa4",
+    "bytes": 250119
+  },
+  {
+    "path": "assets/balthazar-gorgath-dragon-negotiation.mp4",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "balthazar-gorgath-dragon-negociation.mp4",
+    "source_sha256": "d234245bcf25aad688d86764f15823abd325ec3b36cd1d8424cca7a1da109f58",
+    "source_bytes": 18293586,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "ee1b8b6b669818179fff253591ae57463cdbe39e4e1eff56801cd52ea455d03c",
+    "bytes": 4751991
+  },
+  {
+    "path": "assets/balthazar-gorgath-hydra-dragon-treasure.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "balthazar-gorgath-hydra-dragon-treasure.jpg",
+    "source_sha256": "1fbb642f0cd56ab4f4cbdf14bc7139588105c922338c400c71f65756a7071da9",
+    "source_bytes": 361770,
+    "operation": "Unchanged media copy",
+    "sha256": "1fbb642f0cd56ab4f4cbdf14bc7139588105c922338c400c71f65756a7071da9",
+    "bytes": 361770
+  },
+  {
+    "path": "assets/balthazar-gorgath-hydra-dragon-treasure.mp4",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "balthazar-gorgath-hydra-dragon-treasure.mp4",
+    "source_sha256": "003e40c2c55c9c67299306a70b99d7f9c7a96d525bcc50fd6cf71c73d6b56b19",
+    "source_bytes": 23415010,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "02322d863249769b1e16250b1aa22db28471682d8fb7967dd0b565c195ba34c0",
+    "bytes": 2853897
+  },
+  {
+    "path": "assets/balthazar-gorgath-hydra-fly-through.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "balthazar-gorgath-hydra-fly-through.jpg",
+    "source_sha256": "ac344ea4d2309720f6ceb1d0b78878a21c70c98ab8cbecce06bec1edd32f211b",
+    "source_bytes": 82161,
+    "operation": "Unchanged media copy",
+    "sha256": "ac344ea4d2309720f6ceb1d0b78878a21c70c98ab8cbecce06bec1edd32f211b",
+    "bytes": 82161
+  },
+  {
+    "path": "assets/balthazar-gorgath-hydra-fly-through.mp4",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "balthazar-gorgath-hydra-fly-through.mp4",
+    "source_sha256": "ae4558ab155f7a1cebf88ed5b8fd62694f6d42d14389f1386a65f5753944daad",
+    "source_bytes": 14529854,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "7ecf69a4ee157d136bced21d46e12c426c276e2d1789489e1bac548c3ffa3f6f",
+    "bytes": 5026828
+  },
+  {
+    "path": "assets/camelot-castle-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "camelot-castle-gemini.jpg",
+    "source_sha256": "71c0c1956c2aed77f52303eebbae04d4ef74078f183233f90af4859e529778fb",
+    "source_bytes": 821449,
+    "operation": "Unchanged media copy",
+    "sha256": "71c0c1956c2aed77f52303eebbae04d4ef74078f183233f90af4859e529778fb",
+    "bytes": 821449
+  },
+  {
+    "path": "assets/camelot-castle-josua.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "camelot-castle-josua.jpg",
+    "source_sha256": "220ca7ea00dfd40cc91d209c3cbafea5b322c000f483eb2a31ded0adf01e2a7f",
+    "source_bytes": 1045655,
+    "operation": "Unchanged media copy",
+    "sha256": "220ca7ea00dfd40cc91d209c3cbafea5b322c000f483eb2a31ded0adf01e2a7f",
+    "bytes": 1045655
+  },
+  {
+    "path": "assets/camelot-pass-one.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "camelot-pass-one.jpg",
+    "source_sha256": "8912892c4a279ea905b3b6897bb9c0edbc9e878e23d39be9d8810bf44986ad0a",
+    "source_bytes": 695676,
+    "operation": "Unchanged media copy",
+    "sha256": "8912892c4a279ea905b3b6897bb9c0edbc9e878e23d39be9d8810bf44986ad0a",
+    "bytes": 695676
+  },
+  {
+    "path": "assets/camelot-pass-three.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "camelot-pass-three.jpg",
+    "source_sha256": "700cd8cf566290783935cc2a8e92d89b8ec6c50d099e78b4a5757de485bddd3e",
+    "source_bytes": 747116,
+    "operation": "Unchanged media copy",
+    "sha256": "700cd8cf566290783935cc2a8e92d89b8ec6c50d099e78b4a5757de485bddd3e",
+    "bytes": 747116
+  },
+  {
+    "path": "assets/camelot-pass-two.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "camelot-pass-two.jpg",
+    "source_sha256": "77d959a51311ba657b65877cf67d3e278e6edb4ccb1f933f59f02e2990dde1f8",
+    "source_bytes": 706601,
+    "operation": "Unchanged media copy",
+    "sha256": "77d959a51311ba657b65877cf67d3e278e6edb4ccb1f933f59f02e2990dde1f8",
+    "bytes": 706601
+  },
+  {
+    "path": "assets/castle-ao-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-ao-gemini.jpg",
+    "source_sha256": "6999af980bee8e742f984e56f14e1930f61f568b0a5b6396e8f6ab0dee4ade60",
+    "source_bytes": 298373,
+    "operation": "Unchanged media copy",
+    "sha256": "6999af980bee8e742f984e56f14e1930f61f568b0a5b6396e8f6ab0dee4ade60",
+    "bytes": 298373
+  },
+  {
+    "path": "assets/castle-ao-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-ao-grok.jpg",
+    "source_sha256": "e18c2a9ac0642887191e4d99559090b6fa4d2e9f32832deb4e5cc9c9b2207573",
+    "source_bytes": 512632,
+    "operation": "Unchanged media copy",
+    "sha256": "e18c2a9ac0642887191e4d99559090b6fa4d2e9f32832deb4e5cc9c9b2207573",
+    "bytes": 512632
+  },
+  {
+    "path": "assets/castle-explode.mp4",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-explode.mp4",
+    "source_sha256": "f9906829701b7f7fd98c2b0555ec8d836744f92d1a5f9fbe7f209eb3ed11b6e5",
+    "source_bytes": 18348844,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "f5e0adb909274b3c4bcbc9e90b73352eb15f2bf1b8e1572eae5ec8a84d93e16f",
+    "bytes": 2767558
+  },
+  {
+    "path": "assets/castle-final-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-final-gemini.jpg",
+    "source_sha256": "e52aaa226f26fe08effa914c837f0c5f1b84d1cdfbffc9d6f4e0f5f71a55cfc4",
+    "source_bytes": 652630,
+    "operation": "Unchanged media copy",
+    "sha256": "e52aaa226f26fe08effa914c837f0c5f1b84d1cdfbffc9d6f4e0f5f71a55cfc4",
+    "bytes": 652630
+  },
+  {
+    "path": "assets/castle-final-gpt.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-final-gpt.jpg",
+    "source_sha256": "cda98d44d969e1692230d8ea1ff9cb8a2226015d3490b9786af7bcdaf53ce706",
+    "source_bytes": 914989,
+    "operation": "Unchanged media copy",
+    "sha256": "cda98d44d969e1692230d8ea1ff9cb8a2226015d3490b9786af7bcdaf53ce706",
+    "bytes": 914989
+  },
+  {
+    "path": "assets/castle-final-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-final-grok.jpg",
+    "source_sha256": "09983ddf01516079269858ee35d96aa117ed83e9ea6c33a14c6617376b4f6dff",
+    "source_bytes": 693977,
+    "operation": "Unchanged media copy",
+    "sha256": "09983ddf01516079269858ee35d96aa117ed83e9ea6c33a14c6617376b4f6dff",
+    "bytes": 693977
+  },
+  {
+    "path": "assets/castle-six-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-six-gemini.jpg",
+    "source_sha256": "94e71cf7c63abba94ac006f8585bd48d19ccd0653821fb5e69e90d6fcb876506",
+    "source_bytes": 454507,
+    "operation": "Unchanged media copy",
+    "sha256": "94e71cf7c63abba94ac006f8585bd48d19ccd0653821fb5e69e90d6fcb876506",
+    "bytes": 454507
+  },
+  {
+    "path": "assets/castle-six-gpt.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-six-gpt.jpg",
+    "source_sha256": "2421b59af87ee31ffe1606f5c670929840b726dbda7db032122e3b44ec573ee8",
+    "source_bytes": 818296,
+    "operation": "Unchanged media copy",
+    "sha256": "2421b59af87ee31ffe1606f5c670929840b726dbda7db032122e3b44ec573ee8",
+    "bytes": 818296
+  },
+  {
+    "path": "assets/castle-six-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-six-grok.jpg",
+    "source_sha256": "060e7e6b96a832f10cf63092c0a14aeb980ccc3514ee4ee97d2c739042f021e2",
+    "source_bytes": 718283,
+    "operation": "Unchanged media copy",
+    "sha256": "060e7e6b96a832f10cf63092c0a14aeb980ccc3514ee4ee97d2c739042f021e2",
+    "bytes": 718283
+  },
+  {
+    "path": "assets/castle-white-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-white-gemini.jpg",
+    "source_sha256": "b0ae731f6bcf3d64d2163f2139334c8f36aa45aba2006573cb7505f5974de986",
+    "source_bytes": 658121,
+    "operation": "Unchanged media copy",
+    "sha256": "b0ae731f6bcf3d64d2163f2139334c8f36aa45aba2006573cb7505f5974de986",
+    "bytes": 658121
+  },
+  {
+    "path": "assets/castle-white-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle-white-grok.jpg",
+    "source_sha256": "ca27b877855ebd3a794cd8f66ce1c393246723420bdd140df150f7ed8187a337",
+    "source_bytes": 622816,
+    "operation": "Unchanged media copy",
+    "sha256": "ca27b877855ebd3a794cd8f66ce1c393246723420bdd140df150f7ed8187a337",
+    "bytes": 622816
+  },
+  {
+    "path": "assets/castle.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "castle.jpg",
+    "source_sha256": "45fde812c7385592737733449b9d6390dda887b8261a7cda0b3b621aac168483",
+    "source_bytes": 293340,
+    "operation": "Unchanged media copy",
+    "sha256": "45fde812c7385592737733449b9d6390dda887b8261a7cda0b3b621aac168483",
+    "bytes": 293340
+  },
+  {
+    "path": "assets/catapult-concept.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "catapult-concept.jpg",
+    "source_sha256": "4344a262ce11dbd0a289a2caecc2dfee82b2c1805d14aa37a90730bc3309de66",
+    "source_bytes": 386069,
+    "operation": "Unchanged media copy",
+    "sha256": "4344a262ce11dbd0a289a2caecc2dfee82b2c1805d14aa37a90730bc3309de66",
+    "bytes": 386069
+  },
+  {
+    "path": "assets/catapult-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "catapult-gemini.jpg",
+    "source_sha256": "7e61bc5a87e4a2bbfc6694b3410266dd7be9293d2413dc6c14fd7c00f53e9eeb",
+    "source_bytes": 469324,
+    "operation": "Unchanged media copy",
+    "sha256": "7e61bc5a87e4a2bbfc6694b3410266dd7be9293d2413dc6c14fd7c00f53e9eeb",
+    "bytes": 469324
+  },
+  {
+    "path": "assets/catapult-gpt.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "catapult-gpt.jpg",
+    "source_sha256": "0975bd3a5861a38d898ee3308c0e800eecb34b8730d28baa713936a802fea5a8",
+    "source_bytes": 793982,
+    "operation": "Unchanged media copy",
+    "sha256": "0975bd3a5861a38d898ee3308c0e800eecb34b8730d28baa713936a802fea5a8",
+    "bytes": 793982
+  },
+  {
+    "path": "assets/catapult-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "catapult-grok.jpg",
+    "source_sha256": "e2fc4edbbbe9544c0eba8434469ee44d7e5e88b680c529f5ccd5ef9205eaffd8",
+    "source_bytes": 385347,
+    "operation": "Unchanged media copy",
+    "sha256": "e2fc4edbbbe9544c0eba8434469ee44d7e5e88b680c529f5ccd5ef9205eaffd8",
+    "bytes": 385347
+  },
+  {
+    "path": "assets/defender-dragon-awakened.webp",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "defender-dragon-awakened.webp",
+    "source_sha256": "8a1791455bf306dd61f01c9df94fdfdf64ae7016f40453f2c70e6f9fd23bf4b0",
+    "source_bytes": 131886,
+    "operation": "Unchanged media copy",
+    "sha256": "8a1791455bf306dd61f01c9df94fdfdf64ae7016f40453f2c70e6f9fd23bf4b0",
+    "bytes": 131886
+  },
+  {
+    "path": "assets/defender-dragon.webp",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "defender-dragon.webp",
+    "source_sha256": "77496d66f80160a421ea9f3d58610d2e326c0995f85f77c8c75355bf0bf6eb96",
+    "source_bytes": 90672,
+    "operation": "Unchanged media copy",
+    "sha256": "77496d66f80160a421ea9f3d58610d2e326c0995f85f77c8c75355bf0bf6eb96",
+    "bytes": 90672
+  },
+  {
+    "path": "assets/defender-knight.webp",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "defender-knight.webp",
+    "source_sha256": "6c3700fba503d32cc19f42a9758889d2e806b95d7a448028cccafe5b9957629c",
+    "source_bytes": 154448,
+    "operation": "Unchanged media copy",
+    "sha256": "6c3700fba503d32cc19f42a9758889d2e806b95d7a448028cccafe5b9957629c",
+    "bytes": 154448
+  },
+  {
+    "path": "assets/negotiation-balthazar-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "negotiation-balthazar-grok.jpg",
+    "source_sha256": "ac9c10d11f4130c998e827569a8fb308111e4c5c48a3eecaed75e51140a7fd9d",
+    "source_bytes": 977057,
+    "operation": "Unchanged media copy",
+    "sha256": "ac9c10d11f4130c998e827569a8fb308111e4c5c48a3eecaed75e51140a7fd9d",
+    "bytes": 977057
+  },
+  {
+    "path": "assets/negotiation-city-guardian.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "negotiation-city-guardian.jpg",
+    "source_sha256": "96e81cb519d72f0e733b49d943996c62a03977d2cccd06e2cbda758c47222839",
+    "source_bytes": 850002,
+    "operation": "Unchanged media copy",
+    "sha256": "96e81cb519d72f0e733b49d943996c62a03977d2cccd06e2cbda758c47222839",
+    "bytes": 850002
+  },
+  {
+    "path": "assets/negotiation-dragon-gold.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "negotiation-dragon-gold.jpg",
+    "source_sha256": "85846df743b4ae2014b49f5477cc81f1c24c75d08d7298ba285599aad83a94ba",
+    "source_bytes": 831406,
+    "operation": "Unchanged media copy",
+    "sha256": "85846df743b4ae2014b49f5477cc81f1c24c75d08d7298ba285599aad83a94ba",
+    "bytes": 831406
+  },
+  {
+    "path": "assets/negotiation-guardian-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "negotiation-guardian-gemini.jpg",
+    "source_sha256": "87b84366219d07323413f30df0829d597ed2ef4e9bcfd2a51827c4f6e223f0b8",
+    "source_bytes": 963244,
+    "operation": "Unchanged media copy",
+    "sha256": "87b84366219d07323413f30df0829d597ed2ef4e9bcfd2a51827c4f6e223f0b8",
+    "bytes": 963244
+  },
+  {
+    "path": "assets/negotiation-horned-guardian.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "negotiation-horned-guardian.jpg",
+    "source_sha256": "cb6120e2d96ce82ea766ebebc7ca45b77d9022189c14d8722db69a0e6c0b459a",
+    "source_bytes": 962655,
+    "operation": "Unchanged media copy",
+    "sha256": "cb6120e2d96ce82ea766ebebc7ca45b77d9022189c14d8722db69a0e6c0b459a",
+    "bytes": 962655
+  },
+  {
+    "path": "assets/negotiation-stormforged.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "negotiation-stormforged.jpg",
+    "source_sha256": "c0f8008a6044c9fea0335ad46d17463bd65ee4fa5f6b5ad780880b9372ec64f9",
+    "source_bytes": 1033704,
+    "operation": "Unchanged media copy",
+    "sha256": "c0f8008a6044c9fea0335ad46d17463bd65ee4fa5f6b5ad780880b9372ec64f9",
+    "bytes": 1033704
+  },
+  {
+    "path": "assets/plan.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "plan.jpg",
+    "source_sha256": "f58bca5f842c9767db25bd409afc64fb0ddd65081598f2ae19b60703e27aed10",
+    "source_bytes": 1304226,
+    "operation": "Unchanged media copy",
+    "sha256": "f58bca5f842c9767db25bd409afc64fb0ddd65081598f2ae19b60703e27aed10",
+    "bytes": 1304226
+  },
+  {
+    "path": "assets/raider-goblin.webp",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "raider-goblin.webp",
+    "source_sha256": "055ebd81494e90213b027ef1277ba9b43d209ae6f8fef3f16bcf50b7d278c827",
+    "source_bytes": 191132,
+    "operation": "Unchanged media copy",
+    "sha256": "055ebd81494e90213b027ef1277ba9b43d209ae6f8fef3f16bcf50b7d278c827",
+    "bytes": 191132
+  },
+  {
+    "path": "assets/raider-orc.webp",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "raider-orc.webp",
+    "source_sha256": "7b2d9467120b2682bbab05f3918ab9e8b0a333108e55a9e336e555f09f65c080",
+    "source_bytes": 235320,
+    "operation": "Unchanged media copy",
+    "sha256": "7b2d9467120b2682bbab05f3918ab9e8b0a333108e55a9e336e555f09f65c080",
+    "bytes": 235320
+  },
+  {
+    "path": "assets/realm-01.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "realm-01.jpg",
+    "source_sha256": "fb079683019441d1b419ebbad25e2cde1fab548ac55f85da83a66d311eb9aa94",
+    "source_bytes": 409056,
+    "operation": "Unchanged media copy",
+    "sha256": "fb079683019441d1b419ebbad25e2cde1fab548ac55f85da83a66d311eb9aa94",
+    "bytes": 409056
+  },
+  {
+    "path": "assets/realm-02.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "realm-02.jpg",
+    "source_sha256": "f968e00dda6332d691135223c25c2fce7b784306993712b62d6bef030bad6266",
+    "source_bytes": 400863,
+    "operation": "Unchanged media copy",
+    "sha256": "f968e00dda6332d691135223c25c2fce7b784306993712b62d6bef030bad6266",
+    "bytes": 400863
+  },
+  {
+    "path": "assets/realm-03.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "realm-03.jpg",
+    "source_sha256": "2a457913d1e28bd1faa499bf4785b8bc051cea3cd58807f60c2fa6fbd0aa59ec",
+    "source_bytes": 581040,
+    "operation": "Unchanged media copy",
+    "sha256": "2a457913d1e28bd1faa499bf4785b8bc051cea3cd58807f60c2fa6fbd0aa59ec",
+    "bytes": 581040
+  },
+  {
+    "path": "assets/realm-04.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "realm-04.jpg",
+    "source_sha256": "99bd6b868bc000fc05e0a10b49f3aee53ba3301cbdbd176bb6f44adccfde3aa0",
+    "source_bytes": 414366,
+    "operation": "Unchanged media copy",
+    "sha256": "99bd6b868bc000fc05e0a10b49f3aee53ba3301cbdbd176bb6f44adccfde3aa0",
+    "bytes": 414366
+  },
+  {
+    "path": "assets/trebuchet-concept.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "trebuchet-concept.jpg",
+    "source_sha256": "ba749081e43b3805c6fb223df0d37b8ac33c27c3ebb15d5cc9a85fea566ce88d",
+    "source_bytes": 248639,
+    "operation": "Unchanged media copy",
+    "sha256": "ba749081e43b3805c6fb223df0d37b8ac33c27c3ebb15d5cc9a85fea566ce88d",
+    "bytes": 248639
+  },
+  {
+    "path": "assets/trebuchet-gemini.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "trebuchet-gemini.jpg",
+    "source_sha256": "0161700d23309c6ae2bc6298b1854f58718b0f38a71c28adc2f462517368b874",
+    "source_bytes": 578327,
+    "operation": "Unchanged media copy",
+    "sha256": "0161700d23309c6ae2bc6298b1854f58718b0f38a71c28adc2f462517368b874",
+    "bytes": 578327
+  },
+  {
+    "path": "assets/trebuchet-gpt.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "trebuchet-gpt.jpg",
+    "source_sha256": "9b93c8a9b093ba41a6b2eae06d428203459cd770eead1f83a1418ce72ff56258",
+    "source_bytes": 906856,
+    "operation": "Unchanged media copy",
+    "sha256": "9b93c8a9b093ba41a6b2eae06d428203459cd770eead1f83a1418ce72ff56258",
+    "bytes": 906856
+  },
+  {
+    "path": "assets/trebuchet-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "trebuchet-grok.jpg",
+    "source_sha256": "be3a092e73227a92378b8aa974439af0f43e015ccd30fb4f0a2e7021e3ff7f82",
+    "source_bytes": 558235,
+    "operation": "Unchanged media copy",
+    "sha256": "be3a092e73227a92378b8aa974439af0f43e015ccd30fb4f0a2e7021e3ff7f82",
+    "bytes": 558235
+  },
+  {
+    "path": "assets/village-balthazar.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "village-balthazar.jpg",
+    "source_sha256": "0a2b3032d21fcaf466cd17910ee73bc18c61be4865b1bb98cbfc76d6ce378745",
+    "source_bytes": 613226,
+    "operation": "Unchanged media copy",
+    "sha256": "0a2b3032d21fcaf466cd17910ee73bc18c61be4865b1bb98cbfc76d6ce378745",
+    "bytes": 613226
+  },
+  {
+    "path": "assets/village-guardian.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "village-guardian.jpg",
+    "source_sha256": "07eb2bd8fc1502cc75a5d89102ed113f479ec4136d1561ed04e0eb1966fd098b",
+    "source_bytes": 711422,
+    "operation": "Unchanged media copy",
+    "sha256": "07eb2bd8fc1502cc75a5d89102ed113f479ec4136d1561ed04e0eb1966fd098b",
+    "bytes": 711422
+  },
+  {
+    "path": "assets/village-hydra-grok.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "village-hydra-grok.jpg",
+    "source_sha256": "a55bf158f08e159963216a5defc980d314239cc5da98487427c09e304a39d6cf",
+    "source_bytes": 673245,
+    "operation": "Unchanged media copy",
+    "sha256": "a55bf158f08e159963216a5defc980d314239cc5da98487427c09e304a39d6cf",
+    "bytes": 673245
+  },
+  {
+    "path": "assets/village-hydra-mount.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "village-hydra-mount.jpg",
+    "source_sha256": "ca9bb1d98d376257d62f4e57b079043a3ee2fa91ba1fb781b24686798c706b7b",
+    "source_bytes": 692182,
+    "operation": "Unchanged media copy",
+    "sha256": "ca9bb1d98d376257d62f4e57b079043a3ee2fa91ba1fb781b24686798c706b7b",
+    "bytes": 692182
+  },
+  {
+    "path": "assets/village-snow.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "village-snow.jpg",
+    "source_sha256": "031585e7aaa25003f855efa7db544f9b6bd14bc68062b2b58627a350ac67d628",
+    "source_bytes": 582271,
+    "operation": "Unchanged media copy",
+    "sha256": "031585e7aaa25003f855efa7db544f9b6bd14bc68062b2b58627a350ac67d628",
+    "bytes": 582271
+  },
+  {
+    "path": "assets/village.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "village.jpg",
+    "source_sha256": "b80e242a45f890464e19905b364415609899a57a71a0c14995d661d4f0ff5eeb",
+    "source_bytes": 1208896,
+    "operation": "Unchanged media copy",
+    "sha256": "b80e242a45f890464e19905b364415609899a57a71a0c14995d661d4f0ff5eeb",
+    "bytes": 1208896
+  },
+  {
+    "path": "assets/white-castle.jpg",
+    "source_composition": "balthazar-gorgath",
+    "source_filename": "white-castle.jpg",
+    "source_sha256": "7491c7a4ed9b8aa9013b836fe222b11f2444d97069d59c611745aa6cdc73e27d",
+    "source_bytes": 1004985,
+    "operation": "Unchanged media copy",
+    "sha256": "7491c7a4ed9b8aa9013b836fe222b11f2444d97069d59c611745aa6cdc73e27d",
+    "bytes": 1004985
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "path": "assets/arrival-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "arrival-thumb.jpg",
+    "source_sha256": "f17c85c4fb4e2a423e971a377ece4022b2ef1d5a87499a7b9ed9336e46b6baf4",
+    "source_bytes": 73418,
+    "operation": "Unchanged media copy",
+    "sha256": "f17c85c4fb4e2a423e971a377ece4022b2ef1d5a87499a7b9ed9336e46b6baf4",
+    "bytes": 73418
+  },
+  {
+    "path": "assets/arrival.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "arrival.jpg",
+    "source_sha256": "673570648be32796c513f65a0e681d10ea3f5a0b6f2ea0e5ccd02504d4ee96f2",
+    "source_bytes": 732229,
+    "operation": "Unchanged media copy",
+    "sha256": "673570648be32796c513f65a0e681d10ea3f5a0b6f2ea0e5ccd02504d4ee96f2",
+    "bytes": 732229
+  },
+  {
+    "path": "assets/avenue-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "avenue-thumb.jpg",
+    "source_sha256": "69d38bb05ecf9b80cedd39aee492727a887b020709475d23b988eefad20f39fd",
+    "source_bytes": 56437,
+    "operation": "Unchanged media copy",
+    "sha256": "69d38bb05ecf9b80cedd39aee492727a887b020709475d23b988eefad20f39fd",
+    "bytes": 56437
+  },
+  {
+    "path": "assets/avenue.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "avenue.jpg",
+    "source_sha256": "b3e2463dbc14dc859ec4fed5d6b265566a12c82645ab451641d2f8c86d36fb27",
+    "source_bytes": 641861,
+    "operation": "Unchanged media copy",
+    "sha256": "b3e2463dbc14dc859ec4fed5d6b265566a12c82645ab451641d2f8c86d36fb27",
+    "bytes": 641861
+  },
+  {
+    "path": "assets/call-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "call-thumb.jpg",
+    "source_sha256": "480aca51e9f0d19ae47508b831e019735a4c40a84f45119a14a792514f64ee4d",
+    "source_bytes": 65258,
+    "operation": "Unchanged media copy",
+    "sha256": "480aca51e9f0d19ae47508b831e019735a4c40a84f45119a14a792514f64ee4d",
+    "bytes": 65258
+  },
+  {
+    "path": "assets/call.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "call.jpg",
+    "source_sha256": "831b321d79b96ec068fe83ca028c671d5ae4d418dcce0d5487a704466585d8b8",
+    "source_bytes": 590337,
+    "operation": "Unchanged media copy",
+    "sha256": "831b321d79b96ec068fe83ca028c671d5ae4d418dcce0d5487a704466585d8b8",
+    "bytes": 590337
+  },
+  {
+    "path": "assets/chase-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "chase-thumb.jpg",
+    "source_sha256": "9da0ee619c4b6dab0c451682503242325c5f51b143b6d2f7e49f9694157aefc8",
+    "source_bytes": 80687,
+    "operation": "Unchanged media copy",
+    "sha256": "9da0ee619c4b6dab0c451682503242325c5f51b143b6d2f7e49f9694157aefc8",
+    "bytes": 80687
+  },
+  {
+    "path": "assets/chase.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "chase.jpg",
+    "source_sha256": "5121c355ddc3e762921a3f639922174ff7685e1a45ba27753201d02f84d52ea4",
+    "source_bytes": 834050,
+    "operation": "Unchanged media copy",
+    "sha256": "5121c355ddc3e762921a3f639922174ff7685e1a45ba27753201d02f84d52ea4",
+    "bytes": 834050
+  },
+  {
+    "path": "assets/city-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "city-thumb.jpg",
+    "source_sha256": "dc1b146152934407992b12a0faff0cf96b6ced8af0fa8b121e10d00edd7b1315",
+    "source_bytes": 72909,
+    "operation": "Unchanged media copy",
+    "sha256": "dc1b146152934407992b12a0faff0cf96b6ced8af0fa8b121e10d00edd7b1315",
+    "bytes": 72909
+  },
+  {
+    "path": "assets/city.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "city.jpg",
+    "source_sha256": "53ccb04472e6dbcaca363d281d756f5c8049b6ce18d57b6cd494dc3ccb6c4c2a",
+    "source_bytes": 825233,
+    "operation": "Unchanged media copy",
+    "sha256": "53ccb04472e6dbcaca363d281d756f5c8049b6ce18d57b6cd494dc3ccb6c4c2a",
+    "bytes": 825233
+  },
+  {
+    "path": "assets/composition-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "composition-thumb.jpg",
+    "source_sha256": "2a1b642831c031d868efd0c62ea12cab8fd1d7ee2ca93edc0d4481f328f9bf7c",
+    "source_bytes": 71396,
+    "operation": "Unchanged media copy",
+    "sha256": "2a1b642831c031d868efd0c62ea12cab8fd1d7ee2ca93edc0d4481f328f9bf7c",
+    "bytes": 71396
+  },
+  {
+    "path": "assets/composition.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "composition.jpg",
+    "source_sha256": "8760da2276423edd8f9de1bc88d0919d76d59a2cd0c5784b7489d8ce6112a308",
+    "source_bytes": 648903,
+    "operation": "Unchanged media copy",
+    "sha256": "8760da2276423edd8f9de1bc88d0919d76d59a2cd0c5784b7489d8ce6112a308",
+    "bytes": 648903
+  },
+  {
+    "path": "assets/conference2-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conference2-thumb.jpg",
+    "source_sha256": "90a63e4132f4ead8eb9686886191b4cd1abdaf28421812ceaf3ff0fd312e7a2e",
+    "source_bytes": 57791,
+    "operation": "Unchanged media copy",
+    "sha256": "90a63e4132f4ead8eb9686886191b4cd1abdaf28421812ceaf3ff0fd312e7a2e",
+    "bytes": 57791
+  },
+  {
+    "path": "assets/conference2.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conference2.jpg",
+    "source_sha256": "9d40ec9017c6fc77b2a173c7a431537eeb379a4911f6fde90796c330ac45b623",
+    "source_bytes": 531938,
+    "operation": "Unchanged media copy",
+    "sha256": "9d40ec9017c6fc77b2a173c7a431537eeb379a4911f6fde90796c330ac45b623",
+    "bytes": 531938
+  },
+  {
+    "path": "assets/conference3-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conference3-thumb.jpg",
+    "source_sha256": "9bbf0b7d6cee8d63bdd3d45b41b9cd373cca1afa39e20383fa0552158f076dc7",
+    "source_bytes": 61361,
+    "operation": "Unchanged media copy",
+    "sha256": "9bbf0b7d6cee8d63bdd3d45b41b9cd373cca1afa39e20383fa0552158f076dc7",
+    "bytes": 61361
+  },
+  {
+    "path": "assets/conference3.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conference3.jpg",
+    "source_sha256": "db04a4173834efd06b99c47852dc9ed28dd91bd6e1e7710ba017ca03272272cd",
+    "source_bytes": 598922,
+    "operation": "Unchanged media copy",
+    "sha256": "db04a4173834efd06b99c47852dc9ed28dd91bd6e1e7710ba017ca03272272cd",
+    "bytes": 598922
+  },
+  {
+    "path": "assets/conference4-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conference4-thumb.jpg",
+    "source_sha256": "896f798521dd4436c57c4ad1a92758dd59b7c8e7195f8f8396c66336116acdb6",
+    "source_bytes": 56315,
+    "operation": "Unchanged media copy",
+    "sha256": "896f798521dd4436c57c4ad1a92758dd59b7c8e7195f8f8396c66336116acdb6",
+    "bytes": 56315
+  },
+  {
+    "path": "assets/conference4.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conference4.jpg",
+    "source_sha256": "7425cd763b877f7cc75657c6768fd400f5bb8f07fb23963e4d6cd8d4d5206c2e",
+    "source_bytes": 246464,
+    "operation": "Unchanged media copy",
+    "sha256": "7425cd763b877f7cc75657c6768fd400f5bb8f07fb23963e4d6cd8d4d5206c2e",
+    "bytes": 246464
+  },
+  {
+    "path": "assets/conflict-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conflict-thumb.jpg",
+    "source_sha256": "b4feb5abb587991db6bd763b95ffd843121d5179f5e09aba862ec5bbf24ff61b",
+    "source_bytes": 62275,
+    "operation": "Unchanged media copy",
+    "sha256": "b4feb5abb587991db6bd763b95ffd843121d5179f5e09aba862ec5bbf24ff61b",
+    "bytes": 62275
+  },
+  {
+    "path": "assets/conflict.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "conflict.jpg",
+    "source_sha256": "01637526b680534dc55db6560cfcc9bff436d9b26c8a38e6c5b5f690bff3ad2a",
+    "source_bytes": 546120,
+    "operation": "Unchanged media copy",
+    "sha256": "01637526b680534dc55db6560cfcc9bff436d9b26c8a38e6c5b5f690bff3ad2a",
+    "bytes": 546120
+  },
+  {
+    "path": "assets/control-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "control-thumb.jpg",
+    "source_sha256": "b5d3cee577cbcf080aaff7e63f452f2ddc8bb25b63f78f7bb2bd5da7f9b0487f",
+    "source_bytes": 80031,
+    "operation": "Unchanged media copy",
+    "sha256": "b5d3cee577cbcf080aaff7e63f452f2ddc8bb25b63f78f7bb2bd5da7f9b0487f",
+    "bytes": 80031
+  },
+  {
+    "path": "assets/control.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "control.jpg",
+    "source_sha256": "6287537b98c4bc8fa8bf8835390d41f5d21745c227fb442909052eb2932edf05",
+    "source_bytes": 782077,
+    "operation": "Unchanged media copy",
+    "sha256": "6287537b98c4bc8fa8bf8835390d41f5d21745c227fb442909052eb2932edf05",
+    "bytes": 782077
+  },
+  {
+    "path": "assets/core-blueprint-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "core-blueprint-thumb.jpg",
+    "source_sha256": "941a44fd9d969a5ef024175a2efce8f634934d8bf068f8ba9f83614b7e09b796",
+    "source_bytes": 56131,
+    "operation": "Unchanged media copy",
+    "sha256": "941a44fd9d969a5ef024175a2efce8f634934d8bf068f8ba9f83614b7e09b796",
+    "bytes": 56131
+  },
+  {
+    "path": "assets/core-blueprint.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "core-blueprint.jpg",
+    "source_sha256": "c72af1d0d29b6264203901c43836c8ee1df7525d9ede0890305b1b0b2648913e",
+    "source_bytes": 513569,
+    "operation": "Unchanged media copy",
+    "sha256": "c72af1d0d29b6264203901c43836c8ee1df7525d9ede0890305b1b0b2648913e",
+    "bytes": 513569
+  },
+  {
+    "path": "assets/core-splash-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "core-splash-thumb.jpg",
+    "source_sha256": "e1e3d7a4a110b602a72cca71af350d53cc359db56182fbdf65e64437032e7254",
+    "source_bytes": 37215,
+    "operation": "Unchanged media copy",
+    "sha256": "e1e3d7a4a110b602a72cca71af350d53cc359db56182fbdf65e64437032e7254",
+    "bytes": 37215
+  },
+  {
+    "path": "assets/core-splash.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "core-splash.jpg",
+    "source_sha256": "3e4342259f2bdef207d4a581306e67cee7f0253114d444aa0650281c36e77efa",
+    "source_bytes": 176632,
+    "operation": "Unchanged media copy",
+    "sha256": "3e4342259f2bdef207d4a581306e67cee7f0253114d444aa0650281c36e77efa",
+    "bytes": 176632
+  },
+  {
+    "path": "assets/daylab-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "daylab-thumb.jpg",
+    "source_sha256": "ec5b4e050ba48904c6fe9f1d05b672759dea5eaf31e34e12a13860d7d24046ba",
+    "source_bytes": 59639,
+    "operation": "Unchanged media copy",
+    "sha256": "ec5b4e050ba48904c6fe9f1d05b672759dea5eaf31e34e12a13860d7d24046ba",
+    "bytes": 59639
+  },
+  {
+    "path": "assets/daylab.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "daylab.jpg",
+    "source_sha256": "04adad2d99b033bed621719d705accf8183960baecf31982ea619d3c8e42d384",
+    "source_bytes": 562340,
+    "operation": "Unchanged media copy",
+    "sha256": "04adad2d99b033bed621719d705accf8183960baecf31982ea619d3c8e42d384",
+    "bytes": 562340
+  },
+  {
+    "path": "assets/design-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "design-thumb.jpg",
+    "source_sha256": "3804936688305e7b82ea06289e2355a1142dd9ab79b204429ee8c3a6c01c0d4d",
+    "source_bytes": 78339,
+    "operation": "Unchanged media copy",
+    "sha256": "3804936688305e7b82ea06289e2355a1142dd9ab79b204429ee8c3a6c01c0d4d",
+    "bytes": 78339
+  },
+  {
+    "path": "assets/design.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "design.jpg",
+    "source_sha256": "65a50f01a6ee373e924b48755e55ed46303323ce04333a542e3d100bc39959e8",
+    "source_bytes": 686026,
+    "operation": "Unchanged media copy",
+    "sha256": "65a50f01a6ee373e924b48755e55ed46303323ce04333a542e3d100bc39959e8",
+    "bytes": 686026
+  },
+  {
+    "path": "assets/drive-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "drive-thumb.jpg",
+    "source_sha256": "36f14cdf8693470efaa3524fc666d03830f4b48431f6a11be1c7beca67074889",
+    "source_bytes": 80996,
+    "operation": "Unchanged media copy",
+    "sha256": "36f14cdf8693470efaa3524fc666d03830f4b48431f6a11be1c7beca67074889",
+    "bytes": 80996
+  },
+  {
+    "path": "assets/drive.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "drive.jpg",
+    "source_sha256": "0f5b7e427635180ab92089c81aa3ee39e98e7292f09cc3d5a7a5e314609ba899",
+    "source_bytes": 786805,
+    "operation": "Unchanged media copy",
+    "sha256": "0f5b7e427635180ab92089c81aa3ee39e98e7292f09cc3d5a7a5e314609ba899",
+    "bytes": 786805
+  },
+  {
+    "path": "assets/echo-back-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-back-thumb.jpg",
+    "source_sha256": "2b3fc88eac757edbcae1ca436f8a6d38e1306e96764fcba18e07238862fb331b",
+    "source_bytes": 64264,
+    "operation": "Unchanged media copy",
+    "sha256": "2b3fc88eac757edbcae1ca436f8a6d38e1306e96764fcba18e07238862fb331b",
+    "bytes": 64264
+  },
+  {
+    "path": "assets/echo-back.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-back.jpg",
+    "source_sha256": "ff6ee895114f747afcd6a3d69ea029bcc7c6dbe9ec35bac47457a3df7649fbc6",
+    "source_bytes": 731092,
+    "operation": "Unchanged media copy",
+    "sha256": "ff6ee895114f747afcd6a3d69ea029bcc7c6dbe9ec35bac47457a3df7649fbc6",
+    "bytes": 731092
+  },
+  {
+    "path": "assets/echo-dark-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-dark-thumb.jpg",
+    "source_sha256": "17027516732a881cde97fc18f08b9f4c8fd2b760a9fe801aeceec37af9dae1ca",
+    "source_bytes": 53532,
+    "operation": "Unchanged media copy",
+    "sha256": "17027516732a881cde97fc18f08b9f4c8fd2b760a9fe801aeceec37af9dae1ca",
+    "bytes": 53532
+  },
+  {
+    "path": "assets/echo-dark.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-dark.jpg",
+    "source_sha256": "aba8eb750fab33391878c18dcdc6a495d16799d8d6b960644ff4be9d8d1f7f16",
+    "source_bytes": 524109,
+    "operation": "Unchanged media copy",
+    "sha256": "aba8eb750fab33391878c18dcdc6a495d16799d8d6b960644ff4be9d8d1f7f16",
+    "bytes": 524109
+  },
+  {
+    "path": "assets/echo-front-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-front-thumb.jpg",
+    "source_sha256": "b5d4efe243355a0cbe50c6004346a0a6056fbc8fcbb5a1a047020391d3449d64",
+    "source_bytes": 62903,
+    "operation": "Unchanged media copy",
+    "sha256": "b5d4efe243355a0cbe50c6004346a0a6056fbc8fcbb5a1a047020391d3449d64",
+    "bytes": 62903
+  },
+  {
+    "path": "assets/echo-front.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-front.jpg",
+    "source_sha256": "82716debadf0039f1099e2a364285a9e4613400ec4f1df377e971b4ff2e2191a",
+    "source_bytes": 699123,
+    "operation": "Unchanged media copy",
+    "sha256": "82716debadf0039f1099e2a364285a9e4613400ec4f1df377e971b4ff2e2191a",
+    "bytes": 699123
+  },
+  {
+    "path": "assets/echo-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-thumb.jpg",
+    "source_sha256": "bd02a6f57f1a137bdf9414bc35d8af2dfe4a71cba9e9319352a22c4059eab1be",
+    "source_bytes": 17073,
+    "operation": "Unchanged media copy",
+    "sha256": "bd02a6f57f1a137bdf9414bc35d8af2dfe4a71cba9e9319352a22c4059eab1be",
+    "bytes": 17073
+  },
+  {
+    "path": "assets/echo-weapon-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-weapon-thumb.jpg",
+    "source_sha256": "fe753e1d0d1c79f65e1eff49228880253c46011d253e371d905ca8d1639eb62e",
+    "source_bytes": 27633,
+    "operation": "Unchanged media copy",
+    "sha256": "fe753e1d0d1c79f65e1eff49228880253c46011d253e371d905ca8d1639eb62e",
+    "bytes": 27633
+  },
+  {
+    "path": "assets/echo-weapon.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo-weapon.jpg",
+    "source_sha256": "a8c7820c752e8fe29630056c0d13dd18a1fca660674839b224bbe2199a705879",
+    "source_bytes": 185182,
+    "operation": "Unchanged media copy",
+    "sha256": "a8c7820c752e8fe29630056c0d13dd18a1fca660674839b224bbe2199a705879",
+    "bytes": 185182
+  },
+  {
+    "path": "assets/echo.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "echo.jpg",
+    "source_sha256": "620253f2dd3287d8d39768578b25c1e3353cecdf4016470239379602f1eb89ff",
+    "source_bytes": 171150,
+    "operation": "Unchanged media copy",
+    "sha256": "620253f2dd3287d8d39768578b25c1e3353cecdf4016470239379602f1eb89ff",
+    "bytes": 171150
+  },
+  {
+    "path": "assets/executive-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "executive-thumb.jpg",
+    "source_sha256": "6ec661bc851a0535646f43b5b15b52a72c5cb425b18a52591d994148978e3883",
+    "source_bytes": 64313,
+    "operation": "Unchanged media copy",
+    "sha256": "6ec661bc851a0535646f43b5b15b52a72c5cb425b18a52591d994148978e3883",
+    "bytes": 64313
+  },
+  {
+    "path": "assets/executive.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "executive.jpg",
+    "source_sha256": "b5cc6fe5dc42165d50ed31fd2dbd470ed362b188a43f2e971606c381f3337fdf",
+    "source_bytes": 488200,
+    "operation": "Unchanged media copy",
+    "sha256": "b5cc6fe5dc42165d50ed31fd2dbd470ed362b188a43f2e971606c381f3337fdf",
+    "bytes": 488200
+  },
+  {
+    "path": "assets/exodata-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "exodata-thumb.jpg",
+    "source_sha256": "b7af1fc40795aa73d7e3e33b44dacf288a20e659b6043050f1e99a0c1d3b4908",
+    "source_bytes": 53818,
+    "operation": "Unchanged media copy",
+    "sha256": "b7af1fc40795aa73d7e3e33b44dacf288a20e659b6043050f1e99a0c1d3b4908",
+    "bytes": 53818
+  },
+  {
+    "path": "assets/exodata.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "exodata.jpg",
+    "source_sha256": "81e6c8599141d9d70be41d550d5d023647002212786d48ef8efc865dc032b7d7",
+    "source_bytes": 528219,
+    "operation": "Unchanged media copy",
+    "sha256": "81e6c8599141d9d70be41d550d5d023647002212786d48ef8efc865dc032b7d7",
+    "bytes": 528219
+  },
+  {
+    "path": "assets/exoturn-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "exoturn-thumb.jpg",
+    "source_sha256": "7877cbb426ee76ae614fad91163f4f80d4085690d9dbb805e90e5f6ed418e6cf",
+    "source_bytes": 42302,
+    "operation": "Unchanged media copy",
+    "sha256": "7877cbb426ee76ae614fad91163f4f80d4085690d9dbb805e90e5f6ed418e6cf",
+    "bytes": 42302
+  },
+  {
+    "path": "assets/exoturn.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "exoturn.jpg",
+    "source_sha256": "bce567feeb4e8694f2ef269b30468fe4ddf86686a5892c13d1fadd41a52b522e",
+    "source_bytes": 369383,
+    "operation": "Unchanged media copy",
+    "sha256": "bce567feeb4e8694f2ef269b30468fe4ddf86686a5892c13d1fadd41a52b522e",
+    "bytes": 369383
+  },
+  {
+    "path": "assets/factory-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "factory-thumb.jpg",
+    "source_sha256": "b87516c977d1d2c172dc2f55b2204d88967e1be3c4e1f256061abdf5485b4026",
+    "source_bytes": 33447,
+    "operation": "Unchanged media copy",
+    "sha256": "b87516c977d1d2c172dc2f55b2204d88967e1be3c4e1f256061abdf5485b4026",
+    "bytes": 33447
+  },
+  {
+    "path": "assets/factory.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "factory.jpg",
+    "source_sha256": "a39837acf1a86f3b783dfc64050c838bba3402bf429fdd3fd8451d45159f8465",
+    "source_bytes": 370203,
+    "operation": "Unchanged media copy",
+    "sha256": "a39837acf1a86f3b783dfc64050c838bba3402bf429fdd3fd8451d45159f8465",
+    "bytes": 370203
+  },
+  {
+    "path": "assets/film-city-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-city-poster.jpg",
+    "source_sha256": "76913165230a4a6d247039efa2025c5204807b80f1bf7baee0a6d2095a916121",
+    "source_bytes": 151691,
+    "operation": "Unchanged media copy",
+    "sha256": "76913165230a4a6d247039efa2025c5204807b80f1bf7baee0a6d2095a916121",
+    "bytes": 151691
+  },
+  {
+    "path": "assets/film-city.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-city.mp4",
+    "source_sha256": "db29550fc4be27343f94cd1df862953198b210a3a0a6830d493eff6430d66747",
+    "source_bytes": 18447509,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "330e993fe67d4414331ed7c96111fe3d3d3a92acf245ad89d75b88f130702cd5",
+    "bytes": 2427958
+  },
+  {
+    "path": "assets/film-convoy-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-convoy-poster.jpg",
+    "source_sha256": "b4c6816607554e6bef5021fc8acef0e279111faeee6cc1a217f0cf830efe2696",
+    "source_bytes": 114441,
+    "operation": "Unchanged media copy",
+    "sha256": "b4c6816607554e6bef5021fc8acef0e279111faeee6cc1a217f0cf830efe2696",
+    "bytes": 114441
+  },
+  {
+    "path": "assets/film-convoy.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-convoy.mp4",
+    "source_sha256": "3d0f5039627ebcb1d33769adb0fb34fa2b1c43e2105679853f7adf55eec3ea4e",
+    "source_bytes": 21186230,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "660c5ef8cb1df3ae8faa4d68493f5f744240e56306eded49cb4caa1d05d399ea",
+    "bytes": 3423902
+  },
+  {
+    "path": "assets/film-daughter-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-daughter-poster.jpg",
+    "source_sha256": "1fbd31b06f96ec632a5072a33e29bde9d3975691a2f2df847e7a26486112f6ff",
+    "source_bytes": 106064,
+    "operation": "Unchanged media copy",
+    "sha256": "1fbd31b06f96ec632a5072a33e29bde9d3975691a2f2df847e7a26486112f6ff",
+    "bytes": 106064
+  },
+  {
+    "path": "assets/film-daughter.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-daughter.mp4",
+    "source_sha256": "faf6bece850edc3c42a96d36ca492c2d6e3428814f500eddc01e656eb57f9cc6",
+    "source_bytes": 12614714,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "8bacec7066a2016618e14f9295c7cfee7adbf40d5a380e3ca2b530a119c22816",
+    "bytes": 1485546
+  },
+  {
+    "path": "assets/film-day-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-day-poster.jpg",
+    "source_sha256": "66642078d251fee593540645739d68d22572ed483e63552562314149e194ae17",
+    "source_bytes": 177006,
+    "operation": "Unchanged media copy",
+    "sha256": "66642078d251fee593540645739d68d22572ed483e63552562314149e194ae17",
+    "bytes": 177006
+  },
+  {
+    "path": "assets/film-day.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-day.mp4",
+    "source_sha256": "5010b1d1eb10b5f885646819d0d01e1eed750e93a43408169f5eceaa633791f5",
+    "source_bytes": 22277931,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "ab44f24e57c97adaed5d327106d396c31b4d0797c3ee95db40eb24f9e279dab0",
+    "bytes": 2963997
+  },
+  {
+    "path": "assets/film-echo-back-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-back-poster.jpg",
+    "source_sha256": "2180d34e30928081bbf6d00f5adc5e818b7725223c33db2c2c52c0fcdbc8b42f",
+    "source_bytes": 145677,
+    "operation": "Unchanged media copy",
+    "sha256": "2180d34e30928081bbf6d00f5adc5e818b7725223c33db2c2c52c0fcdbc8b42f",
+    "bytes": 145677
+  },
+  {
+    "path": "assets/film-echo-back.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-back.mp4",
+    "source_sha256": "9420766905307ef617dae9de71bdab09d5992c39ccebf586abb4a0b6d4848c13",
+    "source_bytes": 18112734,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "eaae61a2aa415fa52305709720e146be32932bc76e9dfe3e865f0d83c0e9da44",
+    "bytes": 1757762
+  },
+  {
+    "path": "assets/film-echo-front-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-front-poster.jpg",
+    "source_sha256": "1d454593bbf5dbcf66418b198a9820e2b0a0646da10a1f2415c14523d69cbcd5",
+    "source_bytes": 125436,
+    "operation": "Unchanged media copy",
+    "sha256": "1d454593bbf5dbcf66418b198a9820e2b0a0646da10a1f2415c14523d69cbcd5",
+    "bytes": 125436
+  },
+  {
+    "path": "assets/film-echo-front.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-front.mp4",
+    "source_sha256": "669ad921ea7dd9542da0250c07f92f11315f8d95dccb8ed8cec4c7227070f9cf",
+    "source_bytes": 10611248,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "f8bee7b9d2f05c7bb0e77116f16607ef513f5f61915bd6002fee09b842433917",
+    "bytes": 1296771
+  },
+  {
+    "path": "assets/film-echo-poster-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-poster-poster.jpg",
+    "source_sha256": "c72b0ae682c0ca9be4bcec40c85b1e1d7d040520d1323aa728bdca7c269ab77e",
+    "source_bytes": 117433,
+    "operation": "Unchanged media copy",
+    "sha256": "c72b0ae682c0ca9be4bcec40c85b1e1d7d040520d1323aa728bdca7c269ab77e",
+    "bytes": 117433
+  },
+  {
+    "path": "assets/film-echo-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-poster.jpg",
+    "source_sha256": "8372bbbcf66b1ff07a8f8b081fe1adf506a129d268b5a5cf5aec2255067e03dd",
+    "source_bytes": 158614,
+    "operation": "Unchanged media copy",
+    "sha256": "8372bbbcf66b1ff07a8f8b081fe1adf506a129d268b5a5cf5aec2255067e03dd",
+    "bytes": 158614
+  },
+  {
+    "path": "assets/film-echo-poster.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-poster.mp4",
+    "source_sha256": "399d940a6868794808be395b4a8b4e7c03538e3c978ff63f9c776c7a4775c685",
+    "source_bytes": 15199387,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "8c80d83567e82dba7f82b4fd9f3467c87857459d348b3ed30a87616ef4328d6d",
+    "bytes": 2541111
+  },
+  {
+    "path": "assets/film-echo-ui1-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-ui1-poster.jpg",
+    "source_sha256": "4de1df515f3f7a5fd6fb57e2bf4b7f321af319e54d9decdbcc697236e5470c7d",
+    "source_bytes": 144015,
+    "operation": "Unchanged media copy",
+    "sha256": "4de1df515f3f7a5fd6fb57e2bf4b7f321af319e54d9decdbcc697236e5470c7d",
+    "bytes": 144015
+  },
+  {
+    "path": "assets/film-echo-ui1.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-ui1.mp4",
+    "source_sha256": "7d26dfbf657fcf699433ce5dc6e446cf199b5b81bfc10ebc357715dc8d6ca9b3",
+    "source_bytes": 24794817,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "ad6d3a5df950f8a58a5e23028892063f3e2006839fe14e1620ac2335e9c4b639",
+    "bytes": 3830419
+  },
+  {
+    "path": "assets/film-echo-ui2-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-ui2-poster.jpg",
+    "source_sha256": "4de1df515f3f7a5fd6fb57e2bf4b7f321af319e54d9decdbcc697236e5470c7d",
+    "source_bytes": 144015,
+    "operation": "Unchanged media copy",
+    "sha256": "4de1df515f3f7a5fd6fb57e2bf4b7f321af319e54d9decdbcc697236e5470c7d",
+    "bytes": 144015
+  },
+  {
+    "path": "assets/film-echo-ui2.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo-ui2.mp4",
+    "source_sha256": "35ab9481c5d7037787041014dc3a6f13e9ef999857271f949238940c597bc70f",
+    "source_bytes": 24812765,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "2a1a7c8e390a377ad7c8b89b5f5833fcc897df79a4c212a1436039881bfa24cd",
+    "bytes": 3828564
+  },
+  {
+    "path": "assets/film-echo.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-echo.mp4",
+    "source_sha256": "54b03a30174142a3a9c273fd64d5006ce22a69952d07709b44c31ec0fcca9b5c",
+    "source_bytes": 9166215,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "7491574be9553aa3cee3306f6f9654cb852287ca82d66b376fcf1fc56fa2fdf2",
+    "bytes": 1181707
+  },
+  {
+    "path": "assets/film-final-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-final-poster.jpg",
+    "source_sha256": "f6ffb34bf24c715a7f6716c4de527e88aaf1599cad691fb7393b17bc7a282369",
+    "source_bytes": 119631,
+    "operation": "Unchanged media copy",
+    "sha256": "f6ffb34bf24c715a7f6716c4de527e88aaf1599cad691fb7393b17bc7a282369",
+    "bytes": 119631
+  },
+  {
+    "path": "assets/film-final.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-final.mp4",
+    "source_sha256": "b19273eebc34050c7b046e49df63cacdbbf731e3f0a0e5fd5a83b89780285bc7",
+    "source_bytes": 7592959,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "efd5eccf5083f002f116cea7a875252f4e6943ec72c10a5c528f0abeeece4ec7",
+    "bytes": 894036
+  },
+  {
+    "path": "assets/film-hq-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-hq-poster.jpg",
+    "source_sha256": "5e40a1b852e736753e59bb3e3242af2bb065b4bc52691fcea4d66d6cac5ea1d5",
+    "source_bytes": 148836,
+    "operation": "Unchanged media copy",
+    "sha256": "5e40a1b852e736753e59bb3e3242af2bb065b4bc52691fcea4d66d6cac5ea1d5",
+    "bytes": 148836
+  },
+  {
+    "path": "assets/film-hq.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-hq.mp4",
+    "source_sha256": "d045f6299ed2a4e6853d22c6e227e3942c9efa9378c9e1755381207233945646",
+    "source_bytes": 21776551,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "c9fbcd44053a6f482aaf6cb1d49e306fb4fb78859da392bcf41a3313d9d097ee",
+    "bytes": 2820924
+  },
+  {
+    "path": "assets/film-luna-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-luna-poster.jpg",
+    "source_sha256": "6dae04d14662789a6099096f4a6a2366dda56fca188c5da7e4a7f3cb751fd5dc",
+    "source_bytes": 151008,
+    "operation": "Unchanged media copy",
+    "sha256": "6dae04d14662789a6099096f4a6a2366dda56fca188c5da7e4a7f3cb751fd5dc",
+    "bytes": 151008
+  },
+  {
+    "path": "assets/film-luna.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-luna.mp4",
+    "source_sha256": "3b052bb6096d5a4a0171daf1f5e75af100649b3d62f09e03d166e3beed8dbddc",
+    "source_bytes": 20044872,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "7fca5ad82452ffc949720bda93a689b8b8be6d5f6cf3eda2b0cbecb6a9d05341",
+    "bytes": 2618633
+  },
+  {
+    "path": "assets/film-patrol-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-patrol-poster.jpg",
+    "source_sha256": "ecf4b5a0c5bfe6f12520af08d10161f1e6a812f0b678dbbba1e319dbcdacb0d5",
+    "source_bytes": 144943,
+    "operation": "Unchanged media copy",
+    "sha256": "ecf4b5a0c5bfe6f12520af08d10161f1e6a812f0b678dbbba1e319dbcdacb0d5",
+    "bytes": 144943
+  },
+  {
+    "path": "assets/film-patrol.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-patrol.mp4",
+    "source_sha256": "0b9c11ef1ea599cd8d5392bce3c8cfefcce5e7a58115b369a8679ded1330cd0c",
+    "source_bytes": 18283990,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "563aa5e2cc2760ba8a642be5bf248f3cbc47051030109f780c72f2b9ab84bf33",
+    "bytes": 2688523
+  },
+  {
+    "path": "assets/film-prince-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-prince-poster.jpg",
+    "source_sha256": "7f38dbd34ff8d9601043017b321bc48e1a2e7a37c9a7baca01cf6b220b0429b4",
+    "source_bytes": 156331,
+    "operation": "Unchanged media copy",
+    "sha256": "7f38dbd34ff8d9601043017b321bc48e1a2e7a37c9a7baca01cf6b220b0429b4",
+    "bytes": 156331
+  },
+  {
+    "path": "assets/film-prince.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-prince.mp4",
+    "source_sha256": "0d7a4c2fdae29b9e37a92c824bb904dc8f1aa0ea6f28819ccb2f5e6672a8b012",
+    "source_bytes": 11554876,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "7326609a6e1fa47a6c4ea306a394ccb84000e7d429e35a48e5e4b8f3d4a2e7b9",
+    "bytes": 1558022
+  },
+  {
+    "path": "assets/film-street-poster.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-street-poster.jpg",
+    "source_sha256": "5cb252ccfb2da9f1b6bf7544c25a2949dea08cced864aca69d523a03a87c646a",
+    "source_bytes": 130506,
+    "operation": "Unchanged media copy",
+    "sha256": "5cb252ccfb2da9f1b6bf7544c25a2949dea08cced864aca69d523a03a87c646a",
+    "bytes": 130506
+  },
+  {
+    "path": "assets/film-street.mp4",
+    "source_composition": "luna-moonlight",
+    "source_filename": "film-street.mp4",
+    "source_sha256": "d9b89b192d7be1b8ca71b5e7321064f115b9c5ca6e41554c0dd986cd5390aeee",
+    "source_bytes": 20108566,
+    "operation": "Web derivative: H.264 CRF 27, maximum 1280x720 without upscaling; AAC 96 kb/s; original unchanged",
+    "sha256": "bce4c50cb86b726c84768421c798254b350f32701a6f3451eb28ed29a74b7d61",
+    "bytes": 2311968
+  },
+  {
+    "path": "assets/foundry-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "foundry-thumb.jpg",
+    "source_sha256": "c45a70e33538d404ad0d807ef49bb6dd386e68ea486d1f4f67dfcf34451cda64",
+    "source_bytes": 55161,
+    "operation": "Unchanged media copy",
+    "sha256": "c45a70e33538d404ad0d807ef49bb6dd386e68ea486d1f4f67dfcf34451cda64",
+    "bytes": 55161
+  },
+  {
+    "path": "assets/foundry.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "foundry.jpg",
+    "source_sha256": "6ad394e792044fcd84bb849c15a3651c315d332703055f588ee6ae4bb405fcf3",
+    "source_bytes": 279275,
+    "operation": "Unchanged media copy",
+    "sha256": "6ad394e792044fcd84bb849c15a3651c315d332703055f588ee6ae4bb405fcf3",
+    "bytes": 279275
+  },
+  {
+    "path": "assets/gptoffice1-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "gptoffice1-thumb.jpg",
+    "source_sha256": "61e2d81975288cad7dce8029c9e007014a28c499b895dcc6f70a8ca788e458db",
+    "source_bytes": 61426,
+    "operation": "Unchanged media copy",
+    "sha256": "61e2d81975288cad7dce8029c9e007014a28c499b895dcc6f70a8ca788e458db",
+    "bytes": 61426
+  },
+  {
+    "path": "assets/gptoffice1.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "gptoffice1.jpg",
+    "source_sha256": "2afea92b8936068de89311e0609526783b3ae0ec4ad8a17284ce811677a72013",
+    "source_bytes": 284878,
+    "operation": "Unchanged media copy",
+    "sha256": "2afea92b8936068de89311e0609526783b3ae0ec4ad8a17284ce811677a72013",
+    "bytes": 284878
+  },
+  {
+    "path": "assets/gptoffice2-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "gptoffice2-thumb.jpg",
+    "source_sha256": "67d961bfe1c83cbcf2ccaf7cd6d46fad70470ddd30fc79b819f395123edd42d5",
+    "source_bytes": 41914,
+    "operation": "Unchanged media copy",
+    "sha256": "67d961bfe1c83cbcf2ccaf7cd6d46fad70470ddd30fc79b819f395123edd42d5",
+    "bytes": 41914
+  },
+  {
+    "path": "assets/gptoffice2.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "gptoffice2.jpg",
+    "source_sha256": "f2573a3192aa544335d466778fc66b9493ac5e05674da26e155edfc4e10c3be5",
+    "source_bytes": 192926,
+    "operation": "Unchanged media copy",
+    "sha256": "f2573a3192aa544335d466778fc66b9493ac5e05674da26e155edfc4e10c3be5",
+    "bytes": 192926
+  },
+  {
+    "path": "assets/hq-alt-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hq-alt-thumb.jpg",
+    "source_sha256": "81358cb77ea09efeadad13ae4ca0c46c0982825a2e232cf986f5008c61d4af03",
+    "source_bytes": 66968,
+    "operation": "Unchanged media copy",
+    "sha256": "81358cb77ea09efeadad13ae4ca0c46c0982825a2e232cf986f5008c61d4af03",
+    "bytes": 66968
+  },
+  {
+    "path": "assets/hq-alt.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hq-alt.jpg",
+    "source_sha256": "6b1fe006f2cc8fc961a34cd3e20553749aa0743fb9a70634143b6fc7201de3bd",
+    "source_bytes": 700328,
+    "operation": "Unchanged media copy",
+    "sha256": "6b1fe006f2cc8fc961a34cd3e20553749aa0743fb9a70634143b6fc7201de3bd",
+    "bytes": 700328
+  },
+  {
+    "path": "assets/hq-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hq-thumb.jpg",
+    "source_sha256": "d23b8865387b3d7e39f4cd73212ad0edb8bc431579bd8e8c8c97ae432d306971",
+    "source_bytes": 81243,
+    "operation": "Unchanged media copy",
+    "sha256": "d23b8865387b3d7e39f4cd73212ad0edb8bc431579bd8e8c8c97ae432d306971",
+    "bytes": 81243
+  },
+  {
+    "path": "assets/hq.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hq.jpg",
+    "source_sha256": "82a237816900dd6fbcbd3498076a9106650d373532e72d54aac4a4226b859282",
+    "source_bytes": 841982,
+    "operation": "Unchanged media copy",
+    "sha256": "82a237816900dd6fbcbd3498076a9106650d373532e72d54aac4a4226b859282",
+    "bytes": 841982
+  },
+  {
+    "path": "assets/hub-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hub-thumb.jpg",
+    "source_sha256": "6826dde7a6a9ae922c8495fcecc683e571f223c07c72fef240af4315229478a3",
+    "source_bytes": 57153,
+    "operation": "Unchanged media copy",
+    "sha256": "6826dde7a6a9ae922c8495fcecc683e571f223c07c72fef240af4315229478a3",
+    "bytes": 57153
+  },
+  {
+    "path": "assets/hub.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hub.jpg",
+    "source_sha256": "c545b31b6898be858076b071b3d2457a344d29307e3194cfa9a68c1eba83be4e",
+    "source_bytes": 285242,
+    "operation": "Unchanged media copy",
+    "sha256": "c545b31b6898be858076b071b3d2457a344d29307e3194cfa9a68c1eba83be4e",
+    "bytes": 285242
+  },
+  {
+    "path": "assets/hud-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hud-thumb.jpg",
+    "source_sha256": "8f04391edc4e4ccf44776111458c540d9d9deaf5be0acb3e0b51bf73ad00395e",
+    "source_bytes": 71140,
+    "operation": "Unchanged media copy",
+    "sha256": "8f04391edc4e4ccf44776111458c540d9d9deaf5be0acb3e0b51bf73ad00395e",
+    "bytes": 71140
+  },
+  {
+    "path": "assets/hud.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "hud.jpg",
+    "source_sha256": "5aab6c7b00fe85d992b6fd7df6512d2865874c6308c8d3e431b30fe31d4a35de",
+    "source_bytes": 818541,
+    "operation": "Unchanged media copy",
+    "sha256": "5aab6c7b00fe85d992b6fd7df6512d2865874c6308c8d3e431b30fe31d4a35de",
+    "bytes": 818541
+  },
+  {
+    "path": "assets/intervention-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "intervention-thumb.jpg",
+    "source_sha256": "5fa0ffa86ee351623838a72384872dd4d71a91dff6723ff9772943ae48c23516",
+    "source_bytes": 73726,
+    "operation": "Unchanged media copy",
+    "sha256": "5fa0ffa86ee351623838a72384872dd4d71a91dff6723ff9772943ae48c23516",
+    "bytes": 73726
+  },
+  {
+    "path": "assets/intervention.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "intervention.jpg",
+    "source_sha256": "db07cbfc5e12adf0097633258bd8c5debd2454f078009143a4fd004359b8fdc5",
+    "source_bytes": 762705,
+    "operation": "Unchanged media copy",
+    "sha256": "db07cbfc5e12adf0097633258bd8c5debd2454f078009143a4fd004359b8fdc5",
+    "bytes": 762705
+  },
+  {
+    "path": "assets/interventiondata-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "interventiondata-thumb.jpg",
+    "source_sha256": "f02439292d2463a717c45b7eea678e0778f218a0500d1a0e7aa1eb6d773de5da",
+    "source_bytes": 54469,
+    "operation": "Unchanged media copy",
+    "sha256": "f02439292d2463a717c45b7eea678e0778f218a0500d1a0e7aa1eb6d773de5da",
+    "bytes": 54469
+  },
+  {
+    "path": "assets/interventiondata.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "interventiondata.jpg",
+    "source_sha256": "955035397542ea94f4a9564035cd50a2df35757bef4cf0f547d4a667db06b688",
+    "source_bytes": 536902,
+    "operation": "Unchanged media copy",
+    "sha256": "955035397542ea94f4a9564035cd50a2df35757bef4cf0f547d4a667db06b688",
+    "bytes": 536902
+  },
+  {
+    "path": "assets/jbot-hud-gpt-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "jbot-hud-gpt-thumb.jpg",
+    "source_sha256": "510c2f17e3f8fae57b9b1d93fa103a8651e54680c92abd10f417940e3d818dc0",
+    "source_bytes": 26601,
+    "operation": "Unchanged media copy",
+    "sha256": "510c2f17e3f8fae57b9b1d93fa103a8651e54680c92abd10f417940e3d818dc0",
+    "bytes": 26601
+  },
+  {
+    "path": "assets/jbot-hud-gpt.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "jbot-hud-gpt.jpg",
+    "source_sha256": "80a0d193ac47ab88f35bb431e7645545652cf01380ef8a9954867bf795fcc10e",
+    "source_bytes": 290637,
+    "operation": "Unchanged media copy",
+    "sha256": "80a0d193ac47ab88f35bb431e7645545652cf01380ef8a9954867bf795fcc10e",
+    "bytes": 290637
+  },
+  {
+    "path": "assets/jbot-hud-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "jbot-hud-thumb.jpg",
+    "source_sha256": "b25f4525b77c96bceb74b49c2c3eb920c14dab29dbcbc953d1256c4ebeda6ec0",
+    "source_bytes": 38569,
+    "operation": "Unchanged media copy",
+    "sha256": "b25f4525b77c96bceb74b49c2c3eb920c14dab29dbcbc953d1256c4ebeda6ec0",
+    "bytes": 38569
+  },
+  {
+    "path": "assets/jbot-hud.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "jbot-hud.jpg",
+    "source_sha256": "24ed537b3b2924087dcb1d46db2405b79cc19601e1420f5e719944174b754304",
+    "source_bytes": 416076,
+    "operation": "Unchanged media copy",
+    "sha256": "24ed537b3b2924087dcb1d46db2405b79cc19601e1420f5e719944174b754304",
+    "bytes": 416076
+  },
+  {
+    "path": "assets/jbot-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "jbot-thumb.jpg",
+    "source_sha256": "3b776d6e2fbac642ec3b6139618ea0140c157b61589349e94ac84713351d1441",
+    "source_bytes": 13295,
+    "operation": "Unchanged media copy",
+    "sha256": "3b776d6e2fbac642ec3b6139618ea0140c157b61589349e94ac84713351d1441",
+    "bytes": 13295
+  },
+  {
+    "path": "assets/jbot.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "jbot.jpg",
+    "source_sha256": "efb58950126bb2310b6fa49a4cd270846f2028cdfe117e071486ffc8d246f6a7",
+    "source_bytes": 132397,
+    "operation": "Unchanged media copy",
+    "sha256": "efb58950126bb2310b6fa49a4cd270846f2028cdfe117e071486ffc8d246f6a7",
+    "bytes": 132397
+  },
+  {
+    "path": "assets/keypod-gpt-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod-gpt-thumb.jpg",
+    "source_sha256": "78551670d1c37e9f8d0fbc4f4ce8b19a49c664d2fd0b63174393d9de0ddd7a3c",
+    "source_bytes": 30906,
+    "operation": "Unchanged media copy",
+    "sha256": "78551670d1c37e9f8d0fbc4f4ce8b19a49c664d2fd0b63174393d9de0ddd7a3c",
+    "bytes": 30906
+  },
+  {
+    "path": "assets/keypod-gpt.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod-gpt.jpg",
+    "source_sha256": "02d7deba0edcf1cbe12245f8b7acc06be694a4916f92f9355a63b96157223769",
+    "source_bytes": 310100,
+    "operation": "Unchanged media copy",
+    "sha256": "02d7deba0edcf1cbe12245f8b7acc06be694a4916f92f9355a63b96157223769",
+    "bytes": 310100
+  },
+  {
+    "path": "assets/keypod03-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod03-thumb.jpg",
+    "source_sha256": "d4767dfdc1a5c2f02ad23132e23ae5910dfa9eaf94464d397a2a37957049840b",
+    "source_bytes": 31922,
+    "operation": "Unchanged media copy",
+    "sha256": "d4767dfdc1a5c2f02ad23132e23ae5910dfa9eaf94464d397a2a37957049840b",
+    "bytes": 31922
+  },
+  {
+    "path": "assets/keypod03.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod03.jpg",
+    "source_sha256": "df1cf7b346acb68c099ece74cf11e8d6ea1a3a2623615679bdd56bda1de596f1",
+    "source_bytes": 308700,
+    "operation": "Unchanged media copy",
+    "sha256": "df1cf7b346acb68c099ece74cf11e8d6ea1a3a2623615679bdd56bda1de596f1",
+    "bytes": 308700
+  },
+  {
+    "path": "assets/keypod07-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod07-thumb.jpg",
+    "source_sha256": "c3a5de67e7a31097ae7ecef298a5cbbdec36b63e0f7fac7cac888367f50d1da2",
+    "source_bytes": 35104,
+    "operation": "Unchanged media copy",
+    "sha256": "c3a5de67e7a31097ae7ecef298a5cbbdec36b63e0f7fac7cac888367f50d1da2",
+    "bytes": 35104
+  },
+  {
+    "path": "assets/keypod07.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod07.jpg",
+    "source_sha256": "18525fc25a6301f0150e57c65830d3e65f988add24dbde7de18ee0f3e3948bab",
+    "source_bytes": 418616,
+    "operation": "Unchanged media copy",
+    "sha256": "18525fc25a6301f0150e57c65830d3e65f988add24dbde7de18ee0f3e3948bab",
+    "bytes": 418616
+  },
+  {
+    "path": "assets/keypod08-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod08-thumb.jpg",
+    "source_sha256": "1507bbbabf236a9c5afec937fb6472ba4ead9d3539bafc2fcc8dc3b3a90310e6",
+    "source_bytes": 33768,
+    "operation": "Unchanged media copy",
+    "sha256": "1507bbbabf236a9c5afec937fb6472ba4ead9d3539bafc2fcc8dc3b3a90310e6",
+    "bytes": 33768
+  },
+  {
+    "path": "assets/keypod08.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod08.jpg",
+    "source_sha256": "7d33d80dce3e7038753ba534696e482c6836b4fde55a64eb7733dbde28438168",
+    "source_bytes": 339374,
+    "operation": "Unchanged media copy",
+    "sha256": "7d33d80dce3e7038753ba534696e482c6836b4fde55a64eb7733dbde28438168",
+    "bytes": 339374
+  },
+  {
+    "path": "assets/keypod09-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod09-thumb.jpg",
+    "source_sha256": "c0f2b122fde25827efb9089effd3cf15098237ffe18ad348bf647a148002f59f",
+    "source_bytes": 28454,
+    "operation": "Unchanged media copy",
+    "sha256": "c0f2b122fde25827efb9089effd3cf15098237ffe18ad348bf647a148002f59f",
+    "bytes": 28454
+  },
+  {
+    "path": "assets/keypod09.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod09.jpg",
+    "source_sha256": "2cfdced8f9696b575bec1cd7e90d6daf8309ec68abb83d4ad23eaab5a12467f5",
+    "source_bytes": 301311,
+    "operation": "Unchanged media copy",
+    "sha256": "2cfdced8f9696b575bec1cd7e90d6daf8309ec68abb83d4ad23eaab5a12467f5",
+    "bytes": 301311
+  },
+  {
+    "path": "assets/keypod23-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod23-thumb.jpg",
+    "source_sha256": "3edb1cdca99384232c5b875a09e76a82004a3a83ae547f2fa795f79af4a142c6",
+    "source_bytes": 37700,
+    "operation": "Unchanged media copy",
+    "sha256": "3edb1cdca99384232c5b875a09e76a82004a3a83ae547f2fa795f79af4a142c6",
+    "bytes": 37700
+  },
+  {
+    "path": "assets/keypod23.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "keypod23.jpg",
+    "source_sha256": "1f909ca95d8f03a63c646876b4252e142a4453477dd4f9f947071e27ae17ea95",
+    "source_bytes": 373489,
+    "operation": "Unchanged media copy",
+    "sha256": "1f909ca95d8f03a63c646876b4252e142a4453477dd4f9f947071e27ae17ea95",
+    "bytes": 373489
+  },
+  {
+    "path": "assets/landing-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "landing-thumb.jpg",
+    "source_sha256": "6bff472117ad73c84244564072b8e5c1734c0c58a2a46bf873e2afbf223a6f61",
+    "source_bytes": 78749,
+    "operation": "Unchanged media copy",
+    "sha256": "6bff472117ad73c84244564072b8e5c1734c0c58a2a46bf873e2afbf223a6f61",
+    "bytes": 78749
+  },
+  {
+    "path": "assets/landing.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "landing.jpg",
+    "source_sha256": "8f1efc10b6c8f94538691ebb0f0cdd5c35d86a6e3017bf2c6b869122eab1b397",
+    "source_bytes": 886457,
+    "operation": "Unchanged media copy",
+    "sha256": "8f1efc10b6c8f94538691ebb0f0cdd5c35d86a6e3017bf2c6b869122eab1b397",
+    "bytes": 886457
+  },
+  {
+    "path": "assets/luna-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "luna-thumb.jpg",
+    "source_sha256": "25cd63b90c40a9605ed6e8db46a6d09718fdf0b6c597fda0d31798a377ac161d",
+    "source_bytes": 87568,
+    "operation": "Unchanged media copy",
+    "sha256": "25cd63b90c40a9605ed6e8db46a6d09718fdf0b6c597fda0d31798a377ac161d",
+    "bytes": 87568
+  },
+  {
+    "path": "assets/luna.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "luna.jpg",
+    "source_sha256": "968b846bbb4adb6cf48f0d342c5f06ae67ff3dba586bd09d2e7d34fd03fa4ca9",
+    "source_bytes": 912478,
+    "operation": "Unchanged media copy",
+    "sha256": "968b846bbb4adb6cf48f0d342c5f06ae67ff3dba586bd09d2e7d34fd03fa4ca9",
+    "bytes": 912478
+  },
+  {
+    "path": "assets/memory-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "memory-thumb.jpg",
+    "source_sha256": "a168068a549bc5969d54c5de35514ea5948de0ecde9015b02ea2b7322c3e40ba",
+    "source_bytes": 32423,
+    "operation": "Unchanged media copy",
+    "sha256": "a168068a549bc5969d54c5de35514ea5948de0ecde9015b02ea2b7322c3e40ba",
+    "bytes": 32423
+  },
+  {
+    "path": "assets/memory.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "memory.jpg",
+    "source_sha256": "a28978a537d2c1906a4d169967acd9e852d61b8c20c708d4573d2852b4410639",
+    "source_bytes": 345608,
+    "operation": "Unchanged media copy",
+    "sha256": "a28978a537d2c1906a4d169967acd9e852d61b8c20c708d4573d2852b4410639",
+    "bytes": 345608
+  },
+  {
+    "path": "assets/mgrp-fusion-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-fusion-thumb.jpg",
+    "source_sha256": "9a081aa7c118b4a0fffe5536d677f0e6e67d561d7b36b71f5233bf9927ab9e06",
+    "source_bytes": 21853,
+    "operation": "Unchanged media copy",
+    "sha256": "9a081aa7c118b4a0fffe5536d677f0e6e67d561d7b36b71f5233bf9927ab9e06",
+    "bytes": 21853
+  },
+  {
+    "path": "assets/mgrp-fusion.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-fusion.jpg",
+    "source_sha256": "a36707fac3db865c437947435ac467e381aefcbb76284e92fe64f5ef5afebad3",
+    "source_bytes": 216270,
+    "operation": "Unchanged media copy",
+    "sha256": "a36707fac3db865c437947435ac467e381aefcbb76284e92fe64f5ef5afebad3",
+    "bytes": 216270
+  },
+  {
+    "path": "assets/mgrp-gemini-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-gemini-thumb.jpg",
+    "source_sha256": "373035c4983c2480855e94f73e04103fdc7acb893d1a9b9169348da6a18d4d53",
+    "source_bytes": 42157,
+    "operation": "Unchanged media copy",
+    "sha256": "373035c4983c2480855e94f73e04103fdc7acb893d1a9b9169348da6a18d4d53",
+    "bytes": 42157
+  },
+  {
+    "path": "assets/mgrp-gemini.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-gemini.jpg",
+    "source_sha256": "b521fae65763fe7cf83060e1ec6584222c503f6474e8bd24bebd5cfcaab889a3",
+    "source_bytes": 437145,
+    "operation": "Unchanged media copy",
+    "sha256": "b521fae65763fe7cf83060e1ec6584222c503f6474e8bd24bebd5cfcaab889a3",
+    "bytes": 437145
+  },
+  {
+    "path": "assets/mgrp-gpt-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-gpt-thumb.jpg",
+    "source_sha256": "73fd3048245104fa5f09a8c3b2074e55557cab3a09b9b0b4a21f2709a2db08d1",
+    "source_bytes": 46388,
+    "operation": "Unchanged media copy",
+    "sha256": "73fd3048245104fa5f09a8c3b2074e55557cab3a09b9b0b4a21f2709a2db08d1",
+    "bytes": 46388
+  },
+  {
+    "path": "assets/mgrp-gpt.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-gpt.jpg",
+    "source_sha256": "c8e82759b9b2799790856d2a4fcb6ce2de57f057d6534084157da6121664eb57",
+    "source_bytes": 441414,
+    "operation": "Unchanged media copy",
+    "sha256": "c8e82759b9b2799790856d2a4fcb6ce2de57f057d6534084157da6121664eb57",
+    "bytes": 441414
+  },
+  {
+    "path": "assets/mgrp-servos-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-servos-thumb.jpg",
+    "source_sha256": "868d90a829bd93bb848966fa68d3f749c28b7369eaa09db2da3678542820d2d0",
+    "source_bytes": 26575,
+    "operation": "Unchanged media copy",
+    "sha256": "868d90a829bd93bb848966fa68d3f749c28b7369eaa09db2da3678542820d2d0",
+    "bytes": 26575
+  },
+  {
+    "path": "assets/mgrp-servos.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-servos.jpg",
+    "source_sha256": "7c79c2c7c8fac9bebd12dd1df49f3550b533e4770a5a018e2c2ae67d96a22f88",
+    "source_bytes": 268587,
+    "operation": "Unchanged media copy",
+    "sha256": "7c79c2c7c8fac9bebd12dd1df49f3550b533e4770a5a018e2c2ae67d96a22f88",
+    "bytes": 268587
+  },
+  {
+    "path": "assets/mgrp-tracks-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-tracks-thumb.jpg",
+    "source_sha256": "266f53e94509859acc79fbff2b2c90fea989522fef8382e323581838d0755331",
+    "source_bytes": 20692,
+    "operation": "Unchanged media copy",
+    "sha256": "266f53e94509859acc79fbff2b2c90fea989522fef8382e323581838d0755331",
+    "bytes": 20692
+  },
+  {
+    "path": "assets/mgrp-tracks.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-tracks.jpg",
+    "source_sha256": "39fa17980d76315561f2068120e330390ecd7d6be0c4d0ae4e31a4053e35b023",
+    "source_bytes": 207675,
+    "operation": "Unchanged media copy",
+    "sha256": "39fa17980d76315561f2068120e330390ecd7d6be0c4d0ae4e31a4053e35b023",
+    "bytes": 207675
+  },
+  {
+    "path": "assets/mgrp-wheels-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-wheels-thumb.jpg",
+    "source_sha256": "2fb44ecc8fbd47ce3e16c431546ed4fd3dda9d59c2e8d6bb9f65330c7c8a1281",
+    "source_bytes": 25805,
+    "operation": "Unchanged media copy",
+    "sha256": "2fb44ecc8fbd47ce3e16c431546ed4fd3dda9d59c2e8d6bb9f65330c7c8a1281",
+    "bytes": 25805
+  },
+  {
+    "path": "assets/mgrp-wheels.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "mgrp-wheels.jpg",
+    "source_sha256": "8e121091981d062086650671f435c00a0bbba4450fad04b9673b7825de934017",
+    "source_bytes": 254063,
+    "operation": "Unchanged media copy",
+    "sha256": "8e121091981d062086650671f435c00a0bbba4450fad04b9673b7825de934017",
+    "bytes": 254063
+  },
+  {
+    "path": "assets/nightlab-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "nightlab-thumb.jpg",
+    "source_sha256": "650c1ffbb4697faae44ccef92f3991928b63ab6c04c0d1e72b13f8d1fee7a42d",
+    "source_bytes": 56974,
+    "operation": "Unchanged media copy",
+    "sha256": "650c1ffbb4697faae44ccef92f3991928b63ab6c04c0d1e72b13f8d1fee7a42d",
+    "bytes": 56974
+  },
+  {
+    "path": "assets/nightlab.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "nightlab.jpg",
+    "source_sha256": "aeeb6e4c672222e0eb361b01b122cee6ddf3c23ae62978032c8eecf7e58d7c18",
+    "source_bytes": 581863,
+    "operation": "Unchanged media copy",
+    "sha256": "aeeb6e4c672222e0eb361b01b122cee6ddf3c23ae62978032c8eecf7e58d7c18",
+    "bytes": 581863
+  },
+  {
+    "path": "assets/outfit-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "outfit-thumb.jpg",
+    "source_sha256": "c1d30a0840885237f8b479552641534c416a532a15f7977f1c6ea880bd4d926a",
+    "source_bytes": 41836,
+    "operation": "Unchanged media copy",
+    "sha256": "c1d30a0840885237f8b479552641534c416a532a15f7977f1c6ea880bd4d926a",
+    "bytes": 41836
+  },
+  {
+    "path": "assets/outfit.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "outfit.jpg",
+    "source_sha256": "c49d3c24453c4a3db75ecc59e537b724d188c106af8e7666a2df728799c8fa77",
+    "source_bytes": 379178,
+    "operation": "Unchanged media copy",
+    "sha256": "c49d3c24453c4a3db75ecc59e537b724d188c106af8e7666a2df728799c8fa77",
+    "bytes": 379178
+  },
+  {
+    "path": "assets/patrol-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "patrol-thumb.jpg",
+    "source_sha256": "46aac15774c07351a4aa44d5708e46e786983a36215a2524c79a4ba5b180c2ab",
+    "source_bytes": 86320,
+    "operation": "Unchanged media copy",
+    "sha256": "46aac15774c07351a4aa44d5708e46e786983a36215a2524c79a4ba5b180c2ab",
+    "bytes": 86320
+  },
+  {
+    "path": "assets/patrol.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "patrol.jpg",
+    "source_sha256": "50bc33b56da827f9b35a06de7e85a1da1433b9f3ae7a4fe3ddfbb0e999d32a3a",
+    "source_bytes": 892011,
+    "operation": "Unchanged media copy",
+    "sha256": "50bc33b56da827f9b35a06de7e85a1da1433b9f3ae7a4fe3ddfbb0e999d32a3a",
+    "bytes": 892011
+  },
+  {
+    "path": "assets/pod-blueprint1-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-blueprint1-thumb.jpg",
+    "source_sha256": "a36a62f20b764ef0d14b6014a0a8c112f01caa2c25019d5a2ba67b36bba0013c",
+    "source_bytes": 41525,
+    "operation": "Unchanged media copy",
+    "sha256": "a36a62f20b764ef0d14b6014a0a8c112f01caa2c25019d5a2ba67b36bba0013c",
+    "bytes": 41525
+  },
+  {
+    "path": "assets/pod-blueprint1.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-blueprint1.jpg",
+    "source_sha256": "1fa44edbfc8e6c0d840faebccfcce8a9abe05484b3e996e1ca49d22eac52f404",
+    "source_bytes": 411621,
+    "operation": "Unchanged media copy",
+    "sha256": "1fa44edbfc8e6c0d840faebccfcce8a9abe05484b3e996e1ca49d22eac52f404",
+    "bytes": 411621
+  },
+  {
+    "path": "assets/pod-blueprint2-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-blueprint2-thumb.jpg",
+    "source_sha256": "198f6e30da241c233e9f1bf49f5b8edb9d7d62f94504011af82dc9c45abada92",
+    "source_bytes": 51469,
+    "operation": "Unchanged media copy",
+    "sha256": "198f6e30da241c233e9f1bf49f5b8edb9d7d62f94504011af82dc9c45abada92",
+    "bytes": 51469
+  },
+  {
+    "path": "assets/pod-blueprint2.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-blueprint2.jpg",
+    "source_sha256": "58dd0cea54a3dbc82af4d0f57dd730df92db5f62a74ef18d1fa5935634a165b5",
+    "source_bytes": 558135,
+    "operation": "Unchanged media copy",
+    "sha256": "58dd0cea54a3dbc82af4d0f57dd730df92db5f62a74ef18d1fa5935634a165b5",
+    "bytes": 558135
+  },
+  {
+    "path": "assets/pod-blueprint3-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-blueprint3-thumb.jpg",
+    "source_sha256": "d958c6d0d7c8f9e881672289c85e7f39b142a165aca85eccf89082ffa8720864",
+    "source_bytes": 30086,
+    "operation": "Unchanged media copy",
+    "sha256": "d958c6d0d7c8f9e881672289c85e7f39b142a165aca85eccf89082ffa8720864",
+    "bytes": 30086
+  },
+  {
+    "path": "assets/pod-blueprint3.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-blueprint3.jpg",
+    "source_sha256": "d29b22af6ee54e885c8864eb3dba98881070558df3aedbc2e14ed94d26a29ffe",
+    "source_bytes": 363928,
+    "operation": "Unchanged media copy",
+    "sha256": "d29b22af6ee54e885c8864eb3dba98881070558df3aedbc2e14ed94d26a29ffe",
+    "bytes": 363928
+  },
+  {
+    "path": "assets/pod-product1-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-product1-thumb.jpg",
+    "source_sha256": "4ecdca18c0b16d7c17e0a04a6f41583f4139134edbdc0375beb8f841b1f8d353",
+    "source_bytes": 34686,
+    "operation": "Unchanged media copy",
+    "sha256": "4ecdca18c0b16d7c17e0a04a6f41583f4139134edbdc0375beb8f841b1f8d353",
+    "bytes": 34686
+  },
+  {
+    "path": "assets/pod-product1.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-product1.jpg",
+    "source_sha256": "4389952a3a707b01099b62c48881d127c07618f9ec86f8eae7d28026ce76f4d7",
+    "source_bytes": 357513,
+    "operation": "Unchanged media copy",
+    "sha256": "4389952a3a707b01099b62c48881d127c07618f9ec86f8eae7d28026ce76f4d7",
+    "bytes": 357513
+  },
+  {
+    "path": "assets/pod-product2-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-product2-thumb.jpg",
+    "source_sha256": "0115192ad7abf1bee3b2ed044e630aa97b16a3080c8375931e13928e1dc39819",
+    "source_bytes": 40336,
+    "operation": "Unchanged media copy",
+    "sha256": "0115192ad7abf1bee3b2ed044e630aa97b16a3080c8375931e13928e1dc39819",
+    "bytes": 40336
+  },
+  {
+    "path": "assets/pod-product2.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "pod-product2.jpg",
+    "source_sha256": "d46bc5bb057dc62f4a167345387c90a15b32a13dbf8ef8eb75d7a91772002141",
+    "source_bytes": 383954,
+    "operation": "Unchanged media copy",
+    "sha256": "d46bc5bb057dc62f4a167345387c90a15b32a13dbf8ef8eb75d7a91772002141",
+    "bytes": 383954
+  },
+  {
+    "path": "assets/policedata-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "policedata-thumb.jpg",
+    "source_sha256": "e09a381eefef621b9db95cf9dde8effaae24e7f3a384423b7c3f844b6a74c2b3",
+    "source_bytes": 50013,
+    "operation": "Unchanged media copy",
+    "sha256": "e09a381eefef621b9db95cf9dde8effaae24e7f3a384423b7c3f844b6a74c2b3",
+    "bytes": 50013
+  },
+  {
+    "path": "assets/policedata.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "policedata.jpg",
+    "source_sha256": "50c44314971570cb9170eee579ac822db7b11cd70796565058db7c262f0f264b",
+    "source_bytes": 492972,
+    "operation": "Unchanged media copy",
+    "sha256": "50c44314971570cb9170eee579ac822db7b11cd70796565058db7c262f0f264b",
+    "bytes": 492972
+  },
+  {
+    "path": "assets/portrait-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "portrait-thumb.jpg",
+    "source_sha256": "b704dccdb0f44e239aeba78d28b1bbe92b5eb58c3f36681979c9ed74e565274b",
+    "source_bytes": 60286,
+    "operation": "Unchanged media copy",
+    "sha256": "b704dccdb0f44e239aeba78d28b1bbe92b5eb58c3f36681979c9ed74e565274b",
+    "bytes": 60286
+  },
+  {
+    "path": "assets/portrait.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "portrait.jpg",
+    "source_sha256": "048819daef56e7fdf8e0df1b46147490752e893843ecdfae1b60c3469bf90e20",
+    "source_bytes": 493820,
+    "operation": "Unchanged media copy",
+    "sha256": "048819daef56e7fdf8e0df1b46147490752e893843ecdfae1b60c3469bf90e20",
+    "bytes": 493820
+  },
+  {
+    "path": "assets/quiet-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "quiet-thumb.jpg",
+    "source_sha256": "686eabc013cc8f645135191d224e187c1000c9e0ad5d70be427a3eca424e3182",
+    "source_bytes": 78458,
+    "operation": "Unchanged media copy",
+    "sha256": "686eabc013cc8f645135191d224e187c1000c9e0ad5d70be427a3eca424e3182",
+    "bytes": 78458
+  },
+  {
+    "path": "assets/quiet.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "quiet.jpg",
+    "source_sha256": "d0136ecc108b53e7ac82a2dd548b3e476b893465f72f9be02e25de70526aa259",
+    "source_bytes": 761087,
+    "operation": "Unchanged media copy",
+    "sha256": "d0136ecc108b53e7ac82a2dd548b3e476b893465f72f9be02e25de70526aa259",
+    "bytes": 761087
+  },
+  {
+    "path": "assets/rank-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "rank-thumb.jpg",
+    "source_sha256": "d0e2fac85d1ec6e3dfbd837adc529d9c3909819110e7efef37def79308ee9c2a",
+    "source_bytes": 62826,
+    "operation": "Unchanged media copy",
+    "sha256": "d0e2fac85d1ec6e3dfbd837adc529d9c3909819110e7efef37def79308ee9c2a",
+    "bytes": 62826
+  },
+  {
+    "path": "assets/rank.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "rank.jpg",
+    "source_sha256": "e0e35839a68830b89a44b52ec0fe97a45224625e4f658749c8789eafac90fb12",
+    "source_bytes": 575173,
+    "operation": "Unchanged media copy",
+    "sha256": "e0e35839a68830b89a44b52ec0fe97a45224625e4f658749c8789eafac90fb12",
+    "bytes": 575173
+  },
+  {
+    "path": "assets/recon-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "recon-thumb.jpg",
+    "source_sha256": "b0aab7e89fd98a5ccea19db9db4e89eff89099cd1110f727ba923348459b8cb2",
+    "source_bytes": 81820,
+    "operation": "Unchanged media copy",
+    "sha256": "b0aab7e89fd98a5ccea19db9db4e89eff89099cd1110f727ba923348459b8cb2",
+    "bytes": 81820
+  },
+  {
+    "path": "assets/recon.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "recon.jpg",
+    "source_sha256": "266cfad83bbe36e8dc30e30b7ff5ca10d9abe69dd3f09d3d641115798749f9e4",
+    "source_bytes": 855738,
+    "operation": "Unchanged media copy",
+    "sha256": "266cfad83bbe36e8dc30e30b7ff5ca10d9abe69dd3f09d3d641115798749f9e4",
+    "bytes": 855738
+  },
+  {
+    "path": "assets/retro-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "retro-thumb.jpg",
+    "source_sha256": "2d3946c1a52c28f97b6273589387dd3c162c31211e439b1b6cf78d100a90ed33",
+    "source_bytes": 35955,
+    "operation": "Unchanged media copy",
+    "sha256": "2d3946c1a52c28f97b6273589387dd3c162c31211e439b1b6cf78d100a90ed33",
+    "bytes": 35955
+  },
+  {
+    "path": "assets/retro.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "retro.jpg",
+    "source_sha256": "566262b2d02ecfb490b846527d180f3a26b4fda086385a719689dfd8d7fac2b1",
+    "source_bytes": 426976,
+    "operation": "Unchanged media copy",
+    "sha256": "566262b2d02ecfb490b846527d180f3a26b4fda086385a719689dfd8d7fac2b1",
+    "bytes": 426976
+  },
+  {
+    "path": "assets/skeleton-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "skeleton-thumb.jpg",
+    "source_sha256": "e5d746ed48119aa2b3a5646c8cb30c4ad118606363d9e0327e795647aa9aefa4",
+    "source_bytes": 41778,
+    "operation": "Unchanged media copy",
+    "sha256": "e5d746ed48119aa2b3a5646c8cb30c4ad118606363d9e0327e795647aa9aefa4",
+    "bytes": 41778
+  },
+  {
+    "path": "assets/skeleton.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "skeleton.jpg",
+    "source_sha256": "f9f408b11ee1b77561ee1551a68682ac564490f246f7f8102f1297c9c7880585",
+    "source_bytes": 392899,
+    "operation": "Unchanged media copy",
+    "sha256": "f9f408b11ee1b77561ee1551a68682ac564490f246f7f8102f1297c9c7880585",
+    "bytes": 392899
+  },
+  {
+    "path": "assets/skyline-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "skyline-thumb.jpg",
+    "source_sha256": "d593d2028a06055303f254a4216e1cb48e0b9406de8ecd093de65e7a32c48d7d",
+    "source_bytes": 71619,
+    "operation": "Unchanged media copy",
+    "sha256": "d593d2028a06055303f254a4216e1cb48e0b9406de8ecd093de65e7a32c48d7d",
+    "bytes": 71619
+  },
+  {
+    "path": "assets/skyline.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "skyline.jpg",
+    "source_sha256": "ccc5e28ff3369432ceb44c95bdf123507a7201527fd6cd1ba1e45b3dc68978c0",
+    "source_bytes": 698550,
+    "operation": "Unchanged media copy",
+    "sha256": "ccc5e28ff3369432ceb44c95bdf123507a7201527fd6cd1ba1e45b3dc68978c0",
+    "bytes": 698550
+  },
+  {
+    "path": "assets/squad-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "squad-thumb.jpg",
+    "source_sha256": "1fa80d79769d86e9c61ef1af40edb7cb803542c90503ce98670b6c4f422721ee",
+    "source_bytes": 57380,
+    "operation": "Unchanged media copy",
+    "sha256": "1fa80d79769d86e9c61ef1af40edb7cb803542c90503ce98670b6c4f422721ee",
+    "bytes": 57380
+  },
+  {
+    "path": "assets/squad.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "squad.jpg",
+    "source_sha256": "25aef8b68b193fa29022f294a38093b9aaa314b5c7f749d54ec9178c13d9c066",
+    "source_bytes": 437722,
+    "operation": "Unchanged media copy",
+    "sha256": "25aef8b68b193fa29022f294a38093b9aaa314b5c7f749d54ec9178c13d9c066",
+    "bytes": 437722
+  },
+  {
+    "path": "assets/tacticaldata-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tacticaldata-thumb.jpg",
+    "source_sha256": "5675247d2de0400aa943116c2e80f0124bf126fb892dd3791fd604ec0557eb23",
+    "source_bytes": 51082,
+    "operation": "Unchanged media copy",
+    "sha256": "5675247d2de0400aa943116c2e80f0124bf126fb892dd3791fd604ec0557eb23",
+    "bytes": 51082
+  },
+  {
+    "path": "assets/tacticaldata.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tacticaldata.jpg",
+    "source_sha256": "b98b98846c0930c42ffda3dcd6f015215c3ee1da0f79ba861676bb349d0446d1",
+    "source_bytes": 495279,
+    "operation": "Unchanged media copy",
+    "sha256": "b98b98846c0930c42ffda3dcd6f015215c3ee1da0f79ba861676bb349d0446d1",
+    "bytes": 495279
+  },
+  {
+    "path": "assets/tacticalturn-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tacticalturn-thumb.jpg",
+    "source_sha256": "986dd651585a2728db9e968edb630a28280b1d3fef29df8ec46d978840b81368",
+    "source_bytes": 43812,
+    "operation": "Unchanged media copy",
+    "sha256": "986dd651585a2728db9e968edb630a28280b1d3fef29df8ec46d978840b81368",
+    "bytes": 43812
+  },
+  {
+    "path": "assets/tacticalturn.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tacticalturn.jpg",
+    "source_sha256": "62c763b38b781810665f3a8d5bb006624fd47048eb3400f40ab9ec713da68b87",
+    "source_bytes": 386314,
+    "operation": "Unchanged media copy",
+    "sha256": "62c763b38b781810665f3a8d5bb006624fd47048eb3400f40ab9ec713da68b87",
+    "bytes": 386314
+  },
+  {
+    "path": "assets/tower-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tower-thumb.jpg",
+    "source_sha256": "f39aa476f4178aaca9cbc18fa77da27fd2376a38abdee65092cc26d2f7a6bef3",
+    "source_bytes": 50020,
+    "operation": "Unchanged media copy",
+    "sha256": "f39aa476f4178aaca9cbc18fa77da27fd2376a38abdee65092cc26d2f7a6bef3",
+    "bytes": 50020
+  },
+  {
+    "path": "assets/tower.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tower.jpg",
+    "source_sha256": "cf4ec0d983139a005d16d81f7e9db6908f97c8885b15c4c58cd89ea387702f74",
+    "source_bytes": 260001,
+    "operation": "Unchanged media copy",
+    "sha256": "cf4ec0d983139a005d16d81f7e9db6908f97c8885b15c4c58cd89ea387702f74",
+    "bytes": 260001
+  },
+  {
+    "path": "assets/tron-hud-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tron-hud-thumb.jpg",
+    "source_sha256": "4ce20b653b684e942904a9267962addf66681515045444168908c77fdef7edc1",
+    "source_bytes": 31906,
+    "operation": "Unchanged media copy",
+    "sha256": "4ce20b653b684e942904a9267962addf66681515045444168908c77fdef7edc1",
+    "bytes": 31906
+  },
+  {
+    "path": "assets/tron-hud.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tron-hud.jpg",
+    "source_sha256": "e3899909ebe2a22fceae92d489f7a98e84c17e4ce3aa4b87e4e2634ffb81c255",
+    "source_bytes": 368770,
+    "operation": "Unchanged media copy",
+    "sha256": "e3899909ebe2a22fceae92d489f7a98e84c17e4ce3aa4b87e4e2634ffb81c255",
+    "bytes": 368770
+  },
+  {
+    "path": "assets/tron-test-thumb.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tron-test-thumb.jpg",
+    "source_sha256": "7063630bbfc077c8508761d6739f9ea4f5f30d1ee048d1f76197c9e3e9d6e93d",
+    "source_bytes": 48409,
+    "operation": "Unchanged media copy",
+    "sha256": "7063630bbfc077c8508761d6739f9ea4f5f30d1ee048d1f76197c9e3e9d6e93d",
+    "bytes": 48409
+  },
+  {
+    "path": "assets/tron-test.jpg",
+    "source_composition": "luna-moonlight",
+    "source_filename": "tron-test.jpg",
+    "source_sha256": "3e69fe7f9a8f4851b3a4927d39ce7aaf5d6d6d2f51f1b9f1025a9d81a70c3a69",
+    "source_bytes": 492656,
+    "operation": "Unchanged media copy",
+    "sha256": "3e69fe7f9a8f4851b3a4927d39ce7aaf5d6d6d2f51f1b9f1025a9d81a70c3a69",
+    "bytes": 492656
+  }
+]

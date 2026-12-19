@@ -28,6 +28,15 @@ CC BY 4.0 when a technical example is reused under MIT. The standard legal
 texts in `licenses/` are reproduced as license instruments; this scope table
 does not replace or modify their terms.
 
+The interactive studies under `docs/compositions/` follow the same division:
+editorial prose, narrative data and supplied documentation media are under
+CC BY 4.0; reusable HTML structure, CSS, JavaScript and SVG application code
+are under MIT. Technical asset inventories and provenance records are under
+MIT. These grants cover only rights held by the contributors; existing
+quotations, recorded dialogue and independently licensed material retain
+their applicable rights. A video compressed for web delivery retains the
+rights and attribution of its source.
+
 ## Documentation attribution
 
 The documentation's attribution name is **ViperOnText contributors**. Identify

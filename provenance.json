@@ -468,5 +468,33 @@
       "adaptation": "Complete right-profile task plus exactly one camera block and one pose block. Other views are separate requests using the other camera files.",
       "status": "curated-instruction-text; no image generation submitted during this audit"
     }
+  ],
+  "composition_editions": [
+    {
+      "path": "docs/compositions/citadels-of-the-storm/",
+      "source": "The Grid desktop composition: Balthazar Gorgath / Les Citadelles de la tempete",
+      "review_date": "2026-12-19",
+      "changes": [
+        "English interface and editorial text",
+        "Web video compression without upscaling",
+        "Relative links and sanitized source metadata",
+        "Links to related public instruction patterns"
+      ],
+      "asset_provenance": "docs/compositions/citadels-of-the-storm/asset-provenance.json",
+      "generation_claim": "Existing artwork; linked prompts are reusable patterns, not exact generation logs."
+    },
+    {
+      "path": "docs/compositions/luna-moonlight/",
+      "source": "The Grid desktop composition: Luna Moonlight / District 2137",
+      "review_date": "2026-12-19",
+      "changes": [
+        "English interface and editorial text",
+        "Web video compression without upscaling",
+        "Relative links and sanitized source metadata",
+        "Links to related public instruction patterns"
+      ],
+      "asset_provenance": "docs/compositions/luna-moonlight/asset-provenance.json",
+      "generation_claim": "Existing artwork; linked prompts are reusable patterns, not exact generation logs."
+    }
   ]
 }

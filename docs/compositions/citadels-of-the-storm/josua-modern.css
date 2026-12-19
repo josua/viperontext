@@ -1,0 +1,97 @@
+/* Josua — The Grid edition. Derived from Philippe Jos's Josua 1.6 vocabulary.
+   Scoped modern components; the original 2013 stylesheet is preserved separately.
+   Load before your own CSS. Normal unlayered rules override this layer. */
+@layer josua {
+  :where(.josua) {
+    --j-accent: #b64719; --j-accent-soft: #fff0e5; --j-bg: #f3f1eb;
+    --j-surface: #fffefa; --j-ink: #202e38; --j-muted: #596873;
+    --j-line: #d9dfdc; --j-radius: 16px; --j-space: 20px;
+    --j-shadow: 0 8px 28px #243a4310;
+    color-scheme: light; color: var(--j-ink); background: var(--j-bg);
+    font: 15px/1.6 system-ui, sans-serif; accent-color: var(--j-accent);
+  }
+  :where(.josua[data-theme="dark"]) {
+    --j-bg: #111c24; --j-surface: #1c2b35; --j-ink: #eef3f3;
+    --j-muted: #afc0c9; --j-line: #3a4e59; --j-accent: #ffb178;
+    --j-accent-soft: #403123; --j-shadow: 0 8px 28px #0003; color-scheme: dark;
+  }
+  :where(.josua, .josua *) { box-sizing: border-box; }
+  :where(body.josua) { margin: 0; padding: clamp(16px, 3vw, 36px); }
+  :where(.josua h1, .josua h2, .josua h3) { color: var(--j-ink); line-height: 1.15; letter-spacing: -.035em; margin: 0 0 .65em; text-wrap: balance; }
+  :where(.josua h1) { font-size: clamp(30px, 5vw, 56px); }
+  :where(.josua h2) { font-size: 26px; }
+  :where(.josua h3) { font-size: 18px; }
+  :where(.josua p) { margin: 0 0 1em; }
+  :where(.josua a) { color: var(--j-accent); text-underline-offset: .2em; }
+  :where(.josua small, .josua .text-muted) { color: var(--j-muted); }
+  :where(.josua .eyebrow) { display: block; color: var(--j-accent); font-size: 11px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+  :where(.josua .card, .josua .panel) { background: var(--j-surface); border: 1px solid var(--j-line); border-radius: var(--j-radius); padding: var(--j-space); box-shadow: var(--j-shadow); min-width: 0; }
+  :where(.josua .hero) { padding: clamp(24px, 5vw, 56px); border-radius: var(--j-radius); background: #203844; color: #f5f4ed; }
+  :where(.josua .hero h1, .josua .hero h2, .josua .hero p) { color: inherit; }
+  :where(.josua .hero .eyebrow) { color: #ffba83; }
+  :where(.josua .stack) { display: grid; gap: var(--j-space); }
+  :where(.josua .cluster, .josua .row-flex, .josua .flexbox) { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  :where(.josua .flexgrid) { display: flex; flex-wrap: wrap; gap: var(--j-space); }
+  :where(.josua .flexgrid > *) { flex: 1 1 240px; min-width: 0; }
+  :where(.josua .grid-auto) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--j-card-min, 230px)), 1fr)); gap: var(--j-space); }
+  :where(.josua .grid > .row, .josua .grid-12) { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--j-space); }
+  :where(.josua .grid > .row + .row) { margin-block-start: var(--j-space); }
+  :where(.josua .grid-12 > *, .josua .grid > .row > *) { grid-column: span 12; min-width: 0; }
+  :where(.josua .span-1) { --j-span: 1; } :where(.josua .span-2) { --j-span: 2; }
+  :where(.josua .span-3) { --j-span: 3; } :where(.josua .span-4) { --j-span: 4; }
+  :where(.josua .span-5) { --j-span: 5; } :where(.josua .span-6) { --j-span: 6; }
+  :where(.josua .span-7) { --j-span: 7; } :where(.josua .span-8) { --j-span: 8; }
+  :where(.josua .span-9) { --j-span: 9; } :where(.josua .span-10) { --j-span: 10; }
+  :where(.josua .span-11) { --j-span: 11; } :where(.josua .span-12) { --j-span: 12; }
+  @media (min-width: 640px) { :where(.josua .grid-12 > *, .josua .grid > .row > *) { grid-column: span var(--j-span, 12); } }
+  :where(.josua .grow) { flex: 1; min-width: 0; }
+  :where(.josua .button, .josua button, .josua input, .josua select, .josua textarea) { font: inherit; }
+  :where(.josua button, .josua .button) { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 16px; border: 1px solid var(--j-line); border-radius: 9px; background: var(--j-surface); color: var(--j-ink); font-size: 13px; font-weight: 650; text-decoration: none; cursor: pointer; }
+  :where(.josua .primary) { background: var(--j-accent); color: var(--j-bg); border-color: transparent; }
+  :where(.josua button:hover, .josua .button:hover) { box-shadow: inset 0 0 0 1px currentColor; }
+  :where(.josua :focus-visible) { outline: 3px solid var(--j-accent); outline-offset: 3px; }
+  :where(.josua :disabled) { opacity: .5; cursor: not-allowed; }
+  :where(.josua .sticker, .josua .badge, .josua .ball) { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 3px 9px; font-size: 11px; font-weight: 750; border: 1px solid currentColor; background: var(--j-accent-soft); color: var(--j-accent); }
+  :where(.josua .sticker) { border-radius: 4px; } :where(.josua .badge) { border-radius: 99px; }
+  :where(.josua .ball) { width: 28px; height: 28px; padding: 0; border-radius: 50%; }
+  :where(.josua .info, .josua .alert-info) { color: #175989; background: #e5f2fb; }
+  :where(.josua .success, .josua .alert-success, .josua .state-success) { color: #256143; background: #e6f5eb; }
+  :where(.josua .warning, .josua .alert-warning) { color: #81450c; background: #fff1d6; }
+  :where(.josua .failure, .josua .error, .josua .alert-failure, .josua .alert-error, .josua .state-failure) { color: #a42d40; background: #ffecef; }
+  :where(.josua .mute, .josua .hint, .josua .alert-mute, .josua .alert-hint) { color: #52616d; background: #edf1f3; }
+  :where(.josua .tip, .josua .alert-tip) { color: #f4f6f7; background: #243b48; }
+  :where(.josua .alert, .josua .state) { padding: 14px 18px; border: 1px solid currentColor; border-inline-start-width: 4px; border-radius: 9px; }
+  :where(.josua .list-none, .josua .list-inline, .josua .list-option, .josua .list-properties) { list-style: none; padding: 0; margin: 0; }
+  :where(.josua .list-inline) { display: flex; flex-wrap: wrap; gap: 12px; }
+  :where(.josua .list-option li, .josua .list-properties li) { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--j-line); }
+  :where(.josua .dl-horz) { display: grid; grid-template-columns: minmax(100px, 1fr) 2fr; gap: 8px 20px; }
+  :where(.josua dt) { font-weight: 650; } :where(.josua dd) { margin: 0; }
+  :where(.josua .com) { display: flex; align-items: flex-start; gap: 16px; }
+  :where(.josua .com > section) { flex: 1; min-width: 0; }
+  :where(.josua .com .com) { margin-block-start: 20px; padding-inline-start: 14px; border-inline-start: 2px solid var(--j-line); }
+  :where(.josua .com-object, .josua .avatar) { display: grid; place-items: center; flex: 0 0 48px; width: 48px; aspect-ratio: 1; border-radius: 50%; background: #dbeae7; color: #23554b; font-weight: 750; }
+  :where(.josua .table-scroll) { overflow: auto; border: 1px solid var(--j-line); border-radius: var(--j-radius); }
+  :where(.josua .table) { width: 100%; border-collapse: collapse; text-align: start; background: var(--j-surface); font-size: 13px; }
+  :where(.josua .table th, .josua .table td) { padding: 12px 16px; text-align: start; border-bottom: 1px solid var(--j-line); }
+  :where(.josua .table th) { color: var(--j-muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+  :where(.josua .table-striped tbody tr:nth-child(even)) { background: var(--j-bg); }
+  :where(.josua .table-bordered th, .josua .table-bordered td) { border: 1px solid var(--j-line); }
+  :where(.josua .shape-rounded) { border-radius: var(--j-radius); }
+  :where(.josua .shape-circle) { border-radius: 50%; aspect-ratio: 1; object-fit: cover; }
+  :where(.josua .shape-frame) { border: 6px solid var(--j-surface); box-shadow: var(--j-shadow); }
+  :where(.josua .media) { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; border-radius: var(--j-radius); background: #dbeae7; }
+  :where(.josua .ctrl-holder) { display: grid; gap: 6px; }
+  :where(.josua label) { font-size: 13px; font-weight: 650; }
+  :where(.josua input:not([type=checkbox]):not([type=radio]):not([type=range]), .josua select, .josua textarea) { width: 100%; min-width: 0; color: var(--j-ink); background: var(--j-surface); border: 1px solid var(--j-line); border-radius: 8px; padding: 10px 12px; }
+  :where(.josua textarea) { min-height: 120px; resize: vertical; }
+  :where(.josua .post-it) { background: #fff0a2; color: #463712; border: 0; padding: 20px; box-shadow: 0 10px 22px #50361018; }
+  :where(.josua pre) { white-space: pre-wrap; overflow-wrap: anywhere; border-radius: 12px; padding: 20px; background: #172630; color: #cde8e1; font: 13px/1.7 ui-monospace, Consolas, monospace; }
+  :where(.josua code) { font-family: ui-monospace, Consolas, monospace; }
+  :where(.josua details) { border-block-end: 1px solid var(--j-line); padding: 14px 0; }
+  :where(.josua summary) { cursor: pointer; font-weight: 650; }
+  :where(.josua details[open] > summary) { margin-bottom: 14px; }
+  :where(.josua *) { scrollbar-color: #d76a19 transparent; scrollbar-width: thin; }
+  :where(.josua progress) { accent-color: var(--j-accent); width: 100%; }
+  @media (prefers-reduced-motion: reduce) { :where(.josua *) { scroll-behavior: auto; } }
+  @media print { :where(body.josua) { background: white; color: #202e38; } :where(.josua .card) { box-shadow: none; break-inside: avoid; } }
+}

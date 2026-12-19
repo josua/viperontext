@@ -1,4 +1,4 @@
-# Documentation-only publication: include the reviewed directories explicitly.
+# Documentation, examples and interactive studies: include reviewed directories explicitly.
 *
 !.gitignore
 !.gitattributes
