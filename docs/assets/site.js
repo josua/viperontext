@@ -15,7 +15,7 @@
 
   let examples;
   try { examples = JSON.parse(data.textContent); } catch { return; }
-  let selected = "panel";
+  let selected = tabs.find(tab => tab.getAttribute("aria-selected") === "true")?.dataset.example;
   let revision = 0;
 
   function showExample(id, focus = false) {

@@ -1,8 +1,27 @@
 # Modules and libraries
 
 The `.vipertext` files are reusable structured text. They do not load software
-or call a model on their own. Filenames are normalized; canonical logical names
-and contents are preserved. [provenance.json](../provenance.json) records the hashes.
+or call a model on their own. The original canonical set preserves its logical
+names and contents. The later graphics set includes reviewed adaptations from
+saved workflows. [provenance.json](../provenance.json) records hashes and changes
+separately for those two groups.
+
+## Graphics and character modules
+
+The [graphics guide](graphics-examples.md) supplies complete examples and
+explains how to choose compatible blocks.
+
+| Module | Contribution |
+| --- | --- |
+| [Surface Bound Detail Control](../modules/surface-bound-detail-control.vipertext) | Keep visual complexity in geometry and materials, with coherent particle sources. |
+| [Castle/Village Continuity](../modules/castle-village-continuity.vipertext) | Extend a world without replacing its architecture, weather or event. |
+| [Balthazar Gorgath Identity](../modules/balthazar-gorgath-identity.vipertext) | Reuse a detailed character brief across compatible tasks. |
+| [Turnaround T-Pose](../modules/turnaround-t-pose.vipertext) | Specify pose and joint clearance while leaving view authority to the selected camera. |
+| [Eight camera views](graphics-examples.md#eight-camera-blocks-one-view-per-request) | Choose exactly one absolute camera azimuth per image request. |
+
+These blocks do not share the panel modules' white-background convention.
+Use the background required by the selected task. Review scene, camera and
+pose sections before combining character identity with a different task.
 
 ## Choose one main task
 

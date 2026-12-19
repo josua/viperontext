@@ -1,0 +1,34 @@
+vipertext: 0.2
+name: Turnaround Camera - 90 Degree Left View
+type: plug-in
+kind: camera_control
+state: locked
+
+applies to:
+  the current character image task; use exactly one camera block per request
+
+viperon:
+  camera:
+    projection: orthographic
+    azimuth: 90 degrees, absolute position around a stationary character
+    position: on the character's anatomical left side; nose and toes point image-left
+    height: unchanged across the view set
+    scale: unchanged across the view set
+    framing: complete centered full body
+
+rules:
+  use reference images for identity and design, not for camera orientation.
+  preserve asymmetric details on their correct anatomical sides.
+  keep the selected body pose unchanged and allow natural depth occlusion.
+  preserve lighting, materials and character proportions across the view set.
+  use no camera roll or perspective convergence.
+  generate one view, not a contact sheet.
+
+never:
+  mirror a source image to manufacture the opposite side.
+  rotate the body back toward the source camera.
+  combine this camera block with another azimuth in the same request.
+
+validate:
+  the anatomical left profile is visible and the nose points image-left.
+  framing, scale and design match the accepted views.

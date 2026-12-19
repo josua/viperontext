@@ -12,19 +12,57 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 EXAMPLES = {
+    "vfx": {
+        "label": "Visual effects",
+        "file": "controlled-vfx-scene.vipertext",
+        "task": "Build a coherent storm and fire event without losing the source scene.",
+        "reference": "Attach an environment image with existing damaged structures.",
+        "check": "Inspect composition, effect sources, wind direction, surface detail and subject readability.",
+    },
+    "village": {
+        "label": "World expansion",
+        "file": "castle-to-village.vipertext",
+        "task": "Create a complementary village view belonging to the source castle world.",
+        "reference": "Attach the castle scene establishing architecture, terrain, weather and visual identity.",
+        "check": "Look for shared architectural ancestry, spatial connections, a recognizable castle and coherent effects.",
+    },
+    "character": {
+        "label": "Character identity",
+        "file": "balthazar-gorgath.vipertext",
+        "task": "Create Balthazar Gorgath key art from a detailed reusable character brief.",
+        "reference": "The file includes the character identity. Attach existing design references when available.",
+        "check": "Inspect the human face, rounded work armor, heavy boots, burial maul and complete silhouette.",
+    },
+    "restyle": {
+        "label": "Graphic edit chain",
+        "file": "retro-city-restyle.vipertext",
+        "task": "Restyle an urban artwork while retaining its protagonist, camera and scene. This is pass 2 of the documented chain.",
+        "reference": "Attach the accepted preparation image; optional style and typography references remain separate aids.",
+        "check": "Keep dark materials distinct from blue/magenta light and preserve signs, identity and architecture.",
+    },
+    "turnaround": {
+        "label": "Eight-view toolkit",
+        "file": "orthographic-character-turnaround.vipertext",
+        "task": "Request one anatomical right profile using a camera block and T-pose constraints.",
+        "reference": "Attach character design references. The guide provides eight camera blocks for separate requests.",
+        "check": "Inspect visible anatomical side, scale, asymmetric equipment, pose and joint clearance.",
+    },
     "panel": {
+        "label": "Panel cleanup",
         "file": "panel-typography-cleanup.vipertext",
         "task": "Remove typography while preserving a complete panel.",
         "reference": "Attach the source panel image to an image-editing model.",
         "check": "Inspect text removal, component count, framing and the opaque white background.",
     },
     "sprite": {
+        "label": "Sprite production",
         "file": "isolated-audio-controller.vipertext",
         "task": "Create one complete audio controller as an isolated production asset.",
         "reference": "This text example describes the asset; attach references if your chosen workflow needs them.",
         "check": "Check for two knobs, one screen, a frontal view and a uniform opaque white background.",
     },
     "material": {
+        "label": "Material targets",
         "file": "material-targets-resolved.txt",
         "task": "Apply explicit material descriptions to separate named targets.",
         "reference": "Attach the source panel image for the material-editing operation.",
@@ -70,7 +108,35 @@ def main():
     encoded = json.dumps(payload, ensure_ascii=True).replace("<", "\\u003c").replace(
         ">", "\\u003e"
     ).replace("&", "\\u0026")
-    page = replace_region(page, "example-code", render_code(payload["panel"]["text"]))
+    first_id = next(iter(payload))
+    first = payload[first_id]
+    page = replace_region(page, "example-code", render_code(first["text"]))
+    buttons = []
+    for identifier, metadata in EXAMPLES.items():
+        active = identifier == first_id
+        buttons.append(
+            f'<button id="tab-{identifier}" type="button" role="tab" '
+            f'aria-selected="{str(active).lower()}" aria-controls="example-panel" '
+            f'data-example="{identifier}"' + ('' if active else ' tabindex="-1"')
+            + f'>{escape(metadata["label"])}</button>'
+        )
+    page = re.sub(
+        r'(<div class="example-tabs"[^>]*>).*?(</div>)',
+        lambda match: match[1] + "\n              "
+        + "\n              ".join(buttons) + "\n            " + match[2],
+        page, count=1, flags=re.DOTALL,
+    )
+    for name in ("task", "reference", "check", "filename"):
+        value = first["file"] if name == "filename" else first[name]
+        page = re.sub(
+            r'(<(?:dd|span) id="example-' + name + r'">).*?(</(?:dd|span)>)',
+            lambda match: match[1] + escape(value) + match[2], page, count=1,
+        )
+    page = re.sub(r'(id="example-panel" role="tabpanel" aria-labelledby=")[^"]+',
+                  lambda match: match[1] + "tab-" + first_id, page, count=1)
+    page = re.sub(r'(id="example-download" href=")[^"]+(" download=")[^"]+',
+                  lambda match: match[1] + "assets/examples/" + first["file"]
+                  + match[2] + first["file"], page, count=1)
     page = replace_region(
         page, "example-data", '<script type="application/json" id="example-data">'
         + encoded + "</script>"

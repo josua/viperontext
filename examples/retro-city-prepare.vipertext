@@ -1,0 +1,33 @@
+vipertext: 0.2
+name: Graphic Edit Chain - Source Preparation
+type: task
+kind: image_cleanup
+state: locked
+
+task: prepare the supplied urban artwork for a later graphic restyling pass.
+
+viperon:
+  source:
+    state: authoritative scene and protagonist reference
+  output:
+    kind: one cleaned image of the same scene
+
+rules:
+  preserve protagonist identity, silhouette, camera, framing and scene hierarchy.
+  retain the source architecture, vehicles, weather and narrative action.
+  remove compression artifacts and accidental speckling from surfaces.
+  repair visibly broken mechanical connections without redesigning valid anatomy.
+  preserve intentional unusual robot anatomy and its complete joint chains.
+  preserve correct readable signs exactly; do not invent replacement wording.
+  reconstruct only damaged or cleaned regions using neighboring materials.
+
+never:
+  remove the protagonist or generate an empty-environment variant in this pass.
+  apply the later neon style, replace the skyline or change the camera.
+  mistake debris or detached narrative props for duplicated anatomy.
+
+validate:
+  the same protagonist and scene are present at the same scale.
+  repaired regions connect coherently to existing surfaces and joints.
+  readable text is not degraded.
+  return one edited image without a written report.

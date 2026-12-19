@@ -1,7 +1,8 @@
 # Concrete ComfyUI workflow studies
 
 These studies connect the language documentation to existing saved workflows,
-inspected on **December 18, 2026**. They describe stored instructions, node
+inspected on **December 18, 2026**, with a graphics-focused review extended on
+**December 19, 2026**. They describe stored instructions, node
 types, and connections. No graph was submitted and no new provider image
 generation was performed for this audit.
 
@@ -19,6 +20,7 @@ It contains no reference-image data or complete provider configuration.
 | `3D Isometric Workflow V2.9 Compact Prompts and Names.json` | 69 | 35 | 587 | Render, spatial-support, detail, and material selections. |
 | `3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json` | 42 | 3 | 61 | Select one of eight camera instruction blocks while preserving character design. |
 | `Multi Models Edit Chain Workflow.json` | 63 | 10 | 238 | Shared prompt preparation and optional model-processing branches. |
+| `Multi Models Edit Chain Castle To Village Workflow - Corrected.json` | 39 | 5 | 111 | Environment expansion, continuity, source-bound effects and Balthazar Gorgath's identity. |
 | `Retro Cyber City Filter Robot Transform Workflow.json` | 44 | 0 | 44 | Multiple image transformation stages with typography and reporting instructions. |
 | `Grok Panel Workflow.json` | 25 | 1 | 26 | Layer extraction, typography removal, panel reconstruction, and constrained output. |
 
@@ -95,10 +97,10 @@ assembler, and a dynamic expression switch. Root switch 942 has eight cases:
 | 45 degrees | `45° Front Left View` |
 | 90 degrees | `90° Anatomical Left View` |
 | 135 degrees | `135° Back Left View` |
-| 180 degrees | `180° Back View` |
+| 180 degrees | `180° Rear Back View` |
 | 225 degrees | `225° Back Right View` |
 | 270 degrees | `270° Anatomical Right View` |
-| 315 degrees | `315° Front Right View` |
+| 315 degrees | `315° Font Right View` |
 
 For example, right-profile text block 949 explicitly asks for the character's
 anatomical right side, with nose and toes toward image-right. It treats the
@@ -110,6 +112,15 @@ and right text. It does not make an image-generation node a geometric camera
 renderer. The resulting side, silhouette, asymmetric details, and pose still
 need inspection. Passing the selector-expression checks does not prove that
 a historical right-profile image has the correct orientation.
+
+The saved selector has a `Font` typo in its 315-degree string; match that
+literal value when operating this graph. The public
+[eight camera modules](graphics-examples.md#eight-camera-blocks-one-view-per-request)
+use normalized English names. The complete
+[turnaround example](../examples/orthographic-character-turnaround.vipertext)
+combines the 270-degree view with adapted T-pose rules from node 1006. A
+separate Boolean selection in the source chooses T-pose or A-pose; both pose
+instructions should not be active in the same request.
 
 ## Multi-model editing: conditional processing branches
 
@@ -127,12 +138,68 @@ and host-controlled routing. Boolean gates can suppress a node's own lazy
 dependency when disabled; other graph consumers still determine whether the
 same upstream work is needed elsewhere.
 
+The December 19 review also inspected the instruction bodies in
+`Image Analyzer To VRPL Generator & Plug-ins Assembler`: VFX node 802,
+Surface Bound Detail Control 803 and Detail Distribution Control 804.
+Node 802 has a linked `enabled` input, so its saved checkbox alone does not
+establish effective activation. These blocks motivate the
+[controlled VFX example](../examples/controlled-vfx-scene.vipertext), whose
+chosen event is deliberately narrower than the saved list of possible effects.
+
+## Castle to village: world continuity and character identity
+
+The corrected file contains 39 root nodes and five stored subgraph definitions,
+111 nodes in total. It stores ten MF-DIGE text blocks, four legacy assemblers
+and four target-model adapters. Optional or bypassed branches are present.
+
+Inside `Image Analyzer To VRPL Generator & Plug-ins Assembler`, the relevant
+text nodes are:
+
+| Node | Instruction role |
+| --- | --- |
+| 667 | Expand a source castle world into a complementary village view. |
+| 669 | Preserve architectural ancestry, material identity, terrain, weather and effects. |
+| 678 | Keep fine detail surface-bound and effects attached to coherent sources. |
+| 592 | State a broad VFX goal. |
+| 677 | Control detail distribution; its display title says Continuity but its body is Detail Distribution Control. |
+| 670 | Define Balthazar Gorgath as one reusable character asset. |
+
+These feed the legacy prompt assembly inside that subgraph, rather than
+being separate image calls. The graph also includes image analysis and VRPL
+reconstruction stages. Saved text buffers include a village/dragon scene and
+a Balthazar scene; their presence does not establish a successful historical run.
+
+The [castle-to-village example](../examples/castle-to-village.vipertext)
+extracts the task, continuity and surface-detail bodies. The
+[Balthazar example](../examples/balthazar-gorgath.vipertext) wraps the detailed
+identity in a complete key-art task. The identity includes working armor,
+rounded boots, a visible human face, a burial maul and a personal narrative,
+rather than a generic fantasy-character description.
+
+The saved VFX header uses `type: goal`, while the canonical documented block
+vocabulary uses task/plug-in roles for this case. Public examples normalize
+that role to `type: task`; they do not announce a new executable goal type.
+
 ## Retro Cyber City: transformation and output contracts
 
 The city-transformation graph contains two MF-DIGE text blocks and eight
 legacy assemblers, alongside GPT Image and Gemini editing nodes. Its stored
-rules include using a typography control sheet as a reference aid and asking
-for an edited image accompanied by a concise technical report.
+rules include using a typography control sheet as a reference aid. The larger
+instructions are stored in the provider prompt and assembler `base_prompt`
+widgets, rather than only in the two text-block nodes.
+
+The saved direct image path 106 → 107 → 127 provides subject-preserving
+preparation, retro graphic transformation and atmospheric/material polish.
+Other branches include protagonist-removal variants and additional refinement.
+The style instructions distinguish dark material colors from blue/magenta
+additive illumination; the polish instructions distinguish anodized walls
+from wet asphalt. Those distinctions are retained in the public
+[three-pass graphic chain](graphics-examples.md#three-pass-graphic-edit-chain).
+
+Some saved base prompts request image-only output, while connected text block
+148 requests an image plus a report. That is a conflicting output contract.
+The curated examples consistently request one image and document reports as
+a separate host-dependent option.
 
 This extends the examples beyond isolated panels and characters. It also
 shows why the documentation separates an output contract from a verified

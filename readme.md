@@ -7,9 +7,10 @@
 **ViperOnText is a readable, structured language for writing instructions for AI models.**
 
 It lets you describe what to create or change, what must stay the same, and the
-result you expect, using reusable text blocks. For example, you can ask an image
-model to remove text from a control panel while keeping its buttons, knobs,
-and layout.
+result you expect, using reusable text blocks. For example, you can add storm
+and fire effects to an environment while retaining its world identity, extend
+a castle scene into its surrounding village, or restyle an illustration
+without losing its protagonist.
 
 It combines **VIPERTEXT** for tasks and rules with **ViperON** for objects,
 properties, and desired states. This repository documents their use in
@@ -17,7 +18,8 @@ Retromatics workflows, based on the consolidated **VIPERTEXT 0.2** material.
 
 This repository contains a language reference, examples, text modules,
 libraries, and an implementation status. Application and custom-node source
-code is not distributed here. The documented audit is dated **December 18, 2026**.
+code is not distributed here. Integration checks are dated **December 18, 2026**;
+the graphics-workflow review was extended on **December 19, 2026**.
 
 Explore the [project website](https://josua.github.io/viperontext/), with a
 browsable example viewer and links to this reference. The static website
@@ -38,48 +40,73 @@ reference images, choose models, and perform the actual calls. Existing VIPER
 Logic nodes also provide bounded expression evaluation and conditional routing
 inside ComfyUI; their scope is documented separately from the text notation.
 
-## A first example
+## A graphics example
 
-With a source panel image attached to an image-editing model:
+With an environment image attached to an image-editing model:
 
 ```text
 vipertext: 0.2
-name: Panel Typography Cleanup
+name: Controlled Storm and Fire Effects
 type: task
-kind: separation
+kind: special_effects
 state: locked
 
-task: remove visible typography from the complete source panel.
+task: enhance the source scene with a coherent storm and fire event.
 
 viperon:
-  source panel:
-    state: preserve geometry and physical components
-  typography:
-    state: remove all
+  source scene:
+    state: preserve composition, architecture and protagonist identity
+  fire:
+    location: existing damaged structures only
+  snow and smoke:
+    direction: one coherent wind across the scene
   output:
-    kind: complete textless panel
-    background: opaque white #FFFFFF
+    kind: one complete edited environment image
 
 rules:
-  preserve knobs, buttons, connectors, screens and meter needles.
-  reconstruct label surfaces using the surrounding material.
-  do not invent replacement text or remove physical components.
+  retain the source rendering medium and dominant palette.
+  attach fine detail to architecture and physical surfaces.
+  keep major subjects and landmarks readable beneath the effects.
+  do not add unrelated portals or uniformly scattered glowing particles.
 
 validate:
-  no typography remains.
-  all physical components remain complete.
+  the source composition and main subjects are still recognizable.
+  every effect has a coherent source, direction and material response.
 ```
 
 These fields express instructions for a model to interpret. `state: locked`
 states an intended priority; it does not guarantee that the model will preserve
 every detail. Here, `validate:` is a checklist rather than an automatic pixel analysis.
 
-The [complete example](examples/panel-typography-cleanup.vipertext) can be used
-with a reference image. The [quick start](docs/getting-started.md) covers manual
-use and assembly within an existing workflow.
+The [complete VFX example](examples/controlled-vfx-scene.vipertext) includes
+a reusable surface-detail plug-in. The [graphics guide](docs/graphics-examples.md)
+explains its source workflow, composition and result checks.
+
+## Explore more complete uses
+
+| Graphics task | Example and reusable structure |
+| --- | --- |
+| **Special effects** | [Controlled storm and fire](examples/controlled-vfx-scene.vipertext): coherent sources, weather, continuity and surface-bound detail. |
+| **Worldbuilding** | [Castle to village](examples/castle-to-village.vipertext): a new composition in the same world, with architectural and event continuity. |
+| **Character design** | [Balthazar Gorgath](examples/balthazar-gorgath.vipertext): key-art task plus a detailed reusable identity, silhouette, equipment and narrative. |
+| **Graphic editing** | [Three-pass city chain](docs/graphics-examples.md#three-pass-graphic-edit-chain): prepare the image, restyle it, then refine materials and atmosphere. |
+| **Character references** | [Orthographic turnaround](examples/orthographic-character-turnaround.vipertext): one selected camera, pose constraints and eight reusable view blocks. |
+
+These are curated from the Multi Models Edit Chain, corrected Castle To Village,
+Retro Cyber City Filter Robot Transform, and Orthographic Camera Fix workflows.
+The [workflow studies](docs/workflow-case-studies.md) identify their saved nodes
+and connections. A multi-pass chain runs through separate image requests in
+the host; text alone does not schedule those calls.
+
+The earlier [panel cleanup](examples/panel-typography-cleanup.vipertext),
+[sprite production](examples/isolated-audio-controller.vipertext) and
+[material targets](examples/material-targets-resolved.txt) remain available
+for more specialized asset work.
 
 ## Available material
 
+- Reusable graphics modules for scene continuity, surface detail, Balthazar
+  Gorgath's identity, T-pose preparation and eight camera views.
 - Modules for typography removal, textless panel reconstruction, translucent
   facade extraction, stroke control, and sprite preparation.
 - Two text libraries: materials and panel families.
@@ -100,6 +127,7 @@ VIPERTEXT interpreter.
 | Document | Contents |
 | --- | --- |
 | [Quick start](docs/getting-started.md) | Use an example with a visual reference or an existing assembler. |
+| [Graphics examples](docs/graphics-examples.md) | Effects, world expansion, character identity, graphic edit chains and turnarounds. |
 | [Language reference](docs/language-reference.md) | Canonical conventions, objects, variables, priorities, and execution boundaries. |
 | [Modules and libraries](docs/modules-and-libraries.md) | Select the rules and data relevant to a task. |
 | [Integrations](docs/integrations.md) | ComfyUI, The Grid, the VRPL adapter, and the AIM3E monitor. |
@@ -130,7 +158,8 @@ every model or processing chain.
 
 The selected modules come from the Retromatics canonical working set.
 [provenance.json](provenance.json) records their relative source names and
-SHA-256 hashes. Older documents were editorial sources; claims about available
+SHA-256 hashes, including graphics examples adapted from specific workflow nodes.
+Older documents were editorial sources; claims about available
 functions were checked against existing code. Original source filenames and
 technical identifiers are retained as provenance data.
 

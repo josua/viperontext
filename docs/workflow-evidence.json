@@ -4385,6 +4385,974 @@
           "target_type": "GrokImageEditExtended"
         }
       ]
+    },
+    {
+      "id": "castle-to-village",
+      "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+      "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437",
+      "root_nodes": 39,
+      "subgraph_definitions": 5,
+      "stored_nodes_including_definitions": 111,
+      "node_types": {
+        "33575aaf-ffcc-4cf5-a5f9-c6dbef6548ba": 1,
+        "PrimitiveString": 6,
+        "GeminiImageEditSTD_v04": 1,
+        "GPTImageEditSTD_v04": 1,
+        "MarkdownNote": 2,
+        "LoadImage": 4,
+        "PreviewImage": 1,
+        "PreviewAny": 14,
+        "PrimitiveStringMultiline": 3,
+        "d40a50ff-ea2a-4f5b-bebe-d181b6bbe394": 1,
+        "38eaa23a-4e7c-4cfa-8c2c-eaa3d9e64ea2": 1,
+        "SaveText": 2,
+        "SaveImage": 4,
+        "MFDIGETextBlock": 10,
+        "VRPLTargetModelAdapterCompiler": 4,
+        "GrokImageEditSTD_v04": 1,
+        "f84ab299-5390-4e27-ab7e-1eb66b9f8dea": 1,
+        "FluxKontextImageScale": 3,
+        "UNETLoader": 1,
+        "CLIPLoader": 1,
+        "LoraLoaderModelOnly": 1,
+        "PrimitiveBoolean": 1,
+        "PrimitiveInt": 5,
+        "ComfySwitchNode": 2,
+        "FluxGuidance": 1,
+        "CLIPTextEncode": 1,
+        "VAELoader": 2,
+        "VAEEncode": 3,
+        "ReferenceLatent": 3,
+        "RandomNoise": 1,
+        "BasicGuider": 1,
+        "KSamplerSelect": 1,
+        "Flux2Scheduler": 1,
+        "EmptyFlux2LatentImage": 1,
+        "SamplerCustomAdvanced": 1,
+        "VAEDecode": 1,
+        "ComfyMathExpression": 2,
+        "PrimitiveFloat": 1,
+        "CustomCombo": 5,
+        "VIPER_BooleanGate": 3,
+        "MFDIGEPromptAssembler": 4,
+        "SolGPTImageAnalyzerToVRPLGenerator": 2,
+        "UpscaleModelLoader": 1,
+        "ImageUpscaleWithModel": 1,
+        "ImageSharpen": 2,
+        "ResizeAndPadImage": 1,
+        "acb0dc49-3ab6-4081-b7a6-a4becc0cf95c": 1
+      },
+      "inspection_date": "2026-12-19",
+      "logic_expression_checks": [],
+      "relevant_edges": [
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 667,
+          "target_id": 589,
+          "target_input": "plugin_01"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 667,
+          "target_id": 676,
+          "target_input": "plugin_01"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 670,
+          "target_id": 676,
+          "target_input": "plugin_02"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 592,
+          "target_id": 589,
+          "target_input": "plugin_07"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 678,
+          "target_id": 589,
+          "target_input": "plugin_06"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 677,
+          "target_id": 589,
+          "target_input": "plugin_05"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 669,
+          "target_id": 589,
+          "target_input": "plugin_04"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 670,
+          "target_id": 589,
+          "target_input": "plugin_02"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 592,
+          "target_id": 676,
+          "target_input": "plugin_07"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 678,
+          "target_id": 676,
+          "target_input": "plugin_06"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 677,
+          "target_id": 676,
+          "target_input": "plugin_05"
+        },
+        {
+          "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+          "source_id": 669,
+          "target_id": 676,
+          "target_input": "plugin_04"
+        }
+      ]
     }
-  ]
+  ],
+  "graphics_review": {
+    "date": "2026-12-19",
+    "scope": "Selected instruction bodies, prompt fields and saved wiring; no provider generations or new expression execution checks.",
+    "provider_prompt_field_mapping": "Inspected installed INPUT_TYPES: GPTImageEditExtended.prompt and legacy MFDIGEPromptAssembler.base_prompt are their first serialized widgets. Only these text fields were read.",
+    "workflows": [
+      {
+        "source": "Multi Models Edit Chain Workflow.json",
+        "sha256": "42f81694f228e2843ad73c58b479c9ecb0e6ad63b909f532726ad3fa48217552",
+        "root_nodes": 63,
+        "subgraph_definitions": 10,
+        "stored_nodes_including_definitions": 238,
+        "node_types": {
+          "33575aaf-ffcc-4cf5-a5f9-c6dbef6548ba": 1,
+          "PrimitiveString": 10,
+          "GeminiImageEditSTD_v04": 1,
+          "GPTImageEditSTD_v04": 1,
+          "32facc54-3e37-418b-9592-8ab99b44ea98": 1,
+          "MarkdownNote": 2,
+          "LoadImage": 4,
+          "dd3232e8-4931-484c-bd2e-1bc102842962": 1,
+          "PreviewAny": 28,
+          "d40a50ff-ea2a-4f5b-bebe-d181b6bbe394": 1,
+          "38eaa23a-4e7c-4cfa-8c2c-eaa3d9e64ea2": 1,
+          "SaveText": 4,
+          "PrimitiveStringMultiline": 4,
+          "SaveImage": 2,
+          "VRPLTargetModelAdapterCompiler": 4,
+          "GrokImageEditSTD_v04": 1,
+          "MFDIGETextBlock": 26,
+          "2c7ea42c-05f8-4177-94c0-90a1ca94fa8e": 1,
+          "6ecc0932-433c-42ab-b7fb-e73bdc129970": 1,
+          "60837f04-fe29-425d-872c-2c75543f40ed": 1,
+          "MFDIGEPromptAssemblerV2": 9,
+          "d9dd880e-a831-45b6-812f-dee6afec4f7a": 1,
+          "e2ad88f9-f88b-4415-bd09-c6e9a5abe24e": 1,
+          "PreviewImage": 2,
+          "FluxKontextImageScale": 3,
+          "UNETLoader": 1,
+          "CLIPLoader": 1,
+          "LoraLoaderModelOnly": 1,
+          "PrimitiveBoolean": 3,
+          "PrimitiveInt": 11,
+          "ComfySwitchNode": 8,
+          "FluxGuidance": 1,
+          "CLIPTextEncode": 1,
+          "VAELoader": 2,
+          "VAEEncode": 7,
+          "ReferenceLatent": 5,
+          "RandomNoise": 1,
+          "BasicGuider": 2,
+          "KSamplerSelect": 1,
+          "Flux2Scheduler": 1,
+          "EmptyFlux2LatentImage": 1,
+          "SamplerCustomAdvanced": 1,
+          "VAEDecode": 3,
+          "ComfyMathExpression": 2,
+          "PrimitiveFloat": 1,
+          "CustomCombo": 17,
+          "VIPER_BooleanGate": 7,
+          "Note": 5,
+          "KSampler": 1,
+          "ApplyIPAdapterSD3": 2,
+          "IPAdapterSD3Loader": 2,
+          "CheckpointLoaderSimple": 4,
+          "CLIPVisionLoader": 2,
+          "CLIPVisionEncode": 2,
+          "TripleCLIPLoader": 2,
+          "CLIPTextEncodeSD3": 4,
+          "ResizeAndPadImage": 6,
+          "SDTurboScheduler": 1,
+          "ModelSamplingSD3": 1,
+          "KSamplerAdvanced": 1,
+          "UpscaleModelLoader": 2,
+          "ImageUpscaleWithModel": 2,
+          "ImageSharpen": 4,
+          "MFDIGEPromptAssembler": 2,
+          "SolGPTImageAnalyzerToVRPLGenerator": 4,
+          "VIPER_ExpressionSwitchCaseDynamic": 1,
+          "VIPER_ExpressionSwitchCase": 1
+        },
+        "reviewed_nodes": [
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 802,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Visual Effects Plug-in",
+            "saved_enabled": false,
+            "saved_state": "HIGH",
+            "enabled_is_linked": true,
+            "instruction_sha256": "952b88edac3980c542ef3f155b8e2b71c3e9794841674bca440165cb8283aa81"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 803,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Surface Bound Detail Control Plug-in",
+            "saved_enabled": true,
+            "saved_state": "HIGH",
+            "enabled_is_linked": false,
+            "instruction_sha256": "540b299e282ea05f3f0a9595755b627caedc5dd71abcc4b2d55db52bfbe8445a"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 804,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Detail Distribution Control Plug-in",
+            "saved_enabled": true,
+            "saved_state": "HIGH",
+            "enabled_is_linked": false,
+            "instruction_sha256": "0bf94e432cc26edc8127c84b0cd8bfc2ab328d17586be13e574c13baea332143"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 829,
+            "type": "MFDIGEPromptAssemblerV2",
+            "mode": 0
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 830,
+            "type": "MFDIGEPromptAssemblerV2",
+            "mode": 0
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 831,
+            "type": "MFDIGEPromptAssemblerV2",
+            "mode": 0
+          }
+        ],
+        "selected_edges": [
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 803,
+            "target_id": 829,
+            "target_input": "plugin_input_07"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 804,
+            "target_id": 829,
+            "target_input": "plugin_input_06"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 829,
+            "target_id": 830,
+            "target_input": "incoming_prompt"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 802,
+            "target_id": 830,
+            "target_input": "plugin_input_03"
+          }
+        ]
+      },
+      {
+        "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+        "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437",
+        "root_nodes": 39,
+        "subgraph_definitions": 5,
+        "stored_nodes_including_definitions": 111,
+        "node_types": {
+          "33575aaf-ffcc-4cf5-a5f9-c6dbef6548ba": 1,
+          "PrimitiveString": 6,
+          "GeminiImageEditSTD_v04": 1,
+          "GPTImageEditSTD_v04": 1,
+          "MarkdownNote": 2,
+          "LoadImage": 4,
+          "PreviewImage": 1,
+          "PreviewAny": 14,
+          "PrimitiveStringMultiline": 3,
+          "d40a50ff-ea2a-4f5b-bebe-d181b6bbe394": 1,
+          "38eaa23a-4e7c-4cfa-8c2c-eaa3d9e64ea2": 1,
+          "SaveText": 2,
+          "SaveImage": 4,
+          "MFDIGETextBlock": 10,
+          "VRPLTargetModelAdapterCompiler": 4,
+          "GrokImageEditSTD_v04": 1,
+          "f84ab299-5390-4e27-ab7e-1eb66b9f8dea": 1,
+          "FluxKontextImageScale": 3,
+          "UNETLoader": 1,
+          "CLIPLoader": 1,
+          "LoraLoaderModelOnly": 1,
+          "PrimitiveBoolean": 1,
+          "PrimitiveInt": 5,
+          "ComfySwitchNode": 2,
+          "FluxGuidance": 1,
+          "CLIPTextEncode": 1,
+          "VAELoader": 2,
+          "VAEEncode": 3,
+          "ReferenceLatent": 3,
+          "RandomNoise": 1,
+          "BasicGuider": 1,
+          "KSamplerSelect": 1,
+          "Flux2Scheduler": 1,
+          "EmptyFlux2LatentImage": 1,
+          "SamplerCustomAdvanced": 1,
+          "VAEDecode": 1,
+          "ComfyMathExpression": 2,
+          "PrimitiveFloat": 1,
+          "CustomCombo": 5,
+          "VIPER_BooleanGate": 3,
+          "MFDIGEPromptAssembler": 4,
+          "SolGPTImageAnalyzerToVRPLGenerator": 2,
+          "UpscaleModelLoader": 1,
+          "ImageUpscaleWithModel": 1,
+          "ImageSharpen": 2,
+          "ResizeAndPadImage": 1,
+          "acb0dc49-3ab6-4081-b7a6-a4becc0cf95c": 1
+        },
+        "reviewed_nodes": [
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 667,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Task Plug-in",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "e4b03759eb59f5f71c29738fe3325286a65f3385d72bc8856ad0855b569fa5a8"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 669,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Continuity Plug-in",
+            "saved_enabled": true,
+            "saved_state": "HIGH",
+            "enabled_is_linked": false,
+            "instruction_sha256": "b6bc80aa20ecd1edcf8c8b2506c50b3618b8a41cde0178914bef18ed6c64d551"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 678,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Surface Bound Detail Control Plug-in",
+            "saved_enabled": true,
+            "saved_state": "HIGH",
+            "enabled_is_linked": false,
+            "instruction_sha256": "540b299e282ea05f3f0a9595755b627caedc5dd71abcc4b2d55db52bfbe8445a"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 592,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Goal Plug-in",
+            "saved_enabled": true,
+            "saved_state": "HIGH",
+            "enabled_is_linked": false,
+            "instruction_sha256": "caad11fdc4fe93d6ec81f4eef5715ea35d7ac32263c5eb11c8219eade01184d7"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 677,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Detail Distribution Control Plug-in",
+            "saved_enabled": true,
+            "saved_state": "HIGH",
+            "enabled_is_linked": false,
+            "instruction_sha256": "0bf94e432cc26edc8127c84b0cd8bfc2ab328d17586be13e574c13baea332143"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 670,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Balthazar Gorgath Plug-in",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "b27b8686e1e92ebdc247575fa12b688d0ba2a3e2b272228edce8ce9d57ae75c6"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 589,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 0,
+            "instruction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "id": 676,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 0,
+            "instruction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "selected_edges": [
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 667,
+            "target_id": 589,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 667,
+            "target_id": 676,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 670,
+            "target_id": 676,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 592,
+            "target_id": 589,
+            "target_input": "plugin_07"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 678,
+            "target_id": 589,
+            "target_input": "plugin_06"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 677,
+            "target_id": 589,
+            "target_input": "plugin_05"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 669,
+            "target_id": 589,
+            "target_input": "plugin_04"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 670,
+            "target_id": 589,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 592,
+            "target_id": 676,
+            "target_input": "plugin_07"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 678,
+            "target_id": 676,
+            "target_input": "plugin_06"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 677,
+            "target_id": 676,
+            "target_input": "plugin_05"
+          },
+          {
+            "scope": "Image Analyzer To VRPL Generator & Plug-ins Assembler",
+            "source_id": 669,
+            "target_id": 676,
+            "target_input": "plugin_04"
+          }
+        ]
+      },
+      {
+        "source": "Retro Cyber City Filter Robot Transform Workflow.json",
+        "sha256": "fa2a358075a03fab0f22a6ee1e6ebfc077da64919b0da332a08e8e46725a7275",
+        "root_nodes": 44,
+        "subgraph_definitions": 0,
+        "stored_nodes_including_definitions": 44,
+        "node_types": {
+          "LoadImage": 2,
+          "SaveImage": 12,
+          "GPTImageEditExtended": 4,
+          "GeminiImageEditExtended": 8,
+          "PreviewAny": 8,
+          "MFDIGETextBlock": 2,
+          "MFDIGEPromptAssembler": 8
+        },
+        "reviewed_nodes": [
+          {
+            "scope": "root",
+            "id": 106,
+            "type": "GPTImageEditExtended",
+            "mode": 0,
+            "inspected_text_field": "prompt",
+            "instruction_characters": 31711,
+            "instruction_sha256": "bed4b30484037917a2b1ab7e19bde59bca59c7c4cc13a4af5cb9ad959726ab56"
+          },
+          {
+            "scope": "root",
+            "id": 107,
+            "type": "GeminiImageEditExtended",
+            "mode": 0
+          },
+          {
+            "scope": "root",
+            "id": 127,
+            "type": "GPTImageEditExtended",
+            "mode": 0,
+            "inspected_text_field": "prompt",
+            "instruction_characters": 31907,
+            "instruction_sha256": "bb8c8307d46b492a852c277725a89e2a76bd654e7345df0e775ec40c2b90767f"
+          },
+          {
+            "scope": "root",
+            "id": 138,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Plugin - GEMINI TYPOGRAPHY CONTROL REFERENCE",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "6634ac0932c62e3ca1972673ed2563bfaf7434bf6cf9d1d455b02e754d4347d2"
+          },
+          {
+            "scope": "root",
+            "id": 139,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 46945,
+            "instruction_sha256": "592cd758809810a6e443348bc87763dd76ce29ff46b93d7d39f443dd8a5613dd"
+          },
+          {
+            "scope": "root",
+            "id": 140,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 63842,
+            "instruction_sha256": "2b9d5ee84c183cb7e5f7fc8544a8b9895158f36f08c31e5f2d2fcf6bc3715fd2"
+          },
+          {
+            "scope": "root",
+            "id": 142,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 63842,
+            "instruction_sha256": "2b9d5ee84c183cb7e5f7fc8544a8b9895158f36f08c31e5f2d2fcf6bc3715fd2"
+          },
+          {
+            "scope": "root",
+            "id": 143,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 35122,
+            "instruction_sha256": "9cc5d98a8801ab4ea0c7c342cd7b13557e2970ab5cd1fca9dd95d21a41154746"
+          },
+          {
+            "scope": "root",
+            "id": 144,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 46942,
+            "instruction_sha256": "de47b914a2c9e93fe5a665f9fd542e137c05fb2b214316a1e3d7de518cec83d8"
+          },
+          {
+            "scope": "root",
+            "id": 145,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 63842,
+            "instruction_sha256": "2b9d5ee84c183cb7e5f7fc8544a8b9895158f36f08c31e5f2d2fcf6bc3715fd2"
+          },
+          {
+            "scope": "root",
+            "id": 146,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 35121,
+            "instruction_sha256": "149b3dcd83c8c7ef28771a7973a2d25f948e5354a33e034843c91c1ea2ebf2bb"
+          },
+          {
+            "scope": "root",
+            "id": 147,
+            "type": "MFDIGEPromptAssembler",
+            "mode": 0,
+            "inspected_text_field": "base_prompt",
+            "instruction_characters": 46942,
+            "instruction_sha256": "de47b914a2c9e93fe5a665f9fd542e137c05fb2b214316a1e3d7de518cec83d8"
+          },
+          {
+            "scope": "root",
+            "id": 148,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Plugin  - GEMINI MANDATORY DUAL OUTPUT",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "0d07e08d18c57a8bfc6acf74e933b13e86feaad606479bae40dd5bfa66e95c5e"
+          }
+        ],
+        "selected_edges": [
+          {
+            "scope": "root",
+            "source_id": 106,
+            "target_id": 107,
+            "target_input": "image_1"
+          },
+          {
+            "scope": "root",
+            "source_id": 107,
+            "target_id": 127,
+            "target_input": "image_1"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 139,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 139,
+            "target_id": 107,
+            "target_input": "prompt_input"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 140,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 142,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 143,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 144,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 145,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 146,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 138,
+            "target_id": 147,
+            "target_input": "plugin_01"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 139,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 140,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 144,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 143,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 142,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 147,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 146,
+            "target_input": "plugin_02"
+          },
+          {
+            "scope": "root",
+            "source_id": 148,
+            "target_id": 145,
+            "target_input": "plugin_02"
+          }
+        ]
+      },
+      {
+        "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+        "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598",
+        "root_nodes": 42,
+        "subgraph_definitions": 3,
+        "stored_nodes_including_definitions": 61,
+        "node_types": {
+          "MarkdownNote": 2,
+          "GPTImageEditSTD_v04": 1,
+          "GeminiImageEditSTD_v04": 1,
+          "LoadImage": 5,
+          "MFDIGESaveImage": 2,
+          "PrimitiveBoolean": 3,
+          "MFDIGETextBlock": 15,
+          "MFDIGEPromptAssemblerV2": 4,
+          "bc20f3cf-bc3b-4c02-9061-8c08c102040d": 1,
+          "SaveText": 1,
+          "PreviewAny": 13,
+          "PrimitiveStringMultiline": 1,
+          "VIPER_ExpressionSwitchCaseDynamic": 1,
+          "CustomCombo": 1,
+          "ComfySwitchNode": 1,
+          "Note": 3,
+          "0bb5cf27-17be-4db8-ae19-0936482758c5": 1,
+          "MFDIGEPromptAssembler": 1,
+          "SolGPTImageAnalyzerToVRPLGenerator": 2,
+          "286ba497-accf-4dc8-ac32-463ed5a8dc85": 1,
+          "VRPLTargetModelAdapterCompiler": 1
+        },
+        "reviewed_nodes": [
+          {
+            "scope": "root",
+            "id": 941,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "90° Anatomical Left View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "3a746894f9f1a4c18335a13708c40436e2832edc3258b7762f1a741fa4b0eac2"
+          },
+          {
+            "scope": "root",
+            "id": 942,
+            "type": "VIPER_ExpressionSwitchCaseDynamic",
+            "mode": 0
+          },
+          {
+            "scope": "root",
+            "id": 944,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "0° Front View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "b0a86b4489d3ecebeae773bc8a57d6f5764846914e7390b1a3ccf6ec443c18aa"
+          },
+          {
+            "scope": "root",
+            "id": 945,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "45° Front Left View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "e7bcced3693b394685308da5980409c0fd09d45c2f28dcde15d59e02ebd1ed83"
+          },
+          {
+            "scope": "root",
+            "id": 946,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "135° Back Left View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "a616f8575ca940aa74a0f9f4c6d7c55edf57ed7511ed06fd7975ac9116465eda"
+          },
+          {
+            "scope": "root",
+            "id": 947,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "180° Rear Back View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "13f974ef7d38b3d2c0363c978b5b3a5b351cad05d20ef0bcdf6422549655cfe9"
+          },
+          {
+            "scope": "root",
+            "id": 948,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "225° Back Right View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "2e228fc68bfed376a8a87f971be9dfdadc0216c1b76fd1f4c36862f4fe1f2ac8"
+          },
+          {
+            "scope": "root",
+            "id": 949,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "270° Anatomical Right View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "63a23bbf158193686321e69e05a4d528828af2152dae4598604da2f6a244544e"
+          },
+          {
+            "scope": "root",
+            "id": 950,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "315° Font Right View",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "1f94e3eaa91e9fa5af669310bdd0e7f732b4e65e766e2e07e269692110bc89ce"
+          },
+          {
+            "scope": "root",
+            "id": 1006,
+            "type": "MFDIGETextBlock",
+            "mode": 0,
+            "title": "Character T-Pose Auto-Rig Preparation",
+            "saved_enabled": true,
+            "saved_state": "LOCKED",
+            "enabled_is_linked": false,
+            "instruction_sha256": "7c530d9ff145234ff036d6a740a78fea7527dbe3b2848df3e4e59e5f6679ae81"
+          },
+          {
+            "scope": "root",
+            "id": 1009,
+            "type": "ComfySwitchNode",
+            "mode": 0
+          }
+        ],
+        "selected_edges": [
+          {
+            "scope": "root",
+            "source_id": 944,
+            "target_id": 942,
+            "target_input": "default_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 944,
+            "target_id": 942,
+            "target_input": "case_values.case_1_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 945,
+            "target_id": 942,
+            "target_input": "case_values.case_2_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 941,
+            "target_id": 942,
+            "target_input": "case_values.case_3_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 946,
+            "target_id": 942,
+            "target_input": "case_values.case_4_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 947,
+            "target_id": 942,
+            "target_input": "case_values.case_5_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 948,
+            "target_id": 942,
+            "target_input": "case_values.case_6_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 949,
+            "target_id": 942,
+            "target_input": "case_values.case_7_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 950,
+            "target_id": 942,
+            "target_input": "case_values.case_8_value"
+          },
+          {
+            "scope": "root",
+            "source_id": 1006,
+            "target_id": 1009,
+            "target_input": "on_true"
+          }
+        ]
+      }
+    ]
+  }
 }

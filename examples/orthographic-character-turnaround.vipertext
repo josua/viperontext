@@ -1,0 +1,103 @@
+vipertext: 0.2
+name: Character Turnaround - Anatomical Right Reference
+type: task
+kind: character_reference
+state: locked
+
+task: produce one orthographic anatomical right profile of the character in the attached design references.
+
+viperon:
+  character:
+    identity: preserve the supplied design references
+    proportions: preserve head-to-body ratio and limb proportions
+    costume: preserve materials, colors and asymmetric details
+  output:
+    kind: one complete full-body reference image
+    background: plain neutral studio background
+
+rules:
+  interpret the selected camera as an absolute view, not a relative rotation.
+  use the T-pose block for body preparation and the camera block for visibility.
+  preserve the design when reconstructing regions hidden in the references.
+
+validate:
+  compare visible side, silhouette, scale and asymmetric details with references.
+  do not claim exact hidden geometry or successful rigging from this image alone.
+
+vipertext: 0.2
+name: Turnaround Camera - 270 Degree Right View
+type: plug-in
+kind: camera_control
+state: locked
+
+applies to:
+  the current character image task; use exactly one camera block per request
+
+viperon:
+  camera:
+    projection: orthographic
+    azimuth: 270 degrees, absolute position around a stationary character
+    position: on the character's anatomical right side; nose and toes point image-right
+    height: unchanged across the view set
+    scale: unchanged across the view set
+    framing: complete centered full body
+
+rules:
+  use reference images for identity and design, not for camera orientation.
+  preserve asymmetric details on their correct anatomical sides.
+  keep the selected body pose unchanged and allow natural depth occlusion.
+  preserve lighting, materials and character proportions across the view set.
+  use no camera roll or perspective convergence.
+  generate one view, not a contact sheet.
+
+never:
+  mirror a source image to manufacture the opposite side.
+  rotate the body back toward the source camera.
+  combine this camera block with another azimuth in the same request.
+
+validate:
+  the anatomical right profile is visible and the nose points image-right.
+  framing, scale and design match the accepted views.
+
+vipertext: 0.2
+name: Turnaround T-Pose and Joint Clearance
+type: plug-in
+kind: pose_control
+state: locked
+
+applies to:
+  current humanoid character image task
+
+viperon:
+  pose:
+    stance: neutral symmetrical T-pose
+    spine: vertical
+    pelvis: centered
+    shoulders: level
+    arms: horizontal at shoulder height
+    elbows: straight without hyperextension
+    wrists: neutral
+    hands: open with existing fingers separated
+    legs: straight with a visible gap
+    feet: parallel and flat
+  camera:
+    authority: the single selected camera block
+
+rules:
+  preserve identity, head-to-body ratio, anatomy, costume, materials and colors.
+  preserve the original number of limbs and digits.
+  keep the neck distinct from the jaw, hair, collar and shoulders.
+  keep fabric, hair and equipment away from elbows, wrists, knees and ankles.
+  move handheld equipment out of the hands for this preparation image.
+  keep the complete figure and all visible extremities inside the frame.
+  keep the same pose across views; natural profile occlusion is allowed.
+
+never:
+  force both anatomical sides into view by twisting the selected profile.
+  add limbs to make hidden joints visible.
+  claim that a reference image is a rigged mesh or guarantees auto-rigging.
+
+validate:
+  pose and silhouette remain consistent with the chosen view.
+  visible joints are readable and do not merge into garments.
+  hands and feet are not cropped.

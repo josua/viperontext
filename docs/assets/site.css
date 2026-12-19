@@ -95,8 +95,8 @@ h3 { font-size: 19px; letter-spacing: -.35px; margin: 13px 0 11px; font-weight: 
 .text-link { display: inline-block; color: var(--blue); font-size: 12px; line-height: 1.8; margin-top: 18px; }
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .example-viewer { min-width: 0; border: 1px solid #3b506b; border-radius: 9px; background: var(--panel-deep); overflow: hidden; }
-.example-tabs { display: flex; border-bottom: 1px solid var(--line); background: #17273c; }
-.example-tabs button { flex: 1; background: transparent; padding: 15px 10px; font-size: 11px; color: var(--muted); border: 0; border-bottom: 2px solid transparent; }
+.example-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid var(--line); background: #17273c; }
+.example-tabs button { min-width: 0; background: transparent; padding: 15px 10px; font-size: 11px; color: var(--muted); border: 0; border-bottom: 2px solid transparent; }
 .example-tabs button[aria-selected="true"] { color: var(--orange); border-color: var(--orange); background: #243044; }
 .example-tabs button:hover { color: #fff; }
 .example-tabs button:focus-visible { outline-offset: -5px; }
@@ -209,6 +209,7 @@ details code { font-family: var(--mono); font-size: .92em; color: #d8e6f4; }
   .role code { font-size: 11px; }
   .example-facts { grid-template-columns: 1fr; gap: 0; }
   .example-facts div { padding-block: 12px; }
+  .example-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .example-tabs button { padding: 14px 5px; font-size: 10px; }
   .example-title { padding-inline: 14px; font-size: 9px; letter-spacing: 0; }
   .example-code { padding: 19px 13px; font-size: 11px; max-height: 460px; }

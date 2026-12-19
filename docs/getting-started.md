@@ -2,16 +2,25 @@
 
 ## Choose one specific operation
 
-Start with one transformation: remove typography, reconstruct a panel, extract
-a facade, or produce a sprite. Selecting a task does not implicitly activate
-the others.
+Start with one transformation: enhance effects, extend an environment, create
+character key art, restyle an illustration or request one turnaround view.
+Selecting a task does not implicitly activate the others.
 
-Two complete starting examples are available:
+Complete starting examples are available in the [graphics guide](graphics-examples.md):
 
-- [Typography cleanup](../examples/panel-typography-cleanup.vipertext) requires
-  a reference image showing the panel to edit.
-- [Sprite production](../examples/isolated-audio-controller.vipertext) describes
-  a small audio controller to create on an opaque white background.
+- [Controlled VFX](../examples/controlled-vfx-scene.vipertext) adds a coherent
+  storm and fire event to a reference environment.
+- [Castle to village](../examples/castle-to-village.vipertext) creates a new
+  complementary view while retaining the source world's identity.
+- [Balthazar Gorgath](../examples/balthazar-gorgath.vipertext) combines a
+  key-art task with a detailed reusable character brief.
+- [Graphic restyling](../examples/retro-city-restyle.vipertext) changes graphic
+  treatment while preserving the subject, camera and scene.
+- [Orthographic turnaround](../examples/orthographic-character-turnaround.vipertext)
+  requests one anatomical right profile using attached design references.
+
+For focused production work, [typography cleanup](../examples/panel-typography-cleanup.vipertext)
+and [sprite production](../examples/isolated-audio-controller.vipertext) remain available.
 
 These are editorial instruction examples. Including them here does not mean
 that a generation was submitted or that its pixels were validated.
@@ -37,11 +46,16 @@ does not give a model visual capabilities or tools that the host does not supply
 
 ## Add a reusable rule
 
-To preserve thin outlines during cleanup:
+For controlled VFX:
 
-1. Keep cleanup as the main operation.
-2. Add the text from [Panel Stroke Control](../modules/panel-stroke-control.vipertext).
-3. Check that no generic rule requests a conflicting outline.
+1. Keep the effect operation as the main task.
+2. Add [Surface Bound Detail Control](../modules/surface-bound-detail-control.vipertext)
+   to keep architectural richness distinct from decorative particles.
+3. Check that requested fire, smoke, snow and light have compatible sources.
+
+The complete VFX example already includes this plug-in. Do not append it again.
+For another use, [Panel Stroke Control](../modules/panel-stroke-control.vipertext)
+preserves thin source outlines during panel cleanup.
 
 In this manual path, paste the required module. `use Panel Stroke Control`
 remains a documentary reference unless an actual resolver is installed.
@@ -80,7 +94,8 @@ V2 retains repeated lines inside each block. See
 ## Learn from the saved workflows
 
 The [workflow studies](workflow-case-studies.md) follow existing Music Frame,
-isometric, orthographic, and multi-model graphs. They show how text modules,
+isometric, orthographic, multi-model, castle-to-village and city-editing graphs.
+They show how text modules,
 selectors, logic nodes, model adapters, and image nodes fit together.
 
 Saved graph contents establish wiring and configuration, not a successful run.
@@ -94,11 +109,12 @@ See [VIPER Logic](logic-nodes.md) for connections, selection order, and defaults
 
 ## Inspect the result
 
-For typography cleanup, check these separately:
+For a graphics transformation, check these separately:
 
-- remaining text, numbers, units, and pseudo-lettering;
-- preserved buttons, knobs, connectors, screens, and meter needles;
-- panel shape, framing, and component count;
+- protagonist identity, silhouette, costume and asymmetric details;
+- scene composition, camera, scale and recognizable landmarks;
+- effect sources, weather direction and surface response;
+- preserved readable text and any remaining pseudo-lettering;
 - material changes limited to explicitly named targets;
 - the requested background and the actual presence or absence of alpha.
 

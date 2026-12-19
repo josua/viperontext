@@ -1,0 +1,212 @@
+vipertext: 0.2
+name: Balthazar Gorgath Character Key Art
+type: task
+kind: character_design
+state: locked
+
+task: create one full-body dark-fantasy character key art image of Balthazar Gorgath.
+
+rules:
+  use the following identity block as the character design brief.
+  keep the burial maul, work boots, visible human face and mixed materials readable.
+  place the character on the cemetery road with the frozen burning castle distant.
+  use one low three-quarter composition with the entire figure inside the frame.
+  return one image without labels or an equipment sheet.
+
+validate:
+  the silhouette reads as a working knight and gravedigger.
+  the face, boots and burial tool remain complete and recognizable.
+
+vipertext: 0.2
+name: Balthazar Gorgath, The Burial Desecrator
+type: plug-in
+kind: asset
+state: locked
+
+applies to:
+  current character generation or image modification task
+
+identity:
+  name: Balthazar Gorgath
+  title: The Burial Desecrator
+  role: fallen knight, battlefield gravedigger and breaker of royal tombs
+
+core_direction:
+  create an original dark-fantasy villain with a strong human personality.
+  combine a working knight, royal executioner, gravedigger and old forest laborer.
+  use a broad, rounded, compact and physically grounded silhouette.
+  avoid the visual language of a faceless dark sovereign or infernal emperor.
+
+body:
+  height: approximately 2.35 meters
+  build: extremely broad, thick-necked, heavy and powerful
+  anatomy: believable human proportions beneath substantial armor
+  posture: planted forward like a man accustomed to carrying timber, stone and bodies
+  movement: slow, practical and deliberate
+
+personality:
+  coarse, sardonic, patient, intelligent and frighteningly professional.
+  treats battlefields as unfinished graveyards and death as manual labor.
+  considers kings, monsters and heroes equally difficult corpses to bury.
+
+face:
+  keep a clearly visible human face.
+  broad weathered features, broken nose, heavy jaw, scars and tired pale eyes.
+  thick rough beard with gray strands; one eye may be clouded.
+  expression: calm, unimpressed and faintly contemptuous.
+
+helmet:
+  rounded practical helmet inspired by a heavy bascinet and forestry protection gear.
+  domed steel crown, reinforced brow, articulated cheek guards and raised visor.
+  use rivets, thick hinges and round ventilation holes.
+  no crown, horns, spikes or glowing visor.
+
+clothing:
+  charcoal wool shirt with muted oxblood and dark-brown checks.
+  padded gambeson, waxed leather vest, reinforced apron and rough fur collar.
+  wide utility belt with rope, burial keys, nails, seals and excavation tools.
+  all layers look worn, repaired and personally maintained.
+
+armor:
+  functional knight armor with predominantly rounded forms.
+  broad domed breastplate, rounded pauldrons, articulated elbows and circular knee cops.
+  materials: dull steel, blackened iron, aged brass and oxblood leather.
+  plates are dented, scratched, repaired and slightly asymmetrical.
+  no molten cracks, runes, magical circuitry, fortress shoulders or fantasy spikes.
+
+boots:
+  massive rounded steel-toe work boots integrated into knight sabatons.
+  thick dark leather, smooth reinforced toe caps, steel ankle plates and deep lugged soles.
+  evoke old industrial safety footwear without copying a modern brand.
+  the oversized rounded toe is a major silhouette signature.
+
+signature_weapon:
+  name: The Last Measure
+  type: burial maul and grave-breaking mattock
+  description:
+    two-handed excavation and demolition tool adapted as a knight weapon.
+    one side carries a broad square maul; the other a curved mattock blade.
+    the lower end forms a reinforced shovel-like blade.
+    dark hardwood shaft with worn leather wraps and iron bands.
+    functional, extremely heavy and repeatedly repaired.
+    no glowing blade, volcanic core or oversized fantasy sword.
+
+secondary_equipment:
+  short practical falchion.
+  shuttered grave lantern.
+  burial keys, rope, coffin nails, grave markers and excavation notes.
+  battered cemetery bell.
+  empty iron reliquary designed to hold the Ruby of Vhar-Mor.
+  several inactive ruby fragments.
+
+supernatural_nature:
+  powers arise from disturbed earth, burial iron, roots and tombstone dust.
+  soil compacts under his steps; roots twist toward disturbed graves.
+  tombstones crack under The Last Measure.
+  bells ring without wind and buried nails rise slowly from coffins.
+  dense fog remains low around his boots.
+  no decorative sparkles, glowing dust or airborne magical particles.
+
+objective:
+  locate the lost Ruby of Vhar-Mor.
+  the ruby is both a gemstone and the activation key of the Gate of the Dead.
+  Balthazar believes it was hidden inside an unidentified royal burial.
+
+motivation:
+  enter the Kingdom of the Dead.
+  reach the City of the Unburied.
+  recover the person whose body he was never able to find or bury.
+  his objective is personal; his methods are methodical and monstrous, not greedy.
+
+behavior:
+  examine graves, seals, dates, heraldry and hidden chambers before breaking tombs.
+  interrogate spirits when possible.
+  open a burial only when evidence justifies it.
+  keep detailed records of every excavation.
+
+ruby_visual_identity:
+  deep blood-red transparent mineral with an unusually dark core.
+  internal geometric veins resemble a key mechanism.
+  restrained crimson light appears only during activation.
+  no generic glow, glitter or particle field.
+
+environmental_reaction:
+  funeral bells ring without wind.
+  shadows point toward the ruby.
+  sealed tombs reveal temporary crimson outlines.
+  buried metal vibrates beneath the ground.
+  names disappear from gravestones as the gate begins to open.
+
+color_system:
+  dominant: blackened iron, dull steel, dark-brown leather and charcoal wool
+  secondary: oxblood red, muted burgundy and aged brass
+  accents: bone ivory, grave-soil gray and cold moss green
+  preserve clear separation between metal, leather, wool, fur and wood.
+  avoid a dominant pure-black silhouette or red-orange internal glow.
+
+silhouette:
+  rounded open helmet and visible bearded face.
+  circular shoulders and domed torso armor.
+  large leather apron and wide utility belt.
+  massive rounded safety-toe boots.
+  long wooden burial maul.
+  low center of gravity.
+
+scene:
+  place Balthazar on the old road between the village cemetery and the burning frozen castle.
+  include damaged graves, exposed roots, funeral fences and a ruined burial chapel.
+  keep the castle visible in the distance while Balthazar dominates the foreground.
+  use cold storm light, wet earth, snow, low grave fog and restrained firelight.
+  retain the Castle & Visual Effects identity without turning him into another dark lord.
+
+camera:
+  low three-quarter full-body view.
+  emphasize boots, layered workwear, heavy torso and burial tool.
+  keep the face and complete equipment readable.
+
+validate:
+  reads immediately as both knight and manual laborer.
+  human face and personality remain visible.
+  rounded armor, mixed materials, boots and burial maul define the silhouette.
+  weapon reads as an excavation and demolition tool, not a fantasy sword.
+  motivation remains grief and passage to the dead, never conquest or treasure.
+  does not resemble an existing dark lord, demon king, science-fiction enforcer or copyrighted character.
+
+never:
+  faceless black helmet, glowing visor, horned crown, blade halo or tower silhouette.
+  giant cape, volcanic armor, molten cracks, glowing chest core or black split sword.
+  tall thin proportions, elegant dark emperor, generic death knight or biomechanical robot.
+  uniform black metal, superhero anatomy, wings, firearms or modern tactical equipment.
+  sword, axe, scythe or glowing replacement for The Last Measure.
+  pointed or lightweight boots.
+  sparks, glitter, fireflies, decorative embers or uniformly distributed particles.
+  smoke, darkness, bloom, snow or flames obscuring the face, clothing, armor or weapon.
+  ordinary treasure hunting, simple greed or possession of the complete ruby before required.
+
+vipertext: 0.2
+name: Surface Bound Detail Control
+type: plug-in
+kind: distribution
+state: locked
+
+applies to:
+  current task
+
+rules:
+  increase detail through geometry, materials and surface structure.
+  keep microdetail attached to physical surfaces.
+  preserve atmospheric effects only when visibly present or explicitly requested.
+  localize sparks and embers around valid physical sources.
+  distinguish snow, ash, dust, embers and electrical sparks by source and behavior.
+
+never:
+  represent visual richness as floating luminous particles.
+  add sparkles, glitter, light motes or decorative glowing dust.
+  distribute sparks or embers uniformly through the scene.
+  convert texture detail into airborne speckling.
+  confuse snowflakes with luminous fantasy particles.
+
+validate:
+  the air remains visually clean outside requested weather.
+  architectural and material detail carries the image complexity.
+  every visible particle type has a coherent physical source.

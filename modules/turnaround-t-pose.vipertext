@@ -1,0 +1,42 @@
+vipertext: 0.2
+name: Turnaround T-Pose and Joint Clearance
+type: plug-in
+kind: pose_control
+state: locked
+
+applies to:
+  current humanoid character image task
+
+viperon:
+  pose:
+    stance: neutral symmetrical T-pose
+    spine: vertical
+    pelvis: centered
+    shoulders: level
+    arms: horizontal at shoulder height
+    elbows: straight without hyperextension
+    wrists: neutral
+    hands: open with existing fingers separated
+    legs: straight with a visible gap
+    feet: parallel and flat
+  camera:
+    authority: the single selected camera block
+
+rules:
+  preserve identity, head-to-body ratio, anatomy, costume, materials and colors.
+  preserve the original number of limbs and digits.
+  keep the neck distinct from the jaw, hair, collar and shoulders.
+  keep fabric, hair and equipment away from elbows, wrists, knees and ankles.
+  move handheld equipment out of the hands for this preparation image.
+  keep the complete figure and all visible extremities inside the frame.
+  keep the same pose across views; natural profile occlusion is allowed.
+
+never:
+  force both anatomical sides into view by twisting the selected profile.
+  add limbs to make hidden joints visible.
+  claim that a reference image is a rigged mesh or guarantees auto-rigging.
+
+validate:
+  pose and silhouette remain consistent with the chosen view.
+  visible joints are readable and do not merge into garments.
+  hands and feet are not cropped.

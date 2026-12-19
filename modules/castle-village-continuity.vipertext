@@ -1,0 +1,44 @@
+vipertext: 0.2
+name: Castle And Visual Effects Village Continuity
+type: plug-in
+kind: continuity
+state: locked
+
+applies to:
+  current task
+
+rules:
+  preserve the source image style DNA.
+  preserve the rendering medium and graphic treatment.
+  preserve the dominant palette and temperature balance.
+  preserve the lighting logic and celestial positions.
+  preserve the atmospheric and supernatural effects.
+  preserve the terrain, mountain, forest, river and weather identity.
+  derive village architecture from the castle architecture.
+  use matching stone, wood, metal, roof materials and ornamental language.
+  reduce architectural scale progressively from castle to village.
+  connect the village spatially to the castle through roads, bridges, stairs, walls or terrain.
+  propagate fire, smoke, fog, snow, wind, rain, lightning and particles according to their physical direction.
+  preserve the relative positions of major distant environmental phenomena.
+  create a new camera composition, not a duplicate or simple crop of the source.
+  keep the village readable beneath the visual effects.
+  make the castle a distant dominant anchor of the expanded world.
+
+never:
+  replace the castle with a generic village.
+  remove the castle completely.
+  create miniature copies of the castle as houses.
+  introduce a different culture, historical period or architectural language.
+  change the season, weather, time of day or celestial configuration.
+  scatter effects randomly without environmental causality.
+  cover all architecture with smoke, bloom, particles or fire.
+  produce a modern city, isolated concept buildings or an asset sheet.
+  add readable text, labels, signs, logos or interface elements.
+
+validate:
+  castle and village share one architectural ancestry.
+  materials and surfaces remain consistent across both scenes.
+  all major visual effects belong to the same event.
+  wind, smoke, precipitation and lighting directions are coherent.
+  the village adds scale and narrative depth without weakening the castle.
+  the output is one complete standalone cinematic environment image.

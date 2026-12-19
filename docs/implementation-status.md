@@ -2,11 +2,14 @@
 
 Checked on **December 18, 2026**. Evidence levels are explicit. An instruction
 example does not, by itself, prove that a generated image meets its requirements.
+The saved-graph graphics review was extended on **December 19, 2026**; the
+earlier executable-integration checks below retain their original scope.
 
 | Capability | Status | Evidence and scope |
 | --- | --- | --- |
 | Write a task and ViperON states as text | Available instruction convention | Canonical reference and included modules. Interpretation depends on the model. |
-| Reuse modules and libraries | Available templates | 13 selected files with SHA-256 provenance. Selection and substitution are manual unless an identified host implements them. |
+| Reuse modules and libraries | Available templates | 13 original selected files plus 19 workflow-derived graphics files (7 examples and 12 modules), with separate SHA-256 provenance. Selection and substitution are manual unless an identified host implements them. |
+| Prepare effects, world expansion, character art, graphic edit chains and turnarounds | Inspected source instructions and curated text | Four named graphics workflows reviewed; examples are complete prompts, not importable graphs or new image-result evidence. |
 | Merge instructions and ten plug-ins | Verified, tested code | Installed MF-DIGE V2 assembler: 29 Python reference fixtures. |
 | Deduplicate identical blocks and apply budgets | Verified, tested code | Shared Python/TypeScript contract, including Unicode and overflow cases. |
 | Connect the assembler to The Grid's graph | Verified, tested code | 34 tests: parity, ports, save/restore, duplication, and state propagation. |

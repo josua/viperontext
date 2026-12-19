@@ -147,5 +147,326 @@
       "status": "prompt-template-not-a-runtime",
       "normalization": "utf-8, lf"
     }
+  ],
+  "graphics_review_date": "2026-12-19",
+  "workflow_derived_files": [
+    {
+      "path": "modules/surface-bound-detail-control.vipertext",
+      "sha256": "0f0651b0c412b07b091233bdcf5586b46206e552b651d01256a0b32599f629ba",
+      "sources": [
+        {
+          "source": "Multi Models Edit Chain Workflow.json",
+          "sha256": "42f81694f228e2843ad73c58b479c9ecb0e6ad63b909f532726ad3fa48217552"
+        },
+        {
+          "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+          "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437"
+        }
+      ],
+      "source_nodes": [
+        803,
+        678
+      ],
+      "adaptation": "Exact instruction body; removed the display-label line preceding the version header.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/castle-village-continuity.vipertext",
+      "sha256": "da05466e4fe7a2c4af254b87a0340e5fc095baac2023c87ff66217f0f6a9f229",
+      "sources": [
+        {
+          "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+          "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437"
+        }
+      ],
+      "source_nodes": [
+        669
+      ],
+      "adaptation": "Exact instruction body; removed the display-label line preceding the version header.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/balthazar-gorgath-identity.vipertext",
+      "sha256": "ae9b3c22af56c12ea4908e46fb3ce381348688065fe5fa293deeae205915aa05",
+      "sources": [
+        {
+          "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+          "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437"
+        }
+      ],
+      "source_nodes": [
+        670
+      ],
+      "adaptation": "Retained the detailed character identity, narrative, materials and exclusions; English name, one locked state, canonical validate heading.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/turnaround-t-pose.vipertext",
+      "sha256": "cd9888ac2f73f4d6ab79bc6e53635657493cb66d214057d2b3084e9d3bc52aa4",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        1006
+      ],
+      "adaptation": "Condensed the saved T-pose rules; kept camera authority explicit, allowed profile occlusion, removed the unsupported auto-rig success claim.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/controlled-vfx-scene.vipertext",
+      "sha256": "7300d04643d4059557e7e9ad52a7855d05f7349f29f92daa2869a643165a514d",
+      "sources": [
+        {
+          "source": "Multi Models Edit Chain Workflow.json",
+          "sha256": "42f81694f228e2843ad73c58b479c9ecb0e6ad63b909f532726ad3fa48217552"
+        },
+        {
+          "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+          "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437"
+        }
+      ],
+      "source_nodes": [
+        802,
+        592,
+        803,
+        678,
+        804,
+        677
+      ],
+      "adaptation": "Focused the saved broad VFX wish list into one coherent example; canonical task header; appended the reusable surface-detail block. Choices are editorial, not new runtime parameters.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/castle-to-village.vipertext",
+      "sha256": "d23cf244783a15cb824cab5ea173d212b83b632a8ae8bd5629f900c08c58c9aa",
+      "sources": [
+        {
+          "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+          "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437"
+        }
+      ],
+      "source_nodes": [
+        667,
+        669,
+        678
+      ],
+      "adaptation": "Ready-to-paste task plus its two explicit rule blocks, extracted from the corrected graph. No implicit use/import resolver required.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/balthazar-gorgath.vipertext",
+      "sha256": "f98dc54d2714d3a1fcc93584fb15db6808c7edf7854d4e1c32cf9cda28be0ef6",
+      "sources": [
+        {
+          "source": "Multi Models Edit Chain Castle To Village Workflow - Corrected.json",
+          "sha256": "3fac029d06fb2b0224b95af1d1bfa38ade4dbbe1aa0ff393cc55b83045605437"
+        }
+      ],
+      "source_nodes": [
+        670,
+        678
+      ],
+      "adaptation": "Added a complete generation task around the saved reusable character identity. This is one character, Balthazar Gorgath.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/retro-city-prepare.vipertext",
+      "sha256": "55f89c3be02a1bb56ac1aa1499a19181a9a9723ac5404db30b43e27e4e449649",
+      "sources": [
+        {
+          "source": "Retro Cyber City Filter Robot Transform Workflow.json",
+          "sha256": "fa2a358075a03fab0f22a6ee1e6ebfc077da64919b0da332a08e8e46725a7275"
+        }
+      ],
+      "source_nodes": [
+        106
+      ],
+      "adaptation": "Condensed the subject-preserving preparation variant. Mutually exclusive protagonist-removal variants are not combined with it.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/retro-city-restyle.vipertext",
+      "sha256": "7808e65415ded3870f73939d18c34ddf57f147bb0c00098f79451a1e48fd1adb",
+      "sources": [
+        {
+          "source": "Retro Cyber City Filter Robot Transform Workflow.json",
+          "sha256": "fa2a358075a03fab0f22a6ee1e6ebfc077da64919b0da332a08e8e46725a7275"
+        }
+      ],
+      "source_nodes": [
+        139,
+        144,
+        147,
+        138,
+        148
+      ],
+      "adaptation": "Generalized the saved restyle instructions; preserved additive-light versus surface-paint distinction. Resolved image-only versus dual-output conflict in favor of image-only.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/retro-city-polish.vipertext",
+      "sha256": "867dca9302d40d69c370e50e7b56fda68909d057f72933a5af53335950accee2",
+      "sources": [
+        {
+          "source": "Multi Models Edit Chain Workflow.json",
+          "sha256": "42f81694f228e2843ad73c58b479c9ecb0e6ad63b909f532726ad3fa48217552"
+        },
+        {
+          "source": "Retro Cyber City Filter Robot Transform Workflow.json",
+          "sha256": "fa2a358075a03fab0f22a6ee1e6ebfc077da64919b0da332a08e8e46725a7275"
+        }
+      ],
+      "source_nodes": [
+        127,
+        143,
+        146,
+        140,
+        142,
+        145,
+        803
+      ],
+      "adaptation": "Condensed the atmospheric/material and repeat-polish variants; removed unmeasured percentage improvement and automatic pass-detection claims.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/000-front.vipertext",
+      "sha256": "3b6a9ede5a5b17deb3ba34b10cefa985e5f520a0d5cd62c5001814cdbd8927a8",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        944
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/045-front-left.vipertext",
+      "sha256": "914e5621aeaceb62666162e1b451385a2cdd8c39f7a1c8969d623bdbb9f910b9",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        945
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/090-left.vipertext",
+      "sha256": "8f05cd3aa8a34db230d033b947b71b82797feb10daad32287531f9fa2003dd20",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        941
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/135-back-left.vipertext",
+      "sha256": "be8e35bb4a40086580d602ee35af96031ea6eefdb1646d2f6ccdad62f6ccb64b",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        946
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/180-back.vipertext",
+      "sha256": "793a533b2ae7d34ab69c0e01c7b9964fcc4b941962e0eaa6d40a9d7cee9ffdf2",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        947
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/225-back-right.vipertext",
+      "sha256": "db78b584858a3b1b06892876c868e710d012c8a6a11a81fc3190558d8e63ada3",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        948
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/270-right.vipertext",
+      "sha256": "2ec83e8b01b389937ee24aa51bd093d230f64c00e07238c3484081a1f10e2734",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        949
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "modules/camera-views/315-front-right.vipertext",
+      "sha256": "acfc7602ca5d32076dc675c8aa2089cc9d4fea2a3ff4099a187a59aed748cd1e",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        950
+      ],
+      "adaptation": "Normalized one of the eight saved camera directives into a reusable VIPERTEXT block. Camera positions are prompt instructions, not geometric renderer settings.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    },
+    {
+      "path": "examples/orthographic-character-turnaround.vipertext",
+      "sha256": "c373bb5e12ecd4ab8c167a9b43a618259486abb764563aaa102262674ba476a3",
+      "sources": [
+        {
+          "source": "3D Orthographic Character Multi Views Generation Workflow - Camera Fix.json",
+          "sha256": "5bfb55a5638b79f22db241c7136f1d48c56ebbb87b518db70df553287221a598"
+        }
+      ],
+      "source_nodes": [
+        949,
+        942,
+        1006
+      ],
+      "adaptation": "Complete right-profile task plus exactly one camera block and one pose block. Other views are separate requests using the other camera files.",
+      "status": "curated-instruction-text; no image generation submitted during this audit"
+    }
   ]
 }

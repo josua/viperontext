@@ -1,0 +1,27 @@
+vipertext: 0.2
+name: Surface Bound Detail Control
+type: plug-in
+kind: distribution
+state: locked
+
+applies to:
+  current task
+
+rules:
+  increase detail through geometry, materials and surface structure.
+  keep microdetail attached to physical surfaces.
+  preserve atmospheric effects only when visibly present or explicitly requested.
+  localize sparks and embers around valid physical sources.
+  distinguish snow, ash, dust, embers and electrical sparks by source and behavior.
+
+never:
+  represent visual richness as floating luminous particles.
+  add sparkles, glitter, light motes or decorative glowing dust.
+  distribute sparks or embers uniformly through the scene.
+  convert texture detail into airborne speckling.
+  confuse snowflakes with luminous fantasy particles.
+
+validate:
+  the air remains visually clean outside requested weather.
+  architectural and material detail carries the image complexity.
+  every visible particle type has a coherent physical source.

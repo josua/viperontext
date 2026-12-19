@@ -1,0 +1,69 @@
+vipertext: 0.2
+name: Controlled Storm and Fire Effects
+type: task
+kind: special_effects
+state: locked
+
+task: enhance the supplied environment image with a coherent storm and fire event.
+
+viperon:
+  source scene:
+    state: preserve identity, architecture, composition and camera
+  existing protagonists:
+    state: preserve identity, silhouette and anatomical integrity
+  weather:
+    state: wind-driven snow with accumulation on exposed upper surfaces
+  fire:
+    location: existing damaged structures only
+    smoke: connected to those sources and carried by the same wind
+  lightning:
+    location: one distant storm discharge behind the skyline
+    response: restrained matching illumination on facing surfaces
+  output:
+    kind: one complete edited environment image
+
+rules:
+  retain the source rendering medium and dominant palette.
+  improve masonry, wood, roof construction and material separation.
+  let snow, smoke, firelight and lightning share one spatially coherent event.
+  preserve readable subjects and major landmarks beneath the effects.
+  keep recognizable signs unchanged.
+
+never:
+  introduce unrelated portals, floods or meteor storms.
+  hide the scene under bloom, smoke or decorative particles.
+  redesign the world to make the effects easier to draw.
+
+validate:
+  the source composition and main subjects are still recognizable.
+  precipitation, smoke and accumulation follow a coherent wind and gravity.
+  each luminous effect has a visible or clearly implied source.
+  one edited image is returned; instructions are not drawn into the image.
+
+vipertext: 0.2
+name: Surface Bound Detail Control
+type: plug-in
+kind: distribution
+state: locked
+
+applies to:
+  current task
+
+rules:
+  increase detail through geometry, materials and surface structure.
+  keep microdetail attached to physical surfaces.
+  preserve atmospheric effects only when visibly present or explicitly requested.
+  localize sparks and embers around valid physical sources.
+  distinguish snow, ash, dust, embers and electrical sparks by source and behavior.
+
+never:
+  represent visual richness as floating luminous particles.
+  add sparkles, glitter, light motes or decorative glowing dust.
+  distribute sparks or embers uniformly through the scene.
+  convert texture detail into airborne speckling.
+  confuse snowflakes with luminous fantasy particles.
+
+validate:
+  the air remains visually clean outside requested weather.
+  architectural and material detail carries the image complexity.
+  every visible particle type has a coherent physical source.

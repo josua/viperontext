@@ -64,7 +64,8 @@ The prepared page has an English language declaration, a descriptive title
 and meta description, one main heading, crawlable HTML content, a canonical
 URL, Open Graph/Twitter metadata, and WebSite/WebPage JSON-LD. It describes a
 documentation project rather than claiming a downloadable standalone runtime.
-No Search Console verification token or analytics identifier is included.
+The requested Search Console HTML verification meta tag is retained. No
+analytics identifier is included.
 
 The sitemap lists the landing page. Fragment links are not separate pages.
 The guides are linked to their repository views and are not represented as
@@ -74,7 +75,7 @@ project subdirectory is not a site-root robots policy; none is added here.
 ## Keep the examples synchronized
 
 The source examples live in the repository's top-level `examples/` folder.
-After editing one of the three examples used by the website, run:
+After editing an example used by the website, run:
 
 ```shell
 python scripts/sync-website-examples.py
@@ -83,6 +84,8 @@ python scripts/sync-website-examples.py
 This refreshes the static code example, embedded example data and downloadable
 copies under `docs/assets/examples/`. It does not modify the canonical examples
 or submit a generation. Review the resulting changes before publishing.
+The `EXAMPLES` registry also controls the tab labels and initial selection.
+Graphics examples appear first; the earlier specialized examples remain accessible.
 
 Website text and explanatory diagrams follow CC BY 4.0. Interface code and
 technical examples follow MIT, as described in [Licensing](../license.md).

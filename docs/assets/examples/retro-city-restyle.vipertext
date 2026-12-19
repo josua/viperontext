@@ -1,0 +1,43 @@
+vipertext: 0.2
+name: Graphic Edit Chain - Retro City Restyling
+type: task
+kind: graphic_restyling
+state: locked
+
+task: restyle the supplied urban artwork as a coherent retro-futurist graphic illustration.
+
+viperon:
+  source image:
+    role: composition, protagonist and scene reference
+    state: preserve camera, framing, skyline and narrative identity
+  rendering:
+    state: precise contours, modular shapes and readable material planes
+  surface palette:
+    base: dark navy, graphite and indigo
+  light palette:
+    sources: electric blue and saturated magenta
+    role: emitted light, rim light and wet-surface reflections
+  output:
+    kind: one edited illustration of the same scene
+
+rules:
+  preserve the dominant robot or character, its proportions and equipment.
+  preserve the foreground, middle ground and background hierarchy.
+  reinterpret surfaces and contours while retaining their structural meaning.
+  keep blue and magenta primarily in light; do not repaint every surface neon.
+  retain existing fire, smoke and other effects at their original sources.
+  keep correct readable signs unchanged and perspective-correct.
+  use a supplied typography sheet only to repair lettering, never as scene content.
+  apply a style reference to graphic treatment, not to the location's function.
+
+never:
+  copy a reference building's logos, institutional identity or exact composition.
+  replace the protagonist with a generic city scene.
+  introduce new signs when no source text or typography reference supports them.
+  flatten all depth, overthicken every contour or cover forms with bloom.
+
+validate:
+  the source remains recognizable and the graphic transformation is visible.
+  dark material color remains distinct from colored illumination.
+  subject identity, signs and architecture remain readable.
+  return one edited image without a written report.
