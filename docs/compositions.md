@@ -16,12 +16,14 @@ observation markers lead into a four-stage construction diagram and a playable
 trajectory challenge. The faction and artwork panels provide further comparisons.
 
 Start with [From text to image](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows)
-to follow the production chain in full-width captures: instructions,
-reference-image analysis, VRPL descriptions, prompt assembly and visual results.
+to follow the production chain in illustrated studies within the codex columns:
+instructions, reference-image analysis, VRPL descriptions, prompt assembly and
+visual results.
 The goblin and orc-goblin studies continue into Meshy geometry generation, PBR
-texturing and recorded GLB mesh inspections. The primary captures are visible
-directly; the earlier general character examples remain available as supplementary
-references. One capture reopens the graph embedded in the original village PNG.
+texturing and recorded GLB mesh inspections. Study panels are open by default,
+with centered images capped at their original size; the earlier general character
+examples remain available as supplementary references. One capture reopens the
+graph embedded in the original village PNG.
 Every capture includes a native-size reading mode and a full-resolution download.
 
 | What to inspect | Related instruction pattern |

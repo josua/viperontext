@@ -13,9 +13,11 @@ examples are not exact generation logs for every displayed media item.
 
 The [illustrated walkthrough](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows)
 connects ViperOnText tasks, reference-image analysis, prompt assembly, model
-adaptation and rendered results. The making-of section spans the full page,
-with the primary captures visible directly. The goblin and orc-goblin studies
-connect artwork, pose and camera blocks, VRPL analysis, image generation,
+adaptation and rendered results. The making-of section follows the codex columns,
+with study panels open by default. Images are centered and never enlarged beyond
+their original dimensions. Clicking a capture opens the image viewer with compact
+padding. The goblin and orc-goblin studies connect artwork, pose and camera blocks,
+VRPL analysis, image generation,
 Meshy image-to-3D, PBR textures and recorded mesh inspections. Ten user-selected
 captures lead these studies; the earlier five character captures remain in a
 supplementary reference disclosure. Every capture can be read at native pixel

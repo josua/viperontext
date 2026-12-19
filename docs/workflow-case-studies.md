@@ -16,8 +16,9 @@ It contains no reference-image data or complete provider configuration.
 
 The Citadels composition now includes an [illustrated ComfyUI walkthrough](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows).
 It connects the instruction blocks to analysis, assembly, model input and visual
-results. The primary production studies are displayed at full page width and
-can also be read at native pixel size.
+results. The studies follow the codex columns, with their panels open by default.
+Captures are centered without upscaling and can also be opened in the image viewer
+and read at native pixel size.
 
 The castle-to-village capture comes from the UI graph embedded in the original
 PNG corresponding to `assets/village.jpg` in that composition. The embedded
