@@ -82,7 +82,56 @@
  const filmLabels={all:"All sequences",luna:'Luna Moonlight',echo:'ECHO XR-82 / JBOT-ONE',other:"District and RedEye"};
  $$('#film-filter option').forEach(o=>{o.textContent=`${filmLabels[o.value]} / ${filmGroups[o.value].length}`;});
  $('#film-filter').onchange=e=>{$$('[data-player]').forEach(player=>{player.hidden=!filmGroups[e.target.value].includes(player.id);if(player.hidden)$('video',player).pause();});};
- $$('[data-player]').forEach(player=>{const v=$('video',player);const b=$('[data-play]',player);b.onclick=async()=>{if(!v.paused){v.pause();return;}try{await v.play();}catch{toast("The video could not start. Check codec support in this browser.");}};$('[data-restart]',player).onclick=()=>{v.currentTime=0;};$('[data-speed]',player).onchange=e=>{v.playbackRate=Number(e.target.value);};v.onplay=()=>{$$('video').filter(other=>other!==v).forEach(other=>other.pause());b.textContent='Pause';};v.onpause=()=>{b.textContent=v.ended?"Replay scene":"Play scene";};v.ontimeupdate=()=>{$('.player-time',player).textContent=`${format(v.currentTime)} / ${format(Number.isFinite(v.duration)?v.duration:data.media[player.id].duration)}`;};v.onerror=()=>toast("This player cannot decode the video file.");});
+ $$('[data-player]').forEach(player=>{const v=$('video',player);const b=$('[data-play]',player);b.onclick=async()=>{if(!v.paused){v.pause();return;}try{await v.play();}catch{toast("The video could not start. Check codec support in this browser.");}};$('[data-restart]',player).onclick=()=>{v.currentTime=0;};$('[data-speed]',player).onchange=e=>{v.playbackRate=Number(e.target.value);};v.onplay=()=>{b.textContent='Pause';};v.onpause=()=>{b.textContent=v.ended?"Replay scene":"Play scene";};v.ontimeupdate=()=>{$('.player-time',player).textContent=`${format(v.currentTime)} / ${format(Number.isFinite(v.duration)?v.duration:data.media[player.id].duration)}`;};v.onerror=()=>toast("This player cannot decode the video file.");});
+  // Keep this policy inside each app so portable HTML copies remain self-contained.
+  function configureVideoPlayback() {
+    const videos = [...document.querySelectorAll('video')];
+    const simultaneous = document.getElementById('simultaneous-playback');
+    const status = document.getElementById('video-playback-status');
+    const pauseAll = document.getElementById('pause-all-videos');
+    const compactScreen = matchMedia('(max-width: 760px), (pointer: coarse) and (max-height: 500px)');
+    let desktopSimultaneous = true;
+    let lastStarted = null;
+    const playing = () => videos.filter(video => !video.paused && !video.ended);
+    const exclusive = () => compactScreen.matches || !desktopSimultaneous;
+    const refreshPauseButton = () => { pauseAll.disabled = playing().length === 0; };
+    const keepOnePlaying = () => {
+      const active = playing();
+      const keep = active.includes(lastStarted) ? lastStarted : active[active.length - 1];
+      active.filter(video => video !== keep).forEach(video => video.pause());
+    };
+    const focusVideoSound = video => {
+      if (video.paused || video.muted || video.volume === 0) return;
+      videos.filter(other => other !== video && !other.paused && !other.muted).forEach(other => { other.muted = true; });
+    };
+    const updateMode = () => {
+      simultaneous.disabled = compactScreen.matches;
+      simultaneous.checked = !compactScreen.matches && desktopSimultaneous;
+      status.textContent = compactScreen.matches
+        ? 'One video at a time on small screens.'
+        : desktopSimultaneous
+          ? 'Videos you start can play together. Sound stays on one video.'
+          : 'Starting a video pauses the others.';
+      if (exclusive()) keepOnePlaying();
+      refreshPauseButton();
+    };
+    videos.forEach(video => {
+      video.addEventListener('play', () => {
+        lastStarted = video;
+        if (exclusive()) keepOnePlaying();
+        focusVideoSound(video);
+        refreshPauseButton();
+      });
+      video.addEventListener('volumechange', () => focusVideoSound(video));
+      ['pause', 'ended'].forEach(event => video.addEventListener(event, refreshPauseButton));
+    });
+    simultaneous.addEventListener('change', () => { desktopSimultaneous = simultaneous.checked; updateMode(); });
+    pauseAll.addEventListener('click', () => { videos.forEach(video => video.pause()); refreshPauseButton(); });
+    compactScreen.addEventListener('change', updateMode);
+    updateMode();
+  }
+  configureVideoPlayback();
+
  function renderStudio(){$('#storyboard').innerHTML=state.sequence.map((s,i)=>`<article class="story-cell"><div class="story-order"><b>PANEL 0${i+1}</b><span><button data-order="${i}:up" ${i===0?'disabled':''} aria-label="Move panel ${i+1} left">←</button> <button data-order="${i}:down" ${i===2?'disabled':''} aria-label="Move panel ${i+1} right">→</button></span></div>${img(s.image)}<label>Image<select data-sequence-image="${i}">${imageIds.map(id=>`<option value="${id}" ${id===s.image?'selected':''}>${escape(data.media[id].title)}</option>`).join('')}</select></label><label>Caption<textarea data-sequence-text="${i}" maxlength="180">${escape(s.text)}</textarea></label></article>`).join('');hydrate($('#storyboard'));$('#studio-status').textContent=state.studioDone?"✓ Sequence validated and saved":'';}
  $('#storyboard').addEventListener('change',e=>{if(e.target.matches('[data-sequence-image]')){state.sequence[Number(e.target.dataset.sequenceImage)].image=e.target.value;state.studioDone=false;save();renderStudio();}});
  $('#storyboard').addEventListener('input',e=>{if(e.target.matches('[data-sequence-text]')){state.sequence[Number(e.target.dataset.sequenceText)].text=e.target.value;state.studioDone=false;$('#studio-status').textContent="Changes to validate";save();}});
@@ -94,7 +143,7 @@
  const wrapText=(text,max)=>{const lines=[];let line='';for(const word of text.split(/\s+/)){if((line+' '+word).trim().length>max&&line){lines.push(line);line=word;}else line=(line+' '+word).trim();}if(line)lines.push(line);return lines;};
  $('#export-svg').onclick=async()=>{const button=$('#export-svg');button.disabled=true;try{const pictures=await Promise.all(state.sequence.map(s=>asDataURL(data.media[s.image].src)));const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860"><rect width="1500" height="860" fill="#f8f2e6"/><text x="40" y="70" font-family="Arial,sans-serif" font-size="36" font-weight="bold" fill="#14273e">DISTRICT 2137 / MY STORYBOARD</text>${state.sequence.map((s,i)=>{const x=40+i*480;return `<g><rect x="${x}" y="110" width="455" height="675" fill="white" stroke="#14273e" stroke-width="4"/><image x="${x+3}" y="113" width="449" height="440" href="${pictures[i]}" preserveAspectRatio="xMidYMid meet"/><text x="${x+20}" y="589" font-family="Arial,sans-serif" font-size="17" fill="#53647b">PANEL 0${i+1}</text><text x="${x+20}" y="628" font-family="Arial,sans-serif" font-size="22" fill="#14273e">${wrapText(s.text,33).slice(0,7).map((line,n)=>`<tspan x="${x+20}" dy="${n===0?0:26}">${escape(line)}</tspan>`).join('')}</text></g>`;}).join('')}<text x="40" y="830" font-family="Arial,sans-serif" font-size="14" fill="#53647b">The Unfolding Atlas / Bitmap illustrations with editable vector frames and text.</text></svg>`;download(new Blob([svg],{type:'image/svg+xml'}),"district-2137-my-storyboard.svg");toast("SVG storyboard exported.");}catch{toast("SVG export failed. Open the HTTP-served page or a standalone HTML copy.");}finally{button.disabled=false;}};
  $('#export-html').onclick=async()=>{const button=$('#export-html'),status=$('#export-status');button.disabled=true;try{save();status.textContent="Preparing media…";const paths=[...new Set(Object.values(data.media).flatMap(m=>[m.src,m.thumb,m.poster].filter(Boolean)))];const embeddedMedia={};for(let i=0;i<paths.length;i++){embeddedMedia[paths[i]]=await asDataURL(paths[i]);status.textContent=`Media ${i+1} / ${paths.length}`;}
-  const clone=document.documentElement.cloneNode(true);const css=portable?$('style[data-bundle]')?.textContent:await fetch('styles.css').then(r=>{if(!r.ok)throw new Error('CSS');return r.text();});const js=portable?$('script[data-bundle]')?.textContent:await fetch($('script[src]').src).then(r=>{if(!r.ok)throw new Error('JS');return r.text();});
+  const clone=document.documentElement.cloneNode(true);const css=portable?$('style[data-bundle]')?.textContent:await fetch($('link[rel=stylesheet]').href).then(r=>{if(!r.ok)throw new Error('CSS');return r.text();});const js=portable?$('script[data-bundle]')?.textContent:await fetch($('script[src]').src).then(r=>{if(!r.ok)throw new Error('JS');return r.text();});
   $$('link[rel=stylesheet]',clone).forEach(e=>e.remove());$$('style[data-bundle]',clone).forEach(e=>e.remove());const style=document.createElement('style');style.dataset.bundle='';style.textContent=css;$('head',clone).append(style);
   for(const icon of $$('link[rel=icon][href]',clone)){const path=icon.getAttribute('href');if(!path.startsWith('data:'))icon.setAttribute('href',await asDataURL(path));}
   $$('script[src],script[data-bundle]',clone).forEach(e=>e.remove());const script=document.createElement('script');script.dataset.bundle='';script.textContent=js.replace(/<\/script/gi,'<\\/script');$('body',clone).append(script);

@@ -41,6 +41,16 @@ connects the work to urban restyling, character continuity and selected-camera
 instruction patterns. The public prompts are not exact generation logs for
 every displayed media item.
 
+Videos start on request. Simultaneous playback is enabled by default on wide
+screens; the playback checkbox can switch back to one video at a time. Small
+viewports (up to 760 px) and short touch screens, including landscape phones,
+always use exclusive video playback. Changing to that layout keeps only the
+most recently started active video; returning to a wide layout does not restart
+paused clips. Only one playing video's sound is audible at a time; unmuting a
+playing video mutes the other playing videos. Pause all videos stops every video.
+These settings are initialized for the current screen in portable HTML copies
+as well.
+
 Serve the repository's `docs/` directory with a static HTTP server. No build,
 account, API key or model call is required. Video playback starts on request.
 Reading progress and creative selections are stored locally in the browser.

@@ -246,3 +246,6 @@ body.josua{padding:0;color-scheme:dark}body.josua[data-theme=light]{color-scheme
 .world-preview:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 .character-sheets{margin:26px 0;padding-top:22px;border-top:1px solid var(--line)}
 .character-sheet-link{display:block;margin-top:8px}
+
+/* Video playback preferences adapt independently of the codex columns. */
+.video-playback{margin:0 0 24px;padding:14px;border:1px solid var(--line);background:var(--panel);break-inside:avoid-column}.video-playback-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.video-playback label{display:flex;align-items:center;gap:8px;font-size:12px}.video-playback input[type=checkbox]{width:auto;margin:0;accent-color:var(--cyan)}.video-playback button{font-size:12px;padding:7px 10px}.video-playback button:disabled{cursor:default}.video-playback p{margin:10px 0 0;color:var(--muted);font-size:12px;line-height:1.55}@media print{.video-playback{display:none}}

@@ -407,6 +407,55 @@
     refresh();
   });
 
+  // Keep this policy inside each app so portable HTML copies remain self-contained.
+  function configureVideoPlayback() {
+    const videos = [...document.querySelectorAll('video')];
+    const simultaneous = document.getElementById('simultaneous-playback');
+    const status = document.getElementById('video-playback-status');
+    const pauseAll = document.getElementById('pause-all-videos');
+    const compactScreen = matchMedia('(max-width: 760px), (pointer: coarse) and (max-height: 500px)');
+    let desktopSimultaneous = true;
+    let lastStarted = null;
+    const playing = () => videos.filter(video => !video.paused && !video.ended);
+    const exclusive = () => compactScreen.matches || !desktopSimultaneous;
+    const refreshPauseButton = () => { pauseAll.disabled = playing().length === 0; };
+    const keepOnePlaying = () => {
+      const active = playing();
+      const keep = active.includes(lastStarted) ? lastStarted : active[active.length - 1];
+      active.filter(video => video !== keep).forEach(video => video.pause());
+    };
+    const focusVideoSound = video => {
+      if (video.paused || video.muted || video.volume === 0) return;
+      videos.filter(other => other !== video && !other.paused && !other.muted).forEach(other => { other.muted = true; });
+    };
+    const updateMode = () => {
+      simultaneous.disabled = compactScreen.matches;
+      simultaneous.checked = !compactScreen.matches && desktopSimultaneous;
+      status.textContent = compactScreen.matches
+        ? 'One video at a time on small screens.'
+        : desktopSimultaneous
+          ? 'Videos you start can play together. Sound stays on one video.'
+          : 'Starting a video pauses the others.';
+      if (exclusive()) keepOnePlaying();
+      refreshPauseButton();
+    };
+    videos.forEach(video => {
+      video.addEventListener('play', () => {
+        lastStarted = video;
+        if (exclusive()) keepOnePlaying();
+        focusVideoSound(video);
+        refreshPauseButton();
+      });
+      video.addEventListener('volumechange', () => focusVideoSound(video));
+      ['pause', 'ended'].forEach(event => video.addEventListener(event, refreshPauseButton));
+    });
+    simultaneous.addEventListener('change', () => { desktopSimultaneous = simultaneous.checked; updateMode(); });
+    pauseAll.addEventListener('click', () => { videos.forEach(video => video.pause()); refreshPauseButton(); });
+    compactScreen.addEventListener('change', updateMode);
+    updateMode();
+  }
+  configureVideoPlayback();
+
   const attachMedia = (kind, file) => {
     if (!file) return;
     const extensions = kind === 'video' ? /\.(mp4|webm|m4v|mov|ogv|ogg)$/i : /\.(mp3|wav|ogg|oga|m4a|aac|flac|webm)$/i;

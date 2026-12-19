@@ -110,3 +110,6 @@
 
 .viperontext-example{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding:12px 24px;background:#0c1524;color:#bdcce1;font:12px/1.6 system-ui,sans-serif;border-bottom:1px solid #3b506b}.viperontext-example a{color:#8fb6e9;text-decoration:underline;text-underline-offset:3px}.viperontext-example>a:first-child{color:#ffae68;font-weight:700}@media print{.viperontext-example{display:none}}
 @media screen and (max-width:460px){body #main,body.josua main{width:calc(100% - 24px);max-width:100%;column-width:auto;column-count:1;margin:16px auto}body #main>*,body.josua main>*{min-width:0;max-width:100%;overflow-wrap:anywhere}}
+
+/* Video playback preferences adapt independently of the codex columns. */
+.video-playback{margin:0 0 24px;padding:14px;border:1px solid var(--line);background:var(--panel);break-inside:avoid-column}.video-playback-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.video-playback label{display:flex;align-items:center;gap:8px;font-size:12px}.video-playback input[type=checkbox]{width:auto;margin:0;accent-color:var(--cyan)}.video-playback button{font-size:12px;padding:7px 10px}.video-playback button:disabled{cursor:default}.video-playback p{margin:10px 0 0;color:var(--muted);font-size:12px;line-height:1.55}@media print{.video-playback{display:none}}

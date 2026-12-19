@@ -100,6 +100,16 @@ related character workflows. [workflow-illustrations.json](workflow-illustration
 records capture sources, hashes and the village image association. Original
 workflow JSON and provider configuration remain outside the repository.
 
+Videos start on request. Simultaneous playback is enabled by default on wide
+screens; the playback checkbox can switch back to one video at a time. Small
+viewports (up to 760 px) and short touch screens, including landscape phones,
+always use exclusive video playback. Changing to that layout keeps only the
+most recently started active video; returning to a wide layout does not restart
+paused clips. Only one playing video's sound is audible at a time; unmuting a
+playing video mutes the other playing videos. Pause all videos stops every video.
+Audio tracks keep their own playlist controls. These settings are initialized
+for the current screen in portable HTML copies as well.
+
 Serve the repository's `docs/` directory with a static HTTP server. No build,
 account, API key or model call is required. Video and audio play on request.
 The page also offers local media additions, portable HTML export and printing.
