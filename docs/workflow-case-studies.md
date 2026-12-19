@@ -16,7 +16,8 @@ It contains no reference-image data or complete provider configuration.
 
 The Citadels composition now includes an [illustrated ComfyUI walkthrough](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows).
 It connects the instruction blocks to analysis, assembly, model input and visual
-results, with six captures that can be enlarged and read at native pixel size.
+results. The primary production studies are displayed at full page width and
+can also be read at native pixel size.
 
 The castle-to-village capture comes from the UI graph embedded in the original
 PNG corresponding to `assets/village.jpg` in that composition. The embedded
@@ -26,12 +27,21 @@ The graph was reopened in ComfyUI and its viewport reframed; no new render was
 queued. Task 667, continuity 669, Balthazar identity 670 and detail 677 feed the
 visible assembler. The embedded configuration is not a per-node execution trace.
 
-Five original captures illustrate related character workflows: image-to-VRPL
-analysis, a target-model adapter, isometric graphic variations, orthographic
-views and a dragon knight wireframe render study. They retain the recorded node
-settings and labels. These examples do not establish the generation history of
-every artwork in the composition. The [capture evidence](compositions/citadels-of-the-storm/workflow-illustrations.json)
-records source filenames, screenshot hashes and the original village PNG association.
+Ten user-selected screenshots put the goblin and orc-goblin in the foreground:
+artwork and graphic variants, A/T-pose and camera blocks, target-state VRPL
+analysis, a profile image workflow, Meshy image-to-3D and multi-image-to-3D,
+PBR retexturing, texture outputs and GLB mesh inspections in Windows 3D Viewer.
+The image studies were captured on August 17, 2026; the graphic-variation and
+3D studies were captured on August 10. These related studies do not establish
+one uninterrupted execution across dates. The recorded mesh counters belong
+to the supplied viewer screenshots; the original GLB files were not re-inspected.
+
+The five earlier character captures remain in a supplementary reference panel:
+image-to-VRPL analysis, a target-model adapter, isometric graphic variations,
+orthographic views and a dragon knight wireframe render study. All captures
+retain the recorded settings and labels. These examples do not establish the
+generation history of every artwork in the composition. The [capture evidence](compositions/citadels-of-the-storm/workflow-illustrations.json)
+records sources, dates, screenshot hashes and the original village PNG association.
 
 ## The selected workflows
 

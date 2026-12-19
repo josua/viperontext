@@ -13,9 +13,14 @@ examples are not exact generation logs for every displayed media item.
 
 The [illustrated walkthrough](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows)
 connects ViperOnText tasks, reference-image analysis, prompt assembly, model
-adaptation and rendered results. Six real ComfyUI captures include isometric
-graphic variations, orthographic character views and a dragon knight render
-study. Captures can be enlarged, read at their native pixel size and downloaded.
+adaptation and rendered results. The making-of section spans the full page,
+with the primary captures visible directly. The goblin and orc-goblin studies
+connect artwork, pose and camera blocks, VRPL analysis, image generation,
+Meshy image-to-3D, PBR textures and recorded mesh inspections. Ten user-selected
+captures lead these studies; the earlier five character captures remain in a
+supplementary reference disclosure. Every capture can be read at native pixel
+size and downloaded. The GLB inspections are screenshots of recorded viewer
+sessions; the page does not include those original model files.
 
 The village case uses the UI graph embedded in its original source PNG,
 reopened in ComfyUI without queuing a render. The other captures document

@@ -480,6 +480,86 @@
       "historicalStatus": "documentation",
       "bytes": 1372187,
       "sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578"
+    },
+    {
+      "path": "assets/workflow-goblin-image-variations.png",
+      "kind": "image",
+      "provenance": "Original goblin artwork, image variations and recorded VRPL descriptions",
+      "historicalStatus": "documentation",
+      "bytes": 2207943,
+      "sha256": "6303e39497355cf900ae54c1bff004cd24ab21df50b31fc9208840036d0accf5"
+    },
+    {
+      "path": "assets/workflow-goblin-pose-camera-blocks.png",
+      "kind": "image",
+      "provenance": "ViperOnText A/T-pose and camera instruction blocks feeding the prompt assembler",
+      "historicalStatus": "documentation",
+      "bytes": 1246065,
+      "sha256": "8811f7eea67fabd9d40c226d381cebe107ef3f4448aeee79813b361ebbb4014c"
+    },
+    {
+      "path": "assets/workflow-goblin-view-routing.png",
+      "kind": "image",
+      "provenance": "Goblin references, view selection, prompt assembly, model branches and a recorded profile image",
+      "historicalStatus": "documentation",
+      "bytes": 1323541,
+      "sha256": "89e4eff2cf2fc1b483321a8d0ba7484d8a11adb4ff6b71c9128d2d1df11e6e53"
+    },
+    {
+      "path": "assets/workflow-goblin-intent-analysis.png",
+      "kind": "image",
+      "provenance": "Image analyzer compiles the goblin reference and requested target state into VRPL JSON",
+      "historicalStatus": "documentation",
+      "bytes": 942285,
+      "sha256": "3b573675409865621ad36c676cba583c14f3eca00f8b9a88e43e06dc77d76632"
+    },
+    {
+      "path": "assets/workflow-goblin-profile-generation.png",
+      "kind": "image",
+      "provenance": "Goblin profile: assembled prompt, image model, recorded result and further VRPL analysis",
+      "historicalStatus": "documentation",
+      "bytes": 898966,
+      "sha256": "a7709e9b923acc1d109dae1ed0026a3b5125113116e68bb7f49daac6035fb253"
+    },
+    {
+      "path": "assets/workflow-goblin-meshy-pbr.png",
+      "kind": "image",
+      "provenance": "Meshy image-to-3D and PBR retexture workflow, texture maps and a loaded goblin in the ComfyUI viewport",
+      "historicalStatus": "documentation",
+      "bytes": 1231926,
+      "sha256": "2620debcaf40532361bfdfc0d330e63a288a133dd7b4cff141518631d3280f2a"
+    },
+    {
+      "path": "assets/workflow-goblin-pbr-outputs.png",
+      "kind": "image",
+      "provenance": "Close-up of the Meshy PBR retexture node, character preview and exported artifact paths",
+      "historicalStatus": "documentation",
+      "bytes": 562752,
+      "sha256": "39dd2371cbdb0b7bf95e70eaaf5a8c52bec1c94c7a06b6108f4ed939cfe4910d"
+    },
+    {
+      "path": "assets/workflow-goblin-mesh-inspection.png",
+      "kind": "image",
+      "provenance": "Goblin GLB displayed in Windows 3D Viewer with triangle overlay and recorded mesh and texture counters",
+      "historicalStatus": "documentation",
+      "bytes": 4526966,
+      "sha256": "248b5d13bccf5faa7ed454471a17953db7d50c73bef666ac3d6ff24942745ba1"
+    },
+    {
+      "path": "assets/workflow-orc-multi-image-to-3d.png",
+      "kind": "image",
+      "provenance": "Two orc-goblin image references connected to Meshy multi-image-to-3D, followed by PBR retexture",
+      "historicalStatus": "documentation",
+      "bytes": 1371416,
+      "sha256": "ef3b1f93a81539ffa0494d62f681dd7ea85092028f6b97b80907caa18627981d"
+    },
+    {
+      "path": "assets/workflow-orc-mesh-inspection.png",
+      "kind": "image",
+      "provenance": "Orc-goblin GLB displayed in Windows 3D Viewer with triangle overlay and recorded mesh and texture counters",
+      "historicalStatus": "documentation",
+      "bytes": 5412818,
+      "sha256": "a5057033dca1383915ae250639053d8d124b7fb9bf23d832ca10093084330750"
     }
   ],
   "missions": [

@@ -12,7 +12,138 @@
       "height": 1400,
       "bytes": 518507,
       "sha256": "0b95e0423baed5983289eab48f4d20036af7bf8dde62ddf81a9cc3367e26a2e3",
-      "operation": "Unchanged screenshot copy"
+      "operation": "Unchanged screenshot copy",
+      "group": "environment"
+    },
+    {
+      "path": "assets/workflow-goblin-image-variations.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-10 183814.png",
+      "recorded_on": "2026-08-10",
+      "group": "goblin-artwork",
+      "description": "Original goblin artwork, image variations and recorded VRPL descriptions",
+      "width": 2600,
+      "height": 1624,
+      "bytes": 2207943,
+      "sha256": "6303e39497355cf900ae54c1bff004cd24ab21df50b31fc9208840036d0accf5",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-goblin-pose-camera-blocks.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-17 184020.png",
+      "recorded_on": "2026-08-17",
+      "group": "goblin-views",
+      "description": "ViperOnText A/T-pose and camera instruction blocks feeding the prompt assembler",
+      "width": 3472,
+      "height": 1457,
+      "bytes": 1246065,
+      "sha256": "8811f7eea67fabd9d40c226d381cebe107ef3f4448aeee79813b361ebbb4014c",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-goblin-view-routing.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-17 200847.png",
+      "recorded_on": "2026-08-17",
+      "group": "goblin-views",
+      "description": "Goblin references, view selection, prompt assembly, model branches and a recorded profile image",
+      "width": 2906,
+      "height": 1525,
+      "bytes": 1323541,
+      "sha256": "89e4eff2cf2fc1b483321a8d0ba7484d8a11adb4ff6b71c9128d2d1df11e6e53",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-goblin-intent-analysis.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-17 194921.png",
+      "recorded_on": "2026-08-17",
+      "group": "goblin-views",
+      "description": "Image analyzer compiles the goblin reference and requested target state into VRPL JSON",
+      "width": 3259,
+      "height": 1010,
+      "bytes": 942285,
+      "sha256": "3b573675409865621ad36c676cba583c14f3eca00f8b9a88e43e06dc77d76632",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-goblin-profile-generation.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-17 194838.png",
+      "recorded_on": "2026-08-17",
+      "group": "goblin-views",
+      "description": "Goblin profile: assembled prompt, image model, recorded result and further VRPL analysis",
+      "width": 1760,
+      "height": 1458,
+      "bytes": 898966,
+      "sha256": "a7709e9b923acc1d109dae1ed0026a3b5125113116e68bb7f49daac6035fb253",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-goblin-meshy-pbr.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-10 185815.png",
+      "recorded_on": "2026-08-10",
+      "group": "goblin-3d",
+      "description": "Meshy image-to-3D and PBR retexture workflow, texture maps and a loaded goblin in the ComfyUI viewport",
+      "width": 2926,
+      "height": 1131,
+      "bytes": 1231926,
+      "sha256": "2620debcaf40532361bfdfc0d330e63a288a133dd7b4cff141518631d3280f2a",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-goblin-pbr-outputs.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-10 182411.png",
+      "recorded_on": "2026-08-10",
+      "group": "goblin-3d",
+      "description": "Close-up of the Meshy PBR retexture node, character preview and exported artifact paths",
+      "width": 1830,
+      "height": 1215,
+      "bytes": 562752,
+      "sha256": "39dd2371cbdb0b7bf95e70eaaf5a8c52bec1c94c7a06b6108f4ed939cfe4910d",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-goblin-mesh-inspection.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-10 183439.png",
+      "recorded_on": "2026-08-10",
+      "group": "goblin-3d",
+      "description": "Goblin GLB displayed in Windows 3D Viewer with triangle overlay and recorded mesh and texture counters",
+      "width": 2172,
+      "height": 1959,
+      "bytes": 4526966,
+      "sha256": "248b5d13bccf5faa7ed454471a17953db7d50c73bef666ac3d6ff24942745ba1",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-orc-multi-image-to-3d.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-10 215316.png",
+      "recorded_on": "2026-08-10",
+      "group": "orc-3d",
+      "description": "Two orc-goblin image references connected to Meshy multi-image-to-3D, followed by PBR retexture",
+      "width": 2162,
+      "height": 1707,
+      "bytes": 1371416,
+      "sha256": "ef3b1f93a81539ffa0494d62f681dd7ea85092028f6b97b80907caa18627981d",
+      "operation": "Unchanged user-selected screenshot copy"
+    },
+    {
+      "path": "assets/workflow-orc-mesh-inspection.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-10 215719.png",
+      "recorded_on": "2026-08-10",
+      "group": "orc-3d",
+      "description": "Orc-goblin GLB displayed in Windows 3D Viewer with triangle overlay and recorded mesh and texture counters",
+      "width": 2170,
+      "height": 1949,
+      "bytes": 5412818,
+      "sha256": "a5057033dca1383915ae250639053d8d124b7fb9bf23d832ca10093084330750",
+      "operation": "Unchanged user-selected screenshot copy"
     },
     {
       "path": "assets/workflow-reference-to-vrpl.png",
@@ -23,7 +154,8 @@
       "height": 2008,
       "bytes": 1418542,
       "sha256": "a005b27c2ea6b5c8321c0788d228590506da7e4ed27f42118b535e326bc2d950",
-      "operation": "Unchanged screenshot copy"
+      "operation": "Unchanged screenshot copy",
+      "group": "supplementary-reference"
     },
     {
       "path": "assets/workflow-prompt-to-image-model.png",
@@ -34,7 +166,8 @@
       "height": 2004,
       "bytes": 1413617,
       "sha256": "6e73e260a5119038f4cfa433e8f5959ff1b7af8d15b661e6316dcba6f8202c55",
-      "operation": "Unchanged screenshot copy"
+      "operation": "Unchanged screenshot copy",
+      "group": "supplementary-reference"
     },
     {
       "path": "assets/workflow-isometric-graphic-variations.png",
@@ -45,7 +178,8 @@
       "height": 2009,
       "bytes": 1516172,
       "sha256": "b2baa98ebdb6087bc72cb50bd8158f2583fd56ed39114c8a388b2100725ec2fb",
-      "operation": "Unchanged screenshot copy"
+      "operation": "Unchanged screenshot copy",
+      "group": "supplementary-reference"
     },
     {
       "path": "assets/workflow-orthographic-character-views.png",
@@ -56,7 +190,8 @@
       "height": 2004,
       "bytes": 3252186,
       "sha256": "c5be95c157ceda2efed1641b0cd96f70fdd1ab255dab4d394db65ee2256ed134",
-      "operation": "Unchanged screenshot copy"
+      "operation": "Unchanged screenshot copy",
+      "group": "supplementary-reference"
     },
     {
       "path": "assets/workflow-dragon-knight-render-study.png",
@@ -67,7 +202,8 @@
       "height": 1359,
       "bytes": 1372187,
       "sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578",
-      "operation": "Unchanged screenshot copy"
+      "operation": "Unchanged screenshot copy",
+      "group": "supplementary-reference"
     }
   ],
   "village_image_association": {
@@ -84,5 +220,17 @@
     "visible_continuity_node": 669,
     "visible_detail_node": 677,
     "limitation": "The graph is embedded configuration accompanying this image, not a per-node execution trace. Character captures illustrate related workflows, not the origin of all composition assets."
+  },
+  "character_studies": {
+    "primary_groups": [
+      "goblin-artwork",
+      "goblin-views",
+      "goblin-3d",
+      "orc-3d"
+    ],
+    "scope": "Recorded production studies from August 10 and 17, 2026. Image preparation and 3D conversion are distinct stages; the screenshots do not establish one uninterrupted execution across dates.",
+    "viewer_media": "The 3D views on the page are screenshots of recorded GLB inspections. No GLB model or interactive 3D viewer is supplied by these captures.",
+    "counter_scope": "Mesh and texture counters are those visible in the supplied Windows 3D Viewer captures, not a fresh inspection of the original GLB files.",
+    "selection": "Ten complementary captures selected from the fifteen supplied images. Redundant overviews, empty output panels and an earlier embedded-viewport loading-error capture were not used as main illustrations."
   }
 }

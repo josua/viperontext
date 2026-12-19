@@ -221,8 +221,33 @@ body.josua{padding:0;color-scheme:dark}body.josua[data-theme=light]{color-scheme
 .workflow-example-link{font-size:11px;color:var(--cyan)}
 .workflow-dialog-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;clear:both;margin:12px 0;font-size:12px}
 .workflow-dialog-tools button{font-size:12px}
-#image-dialog.workflow-capture-view{width:min(94vw,1600px)}
+#image-dialog.workflow-capture-view{width:calc(100vw - 24px);max-width:calc(100vw - 24px)}
 #image-dialog.workflow-capture-view .dialog-image-frame{overflow:auto;max-height:68vh;overscroll-behavior:contain}
 #image-dialog.workflow-capture-view .dialog-image-frame>img{max-height:68vh;object-fit:contain}
 #image-dialog.capture-at-native-size .dialog-image-frame>img{width:auto;height:auto;max-width:none;max-height:none}
 @media print{.workflow-dialog-tools{display:none}.workflow-preview>span{display:none}.workflow-steps li,.workflow-figure,.workflow-result{break-inside:avoid}}
+
+/* The making-of studies span the full page; the codex keeps its existing columns. */
+@media screen{
+  main>.workflow-lab{column-span:all;width:calc(100vw - 48px);max-width:none;margin:32px calc((100% - 100vw + 48px)/2) 24px;padding:36px;border:1px solid var(--line);break-inside:auto}
+}
+.workflow-lab .chapter-heading h2{font-size:clamp(34px,4vw,52px)}
+.workflow-lab .chapter-heading p,.workflow-lab .workflow-case>p,.workflow-lab .workflow-gallery>p,.workflow-character-case>p,.workflow-visible-step>p{max-width:85ch;font-size:14px;line-height:1.85}
+.workflow-lab .workflow-preview{padding:7px}
+.workflow-lab .workflow-preview>span,.workflow-lab .workflow-figure figcaption{font-size:12px}
+.workflow-lab .workflow-result{max-width:700px}
+.workflow-lab .workflow-excerpt pre{font-size:13px}
+.workflow-lab .workflow-gallery>h3{font-size:30px}
+.workflow-character-case{margin:32px 0;padding-top:24px;border-top:1px solid var(--line)}
+.workflow-character-case h4{font:400 30px/1.25 var(--display);text-transform:uppercase;letter-spacing:.5px;margin:12px 0 18px}
+.workflow-character-case>p{color:var(--muted);margin:12px 0 22px}
+.workflow-visible-step{padding:22px;margin:24px 0}
+.workflow-visible-step h5{font-size:21px;line-height:1.4;margin:8px 0 12px;color:var(--text)}
+.workflow-visible-step>p{margin:12px 0 20px;color:var(--muted)}
+.workflow-reference-archive{margin:28px 0 0;padding:20px;border:1px solid var(--line);background:var(--panel)}
+.workflow-reference-archive>summary{cursor:pointer;color:var(--cyan);font-size:14px}
+.workflow-reference-archive>p{max-width:85ch;font-size:13px;color:var(--muted);margin:14px 0}
+.workflow-character-case .workflow-patterns,.workflow-gallery>nav.workflow-patterns{display:flex;flex-wrap:wrap;gap:12px 26px}
+.character-workflow-link{display:block;margin-top:16px}
+@media screen and (min-width:1000px){.workflow-lab>.workflow-steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}
+@media screen and (max-width:600px){body.josua main>.workflow-lab{width:calc(100vw - 24px);max-width:none;margin:24px calc((100% - 100vw + 24px)/2);padding:24px 16px}.workflow-visible-step{padding:14px}.workflow-character-case h4{font-size:26px}}

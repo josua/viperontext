@@ -16,11 +16,13 @@ observation markers lead into a four-stage construction diagram and a playable
 trajectory challenge. The faction and artwork panels provide further comparisons.
 
 Start with [From text to image](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows)
-to follow the production chain in six real ComfyUI captures: instructions,
-reference-image analysis, VRPL descriptions, prompt assembly, target-model
-adaptation and visual results. One capture reopens the graph embedded in the
-original village PNG; the character studies show complementary workflows.
-Each capture includes a native-size reading mode and a full-resolution download.
+to follow the production chain in full-width captures: instructions,
+reference-image analysis, VRPL descriptions, prompt assembly and visual results.
+The goblin and orc-goblin studies continue into Meshy geometry generation, PBR
+texturing and recorded GLB mesh inspections. The primary captures are visible
+directly; the earlier general character examples remain available as supplementary
+references. One capture reopens the graph embedded in the original village PNG.
+Every capture includes a native-size reading mode and a full-resolution download.
 
 | What to inspect | Related instruction pattern |
 | --- | --- |
@@ -28,6 +30,8 @@ Each capture includes a native-size reading mode and a full-resolution download.
 | A castle and its surrounding village belonging to one world | [Castle to village](../examples/castle-to-village.vipertext) |
 | Storm, snow, fire and readable architecture | [Controlled effects](../examples/controlled-vfx-scene.vipertext) |
 | Detail attached to physical surfaces | [Surface detail module](../modules/surface-bound-detail-control.vipertext) |
+| Goblin pose and camera instructions | [Character view study](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflow-goblin-views) and [turnaround example](../examples/orthographic-character-turnaround.vipertext) |
+| Prepared goblin images becoming 3D assets | [Goblin geometry and materials](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflow-goblin-3d) and [orc-goblin multi-image study](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflow-orc-3d) |
 
 The trajectory challenge is a local game simulation. It does not execute
 VIPERTEXT, control a 3D engine or establish historical weapon performance.

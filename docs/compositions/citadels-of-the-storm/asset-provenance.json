@@ -628,5 +628,105 @@
     "operation": "Unchanged screenshot copy",
     "sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578",
     "bytes": 1372187
+  },
+  {
+    "path": "assets/workflow-goblin-image-variations.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-10 183814.png",
+    "source_sha256": "6303e39497355cf900ae54c1bff004cd24ab21df50b31fc9208840036d0accf5",
+    "source_bytes": 2207943,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "6303e39497355cf900ae54c1bff004cd24ab21df50b31fc9208840036d0accf5",
+    "bytes": 2207943
+  },
+  {
+    "path": "assets/workflow-goblin-pose-camera-blocks.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-17 184020.png",
+    "source_sha256": "8811f7eea67fabd9d40c226d381cebe107ef3f4448aeee79813b361ebbb4014c",
+    "source_bytes": 1246065,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "8811f7eea67fabd9d40c226d381cebe107ef3f4448aeee79813b361ebbb4014c",
+    "bytes": 1246065
+  },
+  {
+    "path": "assets/workflow-goblin-view-routing.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-17 200847.png",
+    "source_sha256": "89e4eff2cf2fc1b483321a8d0ba7484d8a11adb4ff6b71c9128d2d1df11e6e53",
+    "source_bytes": 1323541,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "89e4eff2cf2fc1b483321a8d0ba7484d8a11adb4ff6b71c9128d2d1df11e6e53",
+    "bytes": 1323541
+  },
+  {
+    "path": "assets/workflow-goblin-intent-analysis.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-17 194921.png",
+    "source_sha256": "3b573675409865621ad36c676cba583c14f3eca00f8b9a88e43e06dc77d76632",
+    "source_bytes": 942285,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "3b573675409865621ad36c676cba583c14f3eca00f8b9a88e43e06dc77d76632",
+    "bytes": 942285
+  },
+  {
+    "path": "assets/workflow-goblin-profile-generation.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-17 194838.png",
+    "source_sha256": "a7709e9b923acc1d109dae1ed0026a3b5125113116e68bb7f49daac6035fb253",
+    "source_bytes": 898966,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "a7709e9b923acc1d109dae1ed0026a3b5125113116e68bb7f49daac6035fb253",
+    "bytes": 898966
+  },
+  {
+    "path": "assets/workflow-goblin-meshy-pbr.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-10 185815.png",
+    "source_sha256": "2620debcaf40532361bfdfc0d330e63a288a133dd7b4cff141518631d3280f2a",
+    "source_bytes": 1231926,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "2620debcaf40532361bfdfc0d330e63a288a133dd7b4cff141518631d3280f2a",
+    "bytes": 1231926
+  },
+  {
+    "path": "assets/workflow-goblin-pbr-outputs.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-10 182411.png",
+    "source_sha256": "39dd2371cbdb0b7bf95e70eaaf5a8c52bec1c94c7a06b6108f4ed939cfe4910d",
+    "source_bytes": 562752,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "39dd2371cbdb0b7bf95e70eaaf5a8c52bec1c94c7a06b6108f4ed939cfe4910d",
+    "bytes": 562752
+  },
+  {
+    "path": "assets/workflow-goblin-mesh-inspection.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-10 183439.png",
+    "source_sha256": "248b5d13bccf5faa7ed454471a17953db7d50c73bef666ac3d6ff24942745ba1",
+    "source_bytes": 4526966,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "248b5d13bccf5faa7ed454471a17953db7d50c73bef666ac3d6ff24942745ba1",
+    "bytes": 4526966
+  },
+  {
+    "path": "assets/workflow-orc-multi-image-to-3d.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-10 215316.png",
+    "source_sha256": "ef3b1f93a81539ffa0494d62f681dd7ea85092028f6b97b80907caa18627981d",
+    "source_bytes": 1371416,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "ef3b1f93a81539ffa0494d62f681dd7ea85092028f6b97b80907caa18627981d",
+    "bytes": 1371416
+  },
+  {
+    "path": "assets/workflow-orc-mesh-inspection.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-10 215719.png",
+    "source_sha256": "a5057033dca1383915ae250639053d8d124b7fb9bf23d832ca10093084330750",
+    "source_bytes": 5412818,
+    "operation": "Unchanged user-selected screenshot copy",
+    "sha256": "a5057033dca1383915ae250639053d8d124b7fb9bf23d832ca10093084330750",
+    "bytes": 5412818
   }
 ]
