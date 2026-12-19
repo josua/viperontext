@@ -72,7 +72,9 @@
       "sha256": "2c793383de3cafc6333147e688c0252f556d02caa76b08324a94cb87460afa8b",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-front-right.webp",
@@ -82,7 +84,9 @@
       "sha256": "9d340ae956c847d79e1e84e2c8678b7096c64c002be7137b8bf5a79db5121620",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-right.webp",
@@ -92,7 +96,9 @@
       "sha256": "9008a812cefb94c6b5d8599a84a5b7ed6fdef9317d0114d8554309e2dfc2f8ea",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-back-right.webp",
@@ -102,7 +108,9 @@
       "sha256": "8d7ad18da62ac4637c026917144b4b177268cf2621c931dc0c608bd972c30008",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-back.webp",
@@ -112,7 +120,9 @@
       "sha256": "e25226fe9ec6bf8b15dcdd5c97fbb2eab5b5cf91ce4be360600b07b274867095",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-back-left.webp",
@@ -122,7 +132,9 @@
       "sha256": "4f7d3049444e4210ba771f30225891e6d72dfb12e9ab1a99d790337a09926744",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-left.webp",
@@ -132,7 +144,9 @@
       "sha256": "d35243f2441afc35de42c0c418377fa887029bd5f393139796908fa28b12e9a5",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-front-left.webp",
@@ -142,7 +156,9 @@
       "sha256": "2ea5257931a86c1bc713ca32f4cc65add4db8b1e653ce549080f8abd24e1be28",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-exploded-preview.webp",
@@ -152,7 +168,9 @@
       "sha256": "587be0759ebe9ce50be6429138ccf9979b08fe32eca3b384b1f4139bbe22c40a",
       "width": 1600,
       "height": 1600,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-contact-sheet-preview.webp",
@@ -162,7 +180,9 @@
       "sha256": "69699222c8c8c4acdfed49a4f8b6cf606501b2c9ee5080c6e4078b19e1f7e657",
       "width": 2048,
       "height": 1024,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-exploded.png",
@@ -172,7 +192,9 @@
       "sha256": "789975ce6fb7ee081b92c9a24f4b03c0b30b5a6f1491487cc4db016ad0e337d2",
       "width": 2048,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/projector-contact-sheet.png",
@@ -182,7 +204,9 @@
       "sha256": "0043ed6a3ff7fd8a8b1b9273407620436be3c3fa3748d22436243342139787cf",
       "width": 4096,
       "height": 2048,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     },
     {
       "path": "assets/workflow-comfyui.png",
@@ -192,7 +216,15 @@
       "sha256": "c8b7c9dfeb893d4129eb85ab674cad897eaf04c5958fa9e1bb5d4cf59c773562",
       "width": 2048,
       "height": 1433,
-      "has_alpha": true
+      "has_alpha": true,
+      "copyright": "© Philippe Jos / Retromatics",
+      "license": "All rights reserved"
     }
-  ]
+  ],
+  "licenses": {
+    "images": "All rights reserved",
+    "editorial_text": "CC-BY-4.0",
+    "reusable_page_code": "MIT",
+    "scope": "../../../license.md"
+  }
 }

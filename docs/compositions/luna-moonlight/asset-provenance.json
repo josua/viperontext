@@ -1798,5 +1798,53 @@
     "operation": "Unchanged media copy",
     "sha256": "3e69fe7f9a8f4851b3a4927d39ce7aaf5d6d6d2f51f1b9f1025a9d81a70c3a69",
     "bytes": 492656
+  },
+  {
+    "path": "assets/film-complex-day.mp4",
+    "source_collection": "retro-cyber-city-luna-moonligth-echo-xr-82-video",
+    "source_filename": "couloir-complexe-retro-cyber-city-jour.mp4",
+    "source_sha256": "e1b1bd3b503148e83618212a2b5fb06a83bbd85873c88f1cb28cf058672d0ccb",
+    "source_bytes": 17871504,
+    "operation": "Web derivative: H.264 CRF 24, original 960 x 960 at 24 fps retained; AAC 128 kb/s; faststart; attached cover and embedded metadata omitted; original unchanged",
+    "sha256": "08cc538f4a7f633c25dcbf457f3b74f1e2eaeeac42d8e70ef6f894fd33edfa9a",
+    "bytes": 6316611,
+    "width": 960,
+    "height": 960
+  },
+  {
+    "path": "assets/film-complex-day-poster.jpg",
+    "source_collection": "retro-cyber-city-luna-moonligth-echo-xr-82-video",
+    "source_filename": "couloir-complexe-retro-cyber-city-jour.mp4",
+    "source_sha256": "e1b1bd3b503148e83618212a2b5fb06a83bbd85873c88f1cb28cf058672d0ccb",
+    "source_bytes": 17871504,
+    "operation": "JPEG poster extracted from the web video at 3 s; original 960 x 960 definition; embedded metadata omitted",
+    "sha256": "2fbe63926b7f4f84fe1948cf56d3c4e7086eded14e9edc4f33fc6d83418933a7",
+    "bytes": 286642,
+    "width": 960,
+    "height": 960
+  },
+  {
+    "path": "assets/film-complex-night.mp4",
+    "source_collection": "retro-cyber-city-luna-moonligth-echo-xr-82-video",
+    "source_filename": "couloir-complexe-retro-cyber-city-nuit.mp4",
+    "source_sha256": "1d87d97f30bb3a4a318caa49068c1d82feb252acb0ea6ea7251cd7c7550bc9cb",
+    "source_bytes": 12026379,
+    "operation": "Web derivative: H.264 CRF 24, original 960 x 960 at 24 fps retained; AAC 128 kb/s; faststart; attached cover and embedded metadata omitted; original unchanged",
+    "sha256": "61ef29b9bb78847e275e1f2556f74c39f7b8c494f8730f4f0ddfc973e59a4bb6",
+    "bytes": 3971337,
+    "width": 960,
+    "height": 960
+  },
+  {
+    "path": "assets/film-complex-night-poster.jpg",
+    "source_collection": "retro-cyber-city-luna-moonligth-echo-xr-82-video",
+    "source_filename": "couloir-complexe-retro-cyber-city-nuit.mp4",
+    "source_sha256": "1d87d97f30bb3a4a318caa49068c1d82feb252acb0ea6ea7251cd7c7550bc9cb",
+    "source_bytes": 12026379,
+    "operation": "JPEG poster extracted from the web video at 2 s; original 960 x 960 definition; embedded metadata omitted",
+    "sha256": "5810a5238d6f6d9656e94a5e73d840402c31b0b57e6ed4f6c75f9a295c246e27",
+    "bytes": 286432,
+    "width": 960,
+    "height": 960
   }
 ]

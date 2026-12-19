@@ -37,10 +37,12 @@ quotations, recorded dialogue and independently licensed material retain
 their applicable rights. A video compressed for web delivery retains the
 rights and attribution of its source.
 
-The supplied images in `docs/compositions/citadels-of-the-storm/assets/` are
-excluded from the CC BY 4.0 and MIT grants: **Images © Philippe Jos / Retromatics.
+The supplied images in `docs/compositions/citadels-of-the-storm/assets/` and
+`docs/compositions/videoprojector-study/assets/` are excluded from the CC BY 4.0
+and MIT grants: **Images © Philippe Jos / Retromatics.
 All rights reserved.** This includes the character sheets, landscape artwork,
-reference images, previews and other web copies. Displaying an image, offering a
+object visualizations, reference images, contact sheets, workflow captures,
+previews and other web copies. Displaying an image, offering a
 download or including it in a portable HTML export does not grant a reuse
 license. Third-party interfaces and quoted material within these images retain
 their respective rights. The composition's editorial text and reusable

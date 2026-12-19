@@ -4,7 +4,7 @@
   "subtitle": "The Signal That Endures",
   "mediaCount": {
     "images": 70,
-    "videos": 16
+    "videos": 18
   },
   "chapters": 3,
   "panels": 18,
@@ -238,6 +238,26 @@
       "path": "assets/film-city.mp4",
       "bytes": 2427958,
       "sha256": "330e993fe67d4414331ed7c96111fe3d3d3a92acf245ad89d75b88f130702cd5"
+    },
+    {
+      "path": "assets/film-complex-day-poster.jpg",
+      "bytes": 286642,
+      "sha256": "2fbe63926b7f4f84fe1948cf56d3c4e7086eded14e9edc4f33fc6d83418933a7"
+    },
+    {
+      "path": "assets/film-complex-day.mp4",
+      "bytes": 6316611,
+      "sha256": "08cc538f4a7f633c25dcbf457f3b74f1e2eaeeac42d8e70ef6f894fd33edfa9a"
+    },
+    {
+      "path": "assets/film-complex-night-poster.jpg",
+      "bytes": 286432,
+      "sha256": "5810a5238d6f6d9656e94a5e73d840402c31b0b57e6ed4f6c75f9a295c246e27"
+    },
+    {
+      "path": "assets/film-complex-night.mp4",
+      "bytes": 3971337,
+      "sha256": "61ef29b9bb78847e275e1f2556f74c39f7b8c494f8730f4f0ddfc973e59a4bb6"
     },
     {
       "path": "assets/film-convoy-poster.jpg",

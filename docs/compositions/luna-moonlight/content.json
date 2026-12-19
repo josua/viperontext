@@ -806,6 +806,36 @@
       "audioCodec": "aac",
       "source": "echo-xr-82-video-game-poster-verso.mp4",
       "remuxed": false
+    },
+    "film-complex-day": {
+      "src": "assets/film-complex-day.mp4",
+      "poster": "assets/film-complex-day-poster.jpg",
+      "title": "17 / The complex by day",
+      "description": "Day shift inside the industrial complex: maintenance arms, a suspended load and a small service robot animate the neon-lit corridor.",
+      "kind": "video",
+      "duration": 10.041667,
+      "width": 960,
+      "height": 960,
+      "fps": 24.0,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "source": "couloir-complexe-retro-cyber-city-jour.mp4",
+      "remuxed": false
+    },
+    "film-complex-night": {
+      "src": "assets/film-complex-night.mp4",
+      "poster": "assets/film-complex-night-poster.jpg",
+      "title": "18 / The complex at night",
+      "description": "An after-dark passage through the industrial complex, with elevated walkways, steam, service bays and reflections in blue and magenta light.",
+      "kind": "video",
+      "duration": 6.041667,
+      "width": 960,
+      "height": 960,
+      "fps": 24.0,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "source": "couloir-complexe-retro-cyber-city-nuit.mp4",
+      "remuxed": false
     }
   },
   "chapters": [
@@ -984,7 +1014,9 @@
     "film-echo-ui2",
     "film-echo-poster",
     "film-echo-front",
-    "film-echo-back"
+    "film-echo-back",
+    "film-complex-day",
+    "film-complex-night"
   ],
   "lineage": [
     "The Great Red Eye",

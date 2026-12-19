@@ -10,7 +10,9 @@
     "bytes": 126380,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-front-right.webp",
@@ -23,7 +25,9 @@
     "bytes": 200154,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-right.webp",
@@ -36,7 +40,9 @@
     "bytes": 213476,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-back-right.webp",
@@ -49,7 +55,9 @@
     "bytes": 206748,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-back.webp",
@@ -62,7 +70,9 @@
     "bytes": 113284,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-back-left.webp",
@@ -75,7 +85,9 @@
     "bytes": 155960,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-left.webp",
@@ -88,7 +100,9 @@
     "bytes": 196332,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-front-left.webp",
@@ -101,7 +115,9 @@
     "bytes": 191138,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-exploded-preview.webp",
@@ -114,7 +130,9 @@
     "bytes": 320460,
     "width": 1600,
     "height": 1600,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-contact-sheet-preview.webp",
@@ -127,7 +145,9 @@
     "bytes": 157036,
     "width": 2048,
     "height": 1024,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-exploded.png",
@@ -140,7 +160,9 @@
     "bytes": 3575186,
     "width": 2048,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/projector-contact-sheet.png",
@@ -153,7 +175,9 @@
     "bytes": 3681277,
     "width": 4096,
     "height": 2048,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-comfyui.png",
@@ -166,6 +190,8 @@
     "bytes": 1443319,
     "width": 2048,
     "height": 1433,
-    "has_alpha": true
+    "has_alpha": true,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   }
 ]

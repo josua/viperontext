@@ -55,8 +55,15 @@ verified engineering. No image was generated to validate the adaptation.
 
 ## Rights
 
-Editorial text and supplied documentation media: CC BY 4.0, ViperOnText
-contributors. Reusable HTML, CSS, JavaScript and instruction examples: MIT.
+Images © Philippe Jos / Retromatics. All rights reserved.
+The supplied reference views, exploded illustration, contact sheet, workflow
+capture and their web copies are excluded from the repository's CC BY 4.0 and
+MIT grants. The notice is displayed in the page footer and image inspector and
+is retained when printing the study. Third-party interfaces and quoted material
+within images retain their respective rights.
+
+Editorial text: CC BY 4.0, ViperOnText contributors.
+Reusable HTML, CSS, JavaScript and instruction examples: MIT.
 JMGO marks remain their owners' property. The illustration is not verified
 CAD, a parts inventory or a manufacturer's service guide. See the
 [repository license scope](../../../license.md).
