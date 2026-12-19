@@ -1,10 +1,10 @@
 # Publishing the ViperOnText website
 
-The website is static HTML, CSS, JavaScript and local assets. It is prepared
-for the proposed repository and GitHub Pages URLs below. Preparing these files
-does not create the repository, deploy the site, or submit it to Google.
+The website uses static HTML, CSS, JavaScript and local assets. The repository
+is public, and GitHub Pages is configured to publish `main /docs` at the URLs
+below. A Pages deployment does not submit the website to Google Search Console.
 
-| Setting | Prepared value |
+| Setting | Published configuration |
 | --- | --- |
 | Repository | `https://github.com/josua/viperontext` |
 | Default branch | `main` |

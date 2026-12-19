@@ -13,9 +13,10 @@ This repository contains a language reference, examples, text modules,
 libraries, and an implementation status. Application and custom-node source
 code is not distributed here. The documented audit is dated **December 18, 2026**.
 
-The [project presentation](docs/index.html) is prepared as a static GitHub Pages
-site, with a browsable example viewer and links to this reference. See the
-[website publishing guide](docs/publishing-website.md) for deployment and
+Explore the [project website](https://josua.github.io/viperontext/), with a
+browsable example viewer and links to this reference. The static website
+source is [docs/index.html](docs/index.html). See the
+[website publishing guide](docs/publishing-website.md) for maintenance and
 Google Search Console setup.
 
 ## The three roles
