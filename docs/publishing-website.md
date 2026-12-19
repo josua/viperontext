@@ -86,6 +86,8 @@ copies under `docs/assets/examples/`. It does not modify the canonical examples
 or submit a generation. Review the resulting changes before publishing.
 The `EXAMPLES` registry also controls the tab labels and initial selection.
 Graphics examples appear first; the earlier specialized examples remain accessible.
+The script versions the CSS and JavaScript URLs from their content hashes so
+previous visitors receive updated example controls after a deployment.
 
 Website text and explanatory diagrams follow CC BY 4.0. Interface code and
 technical examples follow MIT, as described in [Licensing](../license.md).

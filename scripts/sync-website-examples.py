@@ -6,6 +6,7 @@ Serving the website itself requires no Python runtime or build step.
 """
 
 from html import escape
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -145,6 +146,12 @@ def main():
         target = ROOT / "docs/assets/examples" / metadata["file"]
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes((ROOT / "examples" / metadata["file"]).read_bytes())
+    for asset in ("site.css", "site.js"):
+        version = hashlib.sha256((ROOT / "docs/assets" / asset).read_bytes()).hexdigest()[:12]
+        page = re.sub(
+            r'((?:href|src)="assets/' + re.escape(asset) + r')(?:\?[^"\s]*)?(?=")',
+            lambda match: match[1] + "?v=" + version, page,
+        )
     page_path.write_bytes(page.encode("utf-8"))
     print(f"Updated {len(payload)} website examples; canonical examples unchanged.")
 
