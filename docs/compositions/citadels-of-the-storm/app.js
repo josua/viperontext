@@ -87,16 +87,30 @@
     updateThemeLabel();
   });
   const dialog = select('#image-dialog');
+  const captureZoom = select('#capture-zoom');
   let previousFocus = null;
   all('[data-enlarge]').forEach(button => button.addEventListener('click', () => {
     previousFocus = button;
     dialog.classList.toggle('dragon-portrait-view', button.id === 'dragon-portrait' && select('#awaken-dragon').getAttribute('aria-pressed') === 'false');
+    dialog.classList.toggle('workflow-capture-view', button.hasAttribute('data-workflow-capture'));
+    dialog.classList.remove('capture-at-native-size');
+    select('.workflow-dialog-tools', dialog).hidden = !button.hasAttribute('data-workflow-capture');
+    captureZoom.setAttribute('aria-pressed', 'false');
+    captureZoom.textContent = 'Read at 100%';
+    select('#dialog-capture-download').href = button.dataset.enlarge;
+    select('.dialog-image-frame', dialog).scrollTo(0, 0);
     select('img', dialog).src = button.dataset.enlarge;
     select('img', dialog).alt = button.dataset.caption;
     select('#dialog-caption').textContent = button.dataset.caption;
     if (typeof dialog.showModal === 'function') dialog.showModal();
     else dialog.setAttribute('open', '');
   }));
+  captureZoom.addEventListener('click', () => {
+    const nativeSize = dialog.classList.toggle('capture-at-native-size');
+    captureZoom.setAttribute('aria-pressed', String(nativeSize));
+    captureZoom.textContent = nativeSize ? 'Fit capture' : 'Read at 100%';
+    select('.dialog-image-frame', dialog).scrollTo(0, 0);
+  });
   const closeDialog = () => {
     if (typeof dialog.close === 'function') dialog.close();
     else dialog.removeAttribute('open');
@@ -502,6 +516,8 @@
       for (const image of all('img[src]', clone)) image.setAttribute('src', await inlineResource(image.getAttribute('src')));
       for (const element of all('[poster]', clone)) element.setAttribute('poster', await inlineResource(element.getAttribute('poster')));
       for (const element of all('[data-enlarge]', clone)) element.setAttribute('data-enlarge', await inlineResource(element.dataset.enlarge));
+      for (const link of all('[data-capture-source]', clone)) link.setAttribute('href', await inlineResource(link.getAttribute('href')));
+      select('#dialog-capture-download', clone).removeAttribute('href');
       for (const attribute of ['data-asset', 'data-track', 'data-normal', 'data-awakened', 'data-story']) {
         for (const element of all(`[${attribute}]`, clone)) element.setAttribute(attribute, await inlineResource(element.getAttribute(attribute)));
       }

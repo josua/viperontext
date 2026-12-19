@@ -11,6 +11,18 @@ The [composition guide](../../compositions.md#the-citadels-of-the-storm) links
 the relevant ViperOnText identity, continuity and effects patterns. Those
 examples are not exact generation logs for every displayed media item.
 
+The [illustrated walkthrough](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows)
+connects ViperOnText tasks, reference-image analysis, prompt assembly, model
+adaptation and rendered results. Six real ComfyUI captures include isometric
+graphic variations, orthographic character views and a dragon knight render
+study. Captures can be enlarged, read at their native pixel size and downloaded.
+
+The village case uses the UI graph embedded in its original source PNG,
+reopened in ComfyUI without queuing a render. The other captures document
+related character workflows. [workflow-illustrations.json](workflow-illustrations.json)
+records capture sources, hashes and the village image association. Original
+workflow JSON and provider configuration remain outside the repository.
+
 Serve the repository's `docs/` directory with a static HTTP server. No build,
 account, API key or model call is required. Video and audio play on request.
 The page also offers local media additions, portable HTML export and printing.

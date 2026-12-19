@@ -12,6 +12,27 @@ custom nodes, reference images, and installation-specific configuration. The
 SHA-256 hashes, node counts, selected connections, and expression checks.
 It contains no reference-image data or complete provider configuration.
 
+## Follow the process in screenshots
+
+The Citadels composition now includes an [illustrated ComfyUI walkthrough](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows).
+It connects the instruction blocks to analysis, assembly, model input and visual
+results, with six captures that can be enlarged and read at native pixel size.
+
+The castle-to-village capture comes from the UI graph embedded in the original
+PNG corresponding to `assets/village.jpg` in that composition. The embedded
+graph has 41 root nodes and four subgraph definitions. It is an earlier stored
+configuration, distinct from the corrected saved workflow counted below.
+The graph was reopened in ComfyUI and its viewport reframed; no new render was
+queued. Task 667, continuity 669, Balthazar identity 670 and detail 677 feed the
+visible assembler. The embedded configuration is not a per-node execution trace.
+
+Five original captures illustrate related character workflows: image-to-VRPL
+analysis, a target-model adapter, isometric graphic variations, orthographic
+views and a dragon knight wireframe render study. They retain the recorded node
+settings and labels. These examples do not establish the generation history of
+every artwork in the composition. The [capture evidence](compositions/citadels-of-the-storm/workflow-illustrations.json)
+records source filenames, screenshot hashes and the original village PNG association.
+
 ## The selected workflows
 
 | Saved workflow | Root nodes | Stored subgraph definitions | Nodes including definitions | Main pattern |

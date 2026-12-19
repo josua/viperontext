@@ -15,6 +15,13 @@ creatures, storm and fire variations, short films and two soundtracks. Three
 observation markers lead into a four-stage construction diagram and a playable
 trajectory challenge. The faction and artwork panels provide further comparisons.
 
+Start with [From text to image](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows)
+to follow the production chain in six real ComfyUI captures: instructions,
+reference-image analysis, VRPL descriptions, prompt assembly, target-model
+adaptation and visual results. One capture reopens the graph embedded in the
+original village PNG; the character studies show complementary workflows.
+Each capture includes a native-size reading mode and a full-resolution download.
+
 | What to inspect | Related instruction pattern |
 | --- | --- |
 | Consistent Balthazar identity across scenes | [Character example](../examples/balthazar-gorgath.vipertext) and [identity module](../modules/balthazar-gorgath-identity.vipertext) |

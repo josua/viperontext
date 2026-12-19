@@ -432,6 +432,54 @@
       "historicalStatus": "fiction",
       "bytes": 582271,
       "sha256": "031585e7aaa25003f855efa7db544f9b6bd14bc68062b2b58627a350ac67d628"
+    },
+    {
+      "path": "assets/workflow-castle-to-village.png",
+      "kind": "image",
+      "provenance": "Village generation graph reopened in ComfyUI; viewport capture only",
+      "historicalStatus": "documentation",
+      "bytes": 518507,
+      "sha256": "0b95e0423baed5983289eab48f4d20036af7bf8dde62ddf81a9cc3367e26a2e3"
+    },
+    {
+      "path": "assets/workflow-reference-to-vrpl.png",
+      "kind": "image",
+      "provenance": "Original orthographic character workflow screenshot",
+      "historicalStatus": "documentation",
+      "bytes": 1418542,
+      "sha256": "a005b27c2ea6b5c8321c0788d228590506da7e4ed27f42118b535e326bc2d950"
+    },
+    {
+      "path": "assets/workflow-prompt-to-image-model.png",
+      "kind": "image",
+      "provenance": "Original isometric character workflow screenshot",
+      "historicalStatus": "documentation",
+      "bytes": 1413617,
+      "sha256": "6e73e260a5119038f4cfa433e8f5959ff1b7af8d15b661e6316dcba6f8202c55"
+    },
+    {
+      "path": "assets/workflow-isometric-graphic-variations.png",
+      "kind": "image",
+      "provenance": "Original isometric character workflow screenshot",
+      "historicalStatus": "documentation",
+      "bytes": 1516172,
+      "sha256": "b2baa98ebdb6087bc72cb50bd8158f2583fd56ed39114c8a388b2100725ec2fb"
+    },
+    {
+      "path": "assets/workflow-orthographic-character-views.png",
+      "kind": "image",
+      "provenance": "Original orthographic character workflow screenshot",
+      "historicalStatus": "documentation",
+      "bytes": 3252186,
+      "sha256": "c5be95c157ceda2efed1641b0cd96f70fdd1ab255dab4d394db65ee2256ed134"
+    },
+    {
+      "path": "assets/workflow-dragon-knight-render-study.png",
+      "kind": "image",
+      "provenance": "Original system screenshot of the dragon knight render workflow",
+      "historicalStatus": "documentation",
+      "bytes": 1372187,
+      "sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578"
     }
   ],
   "missions": [

@@ -568,5 +568,65 @@
     "operation": "Unchanged media copy",
     "sha256": "7491c7a4ed9b8aa9013b836fe222b11f2444d97069d59c611745aa6cdc73e27d",
     "bytes": 1004985
+  },
+  {
+    "path": "assets/workflow-castle-to-village.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "castle-to-village-instruction-workflow.png",
+    "source_sha256": "0b95e0423baed5983289eab48f4d20036af7bf8dde62ddf81a9cc3367e26a2e3",
+    "source_bytes": 518507,
+    "operation": "Unchanged screenshot copy",
+    "sha256": "0b95e0423baed5983289eab48f4d20036af7bf8dde62ddf81a9cc3367e26a2e3",
+    "bytes": 518507
+  },
+  {
+    "path": "assets/workflow-reference-to-vrpl.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "chibi-mannequin-3d-orthographic-character-multi-views-generation-workflow-06.png",
+    "source_sha256": "a005b27c2ea6b5c8321c0788d228590506da7e4ed27f42118b535e326bc2d950",
+    "source_bytes": 1418542,
+    "operation": "Unchanged screenshot copy",
+    "sha256": "a005b27c2ea6b5c8321c0788d228590506da7e4ed27f42118b535e326bc2d950",
+    "bytes": 1418542
+  },
+  {
+    "path": "assets/workflow-prompt-to-image-model.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "chibi-mannequin-3d-isometric-character-multi-views-generation-workflow-04.png",
+    "source_sha256": "6e73e260a5119038f4cfa433e8f5959ff1b7af8d15b661e6316dcba6f8202c55",
+    "source_bytes": 1413617,
+    "operation": "Unchanged screenshot copy",
+    "sha256": "6e73e260a5119038f4cfa433e8f5959ff1b7af8d15b661e6316dcba6f8202c55",
+    "bytes": 1413617
+  },
+  {
+    "path": "assets/workflow-isometric-graphic-variations.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "chibi-mannequin-3d-isometric-character-multi-views-generation-workflow-02.png",
+    "source_sha256": "b2baa98ebdb6087bc72cb50bd8158f2583fd56ed39114c8a388b2100725ec2fb",
+    "source_bytes": 1516172,
+    "operation": "Unchanged screenshot copy",
+    "sha256": "b2baa98ebdb6087bc72cb50bd8158f2583fd56ed39114c8a388b2100725ec2fb",
+    "bytes": 1516172
+  },
+  {
+    "path": "assets/workflow-orthographic-character-views.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "chibi-mannequin-3d-orthographic-character-multi-views-generation-workflow-03.png",
+    "source_sha256": "c5be95c157ceda2efed1641b0cd96f70fdd1ab255dab4d394db65ee2256ed134",
+    "source_bytes": 3252186,
+    "operation": "Unchanged screenshot copy",
+    "sha256": "c5be95c157ceda2efed1641b0cd96f70fdd1ab255dab4d394db65ee2256ed134",
+    "bytes": 3252186
+  },
+  {
+    "path": "assets/workflow-dragon-knight-render-study.png",
+    "source_composition": "workflow-documentation",
+    "source_filename": "Screenshot 2026-08-10 003011.png",
+    "source_sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578",
+    "source_bytes": 1372187,
+    "operation": "Unchanged screenshot copy",
+    "sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578",
+    "bytes": 1372187
   }
 ]

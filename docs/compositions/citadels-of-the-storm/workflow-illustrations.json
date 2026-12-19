@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "inspected_on": "2026-12-19",
+  "page": "https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#workflows",
+  "captures": [
+    {
+      "path": "assets/workflow-castle-to-village.png",
+      "source_collection": "playwright",
+      "source_filename": "castle-to-village-instruction-workflow.png",
+      "description": "Village generation graph reopened in ComfyUI; viewport capture only",
+      "width": 1800,
+      "height": 1400,
+      "bytes": 518507,
+      "sha256": "0b95e0423baed5983289eab48f4d20036af7bf8dde62ddf81a9cc3367e26a2e3",
+      "operation": "Unchanged screenshot copy"
+    },
+    {
+      "path": "assets/workflow-reference-to-vrpl.png",
+      "source_collection": "screen-shots",
+      "source_filename": "chibi-mannequin-3d-orthographic-character-multi-views-generation-workflow-06.png",
+      "description": "Original orthographic character workflow screenshot",
+      "width": 3847,
+      "height": 2008,
+      "bytes": 1418542,
+      "sha256": "a005b27c2ea6b5c8321c0788d228590506da7e4ed27f42118b535e326bc2d950",
+      "operation": "Unchanged screenshot copy"
+    },
+    {
+      "path": "assets/workflow-prompt-to-image-model.png",
+      "source_collection": "screen-shots",
+      "source_filename": "chibi-mannequin-3d-isometric-character-multi-views-generation-workflow-04.png",
+      "description": "Original isometric character workflow screenshot",
+      "width": 3847,
+      "height": 2004,
+      "bytes": 1413617,
+      "sha256": "6e73e260a5119038f4cfa433e8f5959ff1b7af8d15b661e6316dcba6f8202c55",
+      "operation": "Unchanged screenshot copy"
+    },
+    {
+      "path": "assets/workflow-isometric-graphic-variations.png",
+      "source_collection": "screen-shots",
+      "source_filename": "chibi-mannequin-3d-isometric-character-multi-views-generation-workflow-02.png",
+      "description": "Original isometric character workflow screenshot",
+      "width": 3847,
+      "height": 2009,
+      "bytes": 1516172,
+      "sha256": "b2baa98ebdb6087bc72cb50bd8158f2583fd56ed39114c8a388b2100725ec2fb",
+      "operation": "Unchanged screenshot copy"
+    },
+    {
+      "path": "assets/workflow-orthographic-character-views.png",
+      "source_collection": "screen-shots",
+      "source_filename": "chibi-mannequin-3d-orthographic-character-multi-views-generation-workflow-03.png",
+      "description": "Original orthographic character workflow screenshot",
+      "width": 3847,
+      "height": 2004,
+      "bytes": 3252186,
+      "sha256": "c5be95c157ceda2efed1641b0cd96f70fdd1ab255dab4d394db65ee2256ed134",
+      "operation": "Unchanged screenshot copy"
+    },
+    {
+      "path": "assets/workflow-dragon-knight-render-study.png",
+      "source_collection": "sys-screen-shots",
+      "source_filename": "Screenshot 2026-08-10 003011.png",
+      "description": "Original system screenshot of the dragon knight render workflow",
+      "width": 2459,
+      "height": 1359,
+      "bytes": 1372187,
+      "sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578",
+      "operation": "Unchanged screenshot copy"
+    }
+  ],
+  "village_image_association": {
+    "web_image": "assets/village.jpg",
+    "web_image_sha256": "b80e242a45f890464e19905b364415609899a57a71a0c14995d661d4f0ff5eeb",
+    "source_png": "gpt-image-analyser-to-vrpl-generator-json-end-king-arthur-castle-of-camelot-river-to-village-pass-one-2880.png",
+    "source_png_sha256": "b1650a3a4b4d6acd2137168b99139d79c00aee18f9511222c7f3e8d7f315322d",
+    "embedded_workflow_sha256": "9496470141f87503af0f502aa6a9c3aa8915510939dbe9b70cad8a3935e246e5",
+    "root_nodes": 41,
+    "association_method": "Visual image match supported by a 48 by 48 RGB comparison; mean absolute channel difference 0.1347 on a 0 to 255 scale.",
+    "capture_method": "Reopened the UI graph stored in the source PNG workflow metadata in ComfyUI. Changed viewport only; did not queue a render.",
+    "visible_task_node": 667,
+    "visible_identity_node": 670,
+    "visible_continuity_node": 669,
+    "visible_detail_node": 677,
+    "limitation": "The graph is embedded configuration accompanying this image, not a per-node execution trace. Character captures illustrate related workflows, not the origin of all composition assets."
+  }
+}
