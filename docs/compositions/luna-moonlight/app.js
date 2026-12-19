@@ -7,6 +7,7 @@
  const portable = Object.keys(pack).length > 0;
  const escape = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const imageIds = Object.keys(data.media).filter(id=>data.media[id].kind==='image');
+ const dossierIds = new Set([data.lunaViews,data.echoViews,data.jbotViews,data.redeyeViews].flatMap(views=>Object.values(views).flat()));
  const initial = {theme:'dark',page:0,mode:'page',read:[],pins:[],choice:'',studioDone:false,sequence:[{image:'city',text:'Arcade Avenue / District 2137.'},{image:'quiet',text:"Companion Protocol / conflicting directives."},{image:'daylab',text:"KeyMatics / engineering and field support."}],gameWon:false};
  let saved = {};
  try {saved=JSON.parse(localStorage.getItem('viperontext-district-2137-v1')||'{}');} catch { /* Browser storage may be unavailable. */ }
@@ -58,16 +59,17 @@
   const tabs=$(`#${name}-tabs`),gallery=$(`#${name}-dossier`);
   const render=group=>{
    tabs.innerHTML=Object.keys(views).map(label=>`<button data-dossier-group="${escape(label)}" aria-pressed="${label===group}">${escape(label)}</button>`).join('');
-   gallery.innerHTML=views[group].map(id=>`<figure class="luna-view"><button data-enlarge="${id}" aria-label="Inspect ${escape(data.media[id].title)}">${img(id)}<span class="enlarge-mark">↗</span></button><figcaption>${escape(data.media[id].title)}</figcaption></figure>`).join('');hydrate(gallery);
+   gallery.innerHTML=views[group].map(id=>`<figure class="luna-view"><button data-enlarge="${id}" aria-label="Inspect ${escape(data.media[id].title)}">${img(id,'',name==='redeye')}<span class="enlarge-mark">↗</span></button><figcaption>${escape(data.media[id].title)}</figcaption></figure>`).join('');hydrate(gallery);
   };
   tabs.addEventListener('click',e=>{const b=e.target.closest('[data-dossier-group]');if(b)render(b.dataset.dossierGroup);});render(Object.keys(views)[0]);
  }
- mountDossier('luna',data.lunaViews);mountDossier('echo',data.echoViews);mountDossier('jbot',data.jbotViews);
+ mountDossier('luna',data.lunaViews);mountDossier('echo',data.echoViews);mountDossier('jbot',data.jbotViews);mountDossier('redeye',data.redeyeViews);
  const dialog=$('#image-dialog');
- const openImage=id=>{const m=data.media[id];$('#dialog-content').innerHTML=`<img class="dialog-image" src="${mediaURL(m.src)}" alt="${escape(m.title)}"><p class="dialog-caption">${escape(m.title)}</p><p class="dialog-source">Source : ${escape(m.source)}</p>`;dialog.showModal();};
+ const openImage=id=>{const m=data.media[id];$('#dialog-content').innerHTML=`<div class="image-tools" role="group" aria-label="Image magnification"><button data-image-scale="fit" aria-pressed="true">Fit image</button><button data-image-scale="native" aria-pressed="false" aria-label="View at native image size">100%</button></div><div class="image-viewport"><img class="dialog-image" src="${mediaURL(m.src)}" alt="${escape(m.title)}"></div><p class="dialog-caption">${escape(m.title)}</p><p class="dialog-source">Source: ${escape(m.source)}</p>`;dialog.showModal();};
+ dialog.addEventListener('click',e=>{const b=e.target.closest('[data-image-scale]');if(!b)return;const viewport=$('.image-viewport',dialog);viewport.classList.toggle('is-native',b.dataset.imageScale==='native');viewport.scrollTo(0,0);$$('[data-image-scale]',dialog).forEach(button=>button.setAttribute('aria-pressed',String(button===b)));});
  document.addEventListener('click',e=>{const b=e.target.closest('[data-enlarge]');if(b)openImage(b.dataset.enlarge);});
  $('.dialog-close').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog&&!(e.clientX>=dialog.getBoundingClientRect().left&&e.clientX<=dialog.getBoundingClientRect().right&&e.clientY>=dialog.getBoundingClientRect().top&&e.clientY<=dialog.getBoundingClientRect().bottom))dialog.close();});
- function renderArchive(){const query=$('#asset-search').value.toLocaleLowerCase('fr');const category=$('#asset-filter').value;const ids=imageIds.filter(id=>{const m=data.media[id];return(category==='all'||m.category===category)&&`${m.title} ${m.category}`.toLocaleLowerCase('fr').includes(query);});$('#archive-count').textContent=`${ids.length} / ${imageIds.length} images · ${state.pins.length} pinned`;
+ function renderArchive(){const query=$('#asset-search').value.trim().toLocaleLowerCase('en');const category=$('#asset-filter').value;const additional=category==='additional';const ids=imageIds.filter(id=>{const m=data.media[id];return(category==='all'||additional||m.category===category)&&(!additional||query!==''||!dossierIds.has(id))&&`${m.title} ${m.category}`.toLocaleLowerCase('en').includes(query);});$('#archive-count').textContent=`${ids.length} / ${imageIds.length} images · ${state.pins.length} pinned`;
   $('#archive').innerHTML=ids.map(id=>{const m=data.media[id];return `<article class="asset-card"><button class="asset-open" data-enlarge="${id}" aria-label="Open ${escape(m.title)}">${img(id,'',true)}</button><h3>${escape(m.title)}</h3><p class="small">${escape(m.category)}</p><button class="pin" data-pin="${id}" aria-pressed="${state.pins.includes(id)}">${state.pins.includes(id)?"✓ Pinned":"Pin to compare"}</button></article>`;}).join('');
   $('#pin-count').textContent=`${state.pins.length} / 2`;$('#compare').disabled=state.pins.length!==2;hydrate($('#archive'));
  }

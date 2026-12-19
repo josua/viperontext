@@ -20,26 +20,6 @@
     "bytes": 732229
   },
   {
-    "path": "assets/avenue-thumb.jpg",
-    "source_composition": "luna-moonlight",
-    "source_filename": "avenue-thumb.jpg",
-    "source_sha256": "69d38bb05ecf9b80cedd39aee492727a887b020709475d23b988eefad20f39fd",
-    "source_bytes": 56437,
-    "operation": "Unchanged media copy",
-    "sha256": "69d38bb05ecf9b80cedd39aee492727a887b020709475d23b988eefad20f39fd",
-    "bytes": 56437
-  },
-  {
-    "path": "assets/avenue.jpg",
-    "source_composition": "luna-moonlight",
-    "source_filename": "avenue.jpg",
-    "source_sha256": "b3e2463dbc14dc859ec4fed5d6b265566a12c82645ab451641d2f8c86d36fb27",
-    "source_bytes": 641861,
-    "operation": "Unchanged media copy",
-    "sha256": "b3e2463dbc14dc859ec4fed5d6b265566a12c82645ab451641d2f8c86d36fb27",
-    "bytes": 641861
-  },
-  {
     "path": "assets/call-thumb.jpg",
     "source_composition": "luna-moonlight",
     "source_filename": "call-thumb.jpg",
@@ -1846,5 +1826,149 @@
     "bytes": 286432,
     "width": 960,
     "height": 960
+  },
+  {
+    "path": "assets/redeye-district-core.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 9.10.png",
+    "source_sha256": "d833eee1d66183001e404f9b90b4e937013c666a7e0535e2e7e50b60b92e612d",
+    "source_bytes": 21725244,
+    "operation": "WebP quality 96; full source framing retained; native 4096 x 4096 definition; embedded metadata omitted; original PNG unchanged",
+    "sha256": "d3bf557667b812e7bc7b2d77d433f056d2bcdacb0be66aa92dd4eb55102ab261",
+    "bytes": 3032734,
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "path": "assets/redeye-district-core-thumb.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 9.10.png",
+    "source_sha256": "d833eee1d66183001e404f9b90b4e937013c666a7e0535e2e7e50b60b92e612d",
+    "source_bytes": 21725244,
+    "operation": "WebP quality 88; full source framing retained; 768 x 768 preview, Lanczos downsampling; embedded metadata omitted; original PNG unchanged",
+    "sha256": "4dc4ad145dac82a956696d8e7c0635ebbcb1a7578c4e76f54402ad500af6396a",
+    "bytes": 163860,
+    "width": 768,
+    "height": 768
+  },
+  {
+    "path": "assets/redeye-core-tower-hub.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 1.4.png",
+    "source_sha256": "13aa332c9ec603de835e22fab9b37ebfcc75526c9b251fa5768985b50213823d",
+    "source_bytes": 22654303,
+    "operation": "WebP quality 96; full source framing retained; native 4096 x 4096 definition; embedded metadata omitted; original PNG unchanged",
+    "sha256": "ad373791d47b645d111a4aaabbdde06193ead5c6444c6986a7a3da764b98ee98",
+    "bytes": 3078784,
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "path": "assets/redeye-core-tower-hub-thumb.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 1.4.png",
+    "source_sha256": "13aa332c9ec603de835e22fab9b37ebfcc75526c9b251fa5768985b50213823d",
+    "source_bytes": 22654303,
+    "operation": "WebP quality 88; full source framing retained; 768 x 768 preview, Lanczos downsampling; embedded metadata omitted; original PNG unchanged",
+    "sha256": "323a224d934eb7be4672008b0b0bfc9609a337f36d03ee7a6ddac53ae8b9c1e0",
+    "bytes": 173292,
+    "width": 768,
+    "height": 768
+  },
+  {
+    "path": "assets/redeye-urban-core.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 3.8.png",
+    "source_sha256": "ed4a747e9205a8827fdb721eaf98ccfd1c7dcf1d4f38e7c77f771cda8279dbc6",
+    "source_bytes": 22367096,
+    "operation": "WebP quality 96; full source framing retained; native 4096 x 4096 definition; embedded metadata omitted; original PNG unchanged",
+    "sha256": "e1623d58a766d4ef528e09110772ffc575d6f75590854a92feec729e49079ea6",
+    "bytes": 3241440,
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "path": "assets/redeye-urban-core-thumb.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 3.8.png",
+    "source_sha256": "ed4a747e9205a8827fdb721eaf98ccfd1c7dcf1d4f38e7c77f771cda8279dbc6",
+    "source_bytes": 22367096,
+    "operation": "WebP quality 88; full source framing retained; 768 x 768 preview, Lanczos downsampling; embedded metadata omitted; original PNG unchanged",
+    "sha256": "baa6f1e7894abc2e28c23b789b3be2394a86112faeb81d2547f3cb4b379b788d",
+    "bytes": 176422,
+    "width": 768,
+    "height": 768
+  },
+  {
+    "path": "assets/redeye-industrial-hub.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 5.9.png",
+    "source_sha256": "6af60f678ca58a662743dcc5c772c24392391809bd43858bf2b84c0f55f8621a",
+    "source_bytes": 22284746,
+    "operation": "WebP quality 96; full source framing retained; native 4096 x 4096 definition; embedded metadata omitted; original PNG unchanged",
+    "sha256": "b0428adff9dbb37b3c33ace0ac0e919d77b532e02601116aabc03888cbcc12de",
+    "bytes": 3163012,
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "path": "assets/redeye-industrial-hub-thumb.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 5.9.png",
+    "source_sha256": "6af60f678ca58a662743dcc5c772c24392391809bd43858bf2b84c0f55f8621a",
+    "source_bytes": 22284746,
+    "operation": "WebP quality 88; full source framing retained; 768 x 768 preview, Lanczos downsampling; embedded metadata omitted; original PNG unchanged",
+    "sha256": "47926f65452a8ebe16a0a4896fe32396393f70724d690dedbfcecbdeadece9d4",
+    "bytes": 185412,
+    "width": 768,
+    "height": 768
+  },
+  {
+    "path": "assets/redeye-maintenance-mech.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 8.6.png",
+    "source_sha256": "cc59f8a724e5a923c3696650d12f4049d7e7dcb62813410beea309e4369d0fc0",
+    "source_bytes": 21846024,
+    "operation": "WebP quality 96; full source framing retained; native 4096 x 4096 definition; embedded metadata omitted; original PNG unchanged",
+    "sha256": "0d018cb7e064739b821f58c5b0b59c1ce4f5bde846e59bd8601d895625ec682e",
+    "bytes": 2915778,
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "path": "assets/redeye-maintenance-mech-thumb.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 8.6.png",
+    "source_sha256": "cc59f8a724e5a923c3696650d12f4049d7e7dcb62813410beea309e4369d0fc0",
+    "source_bytes": 21846024,
+    "operation": "WebP quality 88; full source framing retained; 768 x 768 preview, Lanczos downsampling; embedded metadata omitted; original PNG unchanged",
+    "sha256": "c48b9adadeb62d0b69171dbfceef2a6f161c768aab6b6dae563c6eac70c21de3",
+    "bytes": 175776,
+    "width": 768,
+    "height": 768
+  },
+  {
+    "path": "assets/redeye-air-traffic.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 9.4.png",
+    "source_sha256": "e513bc81e26b4a8d537aab9eb15545a44b71721f3c70cf4c6ab00e6df469b2ce",
+    "source_bytes": 23504130,
+    "operation": "WebP quality 96; full source framing retained; native 4096 x 4096 definition; embedded metadata omitted; original PNG unchanged",
+    "sha256": "ca05841d2deae962226c78330f10395917f659634766bf4ee04f19c11be6e112",
+    "bytes": 3641972,
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "path": "assets/redeye-air-traffic-thumb.webp",
+    "source_collection": "Dark Faction RedEye Corporation",
+    "source_filename": "Dark RedEye Faction 9.4.png",
+    "source_sha256": "e513bc81e26b4a8d537aab9eb15545a44b71721f3c70cf4c6ab00e6df469b2ce",
+    "source_bytes": 23504130,
+    "operation": "WebP quality 88; full source framing retained; 768 x 768 preview, Lanczos downsampling; embedded metadata omitted; original PNG unchanged",
+    "sha256": "f7b9780b8c8b25b6a10a0c1e0383d01ba68647048161f49f7934b11db54cb5a6",
+    "bytes": 193090,
+    "width": 768,
+    "height": 768
   }
 ]

@@ -17,6 +17,23 @@ in portable HTML exports. Original source MP4s remain unchanged outside the
 repository; attached cover images and embedded metadata are omitted from the
 web video copies.
 
+Six illustrated RedEye views extend the faction section, grouped into Optical
+cores and Hubs and operations. Each uses a 768 × 768 WebP preview and a native
+4096 × 4096 WebP inspection copy (quality 96), preserving the full PNG framing.
+The image reader offers Fit image and 100% modes with scrolling at native size.
+The six original PNGs remain unchanged outside the repository.
+
+The archive opens on seven additional district views instead of repeating the
+character and faction dossiers. Search covers all seventy-five images; All
+collections and the category filters retain access to every reference, pinning,
+comparison and storyboard selection. The unrelated photorealistic avenue has
+been removed from this edition and its portable exports; the original source
+collection is untouched.
+
+The Frosted Core skeleton source is itself clipped at the side panels and lower
+legs. The reader shows the entire available source frame without further
+cropping; a complete original is needed to restore content beyond those edges.
+
 The [composition guide](../../compositions.md#luna-moonlight--district-2137)
 connects the work to urban restyling, character continuity and selected-camera
 instruction patterns. The public prompts are not exact generation logs for

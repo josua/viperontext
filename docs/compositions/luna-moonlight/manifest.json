@@ -3,22 +3,12 @@
   "title": "DISTRICT 2137",
   "subtitle": "The Signal That Endures",
   "mediaCount": {
-    "images": 70,
+    "images": 75,
     "videos": 18
   },
   "chapters": 3,
   "panels": 18,
   "files": [
-    {
-      "path": "assets/avenue-thumb.jpg",
-      "bytes": 56437,
-      "sha256": "69d38bb05ecf9b80cedd39aee492727a887b020709475d23b988eefad20f39fd"
-    },
-    {
-      "path": "assets/avenue.jpg",
-      "bytes": 641861,
-      "sha256": "b3e2463dbc14dc859ec4fed5d6b265566a12c82645ab451641d2f8c86d36fb27"
-    },
     {
       "path": "assets/call-thumb.jpg",
       "bytes": 65258,
@@ -798,6 +788,66 @@
       "path": "assets/recon.jpg",
       "bytes": 855738,
       "sha256": "266cfad83bbe36e8dc30e30b7ff5ca10d9abe69dd3f09d3d641115798749f9e4"
+    },
+    {
+      "path": "assets/redeye-air-traffic-thumb.webp",
+      "bytes": 193090,
+      "sha256": "f7b9780b8c8b25b6a10a0c1e0383d01ba68647048161f49f7934b11db54cb5a6"
+    },
+    {
+      "path": "assets/redeye-air-traffic.webp",
+      "bytes": 3641972,
+      "sha256": "ca05841d2deae962226c78330f10395917f659634766bf4ee04f19c11be6e112"
+    },
+    {
+      "path": "assets/redeye-core-tower-hub-thumb.webp",
+      "bytes": 173292,
+      "sha256": "323a224d934eb7be4672008b0b0bfc9609a337f36d03ee7a6ddac53ae8b9c1e0"
+    },
+    {
+      "path": "assets/redeye-core-tower-hub.webp",
+      "bytes": 3078784,
+      "sha256": "ad373791d47b645d111a4aaabbdde06193ead5c6444c6986a7a3da764b98ee98"
+    },
+    {
+      "path": "assets/redeye-district-core-thumb.webp",
+      "bytes": 163860,
+      "sha256": "4dc4ad145dac82a956696d8e7c0635ebbcb1a7578c4e76f54402ad500af6396a"
+    },
+    {
+      "path": "assets/redeye-district-core.webp",
+      "bytes": 3032734,
+      "sha256": "d3bf557667b812e7bc7b2d77d433f056d2bcdacb0be66aa92dd4eb55102ab261"
+    },
+    {
+      "path": "assets/redeye-industrial-hub-thumb.webp",
+      "bytes": 185412,
+      "sha256": "47926f65452a8ebe16a0a4896fe32396393f70724d690dedbfcecbdeadece9d4"
+    },
+    {
+      "path": "assets/redeye-industrial-hub.webp",
+      "bytes": 3163012,
+      "sha256": "b0428adff9dbb37b3c33ace0ac0e919d77b532e02601116aabc03888cbcc12de"
+    },
+    {
+      "path": "assets/redeye-maintenance-mech-thumb.webp",
+      "bytes": 175776,
+      "sha256": "c48b9adadeb62d0b69171dbfceef2a6f161c768aab6b6dae563c6eac70c21de3"
+    },
+    {
+      "path": "assets/redeye-maintenance-mech.webp",
+      "bytes": 2915778,
+      "sha256": "0d018cb7e064739b821f58c5b0b59c1ce4f5bde846e59bd8601d895625ec682e"
+    },
+    {
+      "path": "assets/redeye-urban-core-thumb.webp",
+      "bytes": 176422,
+      "sha256": "baa6f1e7894abc2e28c23b789b3be2394a86112faeb81d2547f3cb4b379b788d"
+    },
+    {
+      "path": "assets/redeye-urban-core.webp",
+      "bytes": 3241440,
+      "sha256": "e1623d58a766d4ef528e09110772ffc575d6f75590854a92feec729e49079ea6"
     },
     {
       "path": "assets/retro-thumb.jpg",

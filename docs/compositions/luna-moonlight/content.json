@@ -23,14 +23,6 @@
       "source": "Clean View of Retro Cyber City.png",
       "kind": "image"
     },
-    "avenue": {
-      "src": "assets/avenue.jpg",
-      "thumb": "assets/avenue-thumb.jpg",
-      "title": "The avenue and its perspective lines",
-      "category": "City",
-      "source": "Dystopian City Skyline by Philippe Jos.png",
-      "kind": "image"
-    },
     "luna": {
       "src": "assets/luna.jpg",
       "thumb": "assets/luna-thumb.jpg",
@@ -549,6 +541,54 @@
       "title": "Core Tower Hub",
       "category": "RedEye",
       "source": "Dark RedEye Faction 10.0.jpg",
+      "kind": "image"
+    },
+    "redeye-district-core": {
+      "src": "assets/redeye-district-core.webp",
+      "thumb": "assets/redeye-district-core-thumb.webp",
+      "title": "Optical Core / rain over the district",
+      "category": "RedEye",
+      "source": "Dark RedEye Faction 9.10.png",
+      "kind": "image"
+    },
+    "redeye-core-tower-hub": {
+      "src": "assets/redeye-core-tower-hub.webp",
+      "thumb": "assets/redeye-core-tower-hub-thumb.webp",
+      "title": "Core Tower Hub / service platform",
+      "category": "RedEye",
+      "source": "Dark RedEye Faction 1.4.png",
+      "kind": "image"
+    },
+    "redeye-urban-core": {
+      "src": "assets/redeye-urban-core.webp",
+      "thumb": "assets/redeye-urban-core-thumb.webp",
+      "title": "Optical Core / the elevated approach",
+      "category": "RedEye",
+      "source": "Dark RedEye Faction 3.8.png",
+      "kind": "image"
+    },
+    "redeye-industrial-hub": {
+      "src": "assets/redeye-industrial-hub.webp",
+      "thumb": "assets/redeye-industrial-hub-thumb.webp",
+      "title": "Industrial hub / suspended infrastructure",
+      "category": "RedEye",
+      "source": "Dark RedEye Faction 5.9.png",
+      "kind": "image"
+    },
+    "redeye-maintenance-mech": {
+      "src": "assets/redeye-maintenance-mech.webp",
+      "thumb": "assets/redeye-maintenance-mech-thumb.webp",
+      "title": "District 2137 / Mech Bay 01",
+      "category": "RedEye",
+      "source": "Dark RedEye Faction 8.6.png",
+      "kind": "image"
+    },
+    "redeye-air-traffic": {
+      "src": "assets/redeye-air-traffic.webp",
+      "thumb": "assets/redeye-air-traffic-thumb.webp",
+      "title": "Urban Grid / cores and air traffic",
+      "category": "RedEye",
+      "source": "Dark RedEye Faction 9.4.png",
       "kind": "image"
     },
     "squad": {
@@ -1143,6 +1183,18 @@
       "mgrp-servos",
       "mgrp-fusion",
       "mgrp-wheels"
+    ]
+  },
+  "redeyeViews": {
+    "Optical cores": [
+      "redeye-district-core",
+      "redeye-urban-core",
+      "redeye-industrial-hub"
+    ],
+    "Hubs and operations": [
+      "redeye-core-tower-hub",
+      "redeye-maintenance-mech",
+      "redeye-air-traffic"
     ]
   }
 }
