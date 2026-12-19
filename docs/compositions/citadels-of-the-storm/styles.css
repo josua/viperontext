@@ -239,3 +239,5 @@ body.josua{padding:0;color-scheme:dark}body.josua[data-theme=light]{color-scheme
 .character-workflow-link{display:block;margin-top:16px}
 .world-preview{display:block;width:100%;margin:0;padding:0;border:0;background:transparent;cursor:zoom-in}
 .world-preview:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.character-sheets{margin:26px 0;padding-top:22px;border-top:1px solid var(--line)}
+.character-sheet-link{display:block;margin-top:8px}

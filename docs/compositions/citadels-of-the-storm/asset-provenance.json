@@ -27,7 +27,9 @@
     "source_bytes": 250119,
     "operation": "Unchanged media copy",
     "sha256": "33348c4459aa4e93aeb9f99a477e57b82e100f1d96b159b3d245ba8030d8baa4",
-    "bytes": 250119
+    "bytes": 250119,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/balthazar-gorgath-dragon-negotiation.mp4",
@@ -47,7 +49,9 @@
     "source_bytes": 361770,
     "operation": "Unchanged media copy",
     "sha256": "1fbb642f0cd56ab4f4cbdf14bc7139588105c922338c400c71f65756a7071da9",
-    "bytes": 361770
+    "bytes": 361770,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/balthazar-gorgath-hydra-dragon-treasure.mp4",
@@ -67,7 +71,9 @@
     "source_bytes": 82161,
     "operation": "Unchanged media copy",
     "sha256": "ac344ea4d2309720f6ceb1d0b78878a21c70c98ab8cbecce06bec1edd32f211b",
-    "bytes": 82161
+    "bytes": 82161,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/balthazar-gorgath-hydra-fly-through.mp4",
@@ -87,7 +93,9 @@
     "source_bytes": 821449,
     "operation": "Unchanged media copy",
     "sha256": "71c0c1956c2aed77f52303eebbae04d4ef74078f183233f90af4859e529778fb",
-    "bytes": 821449
+    "bytes": 821449,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/camelot-castle-josua.jpg",
@@ -97,7 +105,9 @@
     "source_bytes": 1045655,
     "operation": "Unchanged media copy",
     "sha256": "220ca7ea00dfd40cc91d209c3cbafea5b322c000f483eb2a31ded0adf01e2a7f",
-    "bytes": 1045655
+    "bytes": 1045655,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/camelot-pass-one.jpg",
@@ -107,7 +117,9 @@
     "source_bytes": 695676,
     "operation": "Unchanged media copy",
     "sha256": "8912892c4a279ea905b3b6897bb9c0edbc9e878e23d39be9d8810bf44986ad0a",
-    "bytes": 695676
+    "bytes": 695676,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/camelot-pass-three.jpg",
@@ -117,7 +129,9 @@
     "source_bytes": 747116,
     "operation": "Unchanged media copy",
     "sha256": "700cd8cf566290783935cc2a8e92d89b8ec6c50d099e78b4a5757de485bddd3e",
-    "bytes": 747116
+    "bytes": 747116,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/camelot-pass-two.jpg",
@@ -127,7 +141,9 @@
     "source_bytes": 706601,
     "operation": "Unchanged media copy",
     "sha256": "77d959a51311ba657b65877cf67d3e278e6edb4ccb1f933f59f02e2990dde1f8",
-    "bytes": 706601
+    "bytes": 706601,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-ao-gemini.jpg",
@@ -137,7 +153,9 @@
     "source_bytes": 298373,
     "operation": "Unchanged media copy",
     "sha256": "6999af980bee8e742f984e56f14e1930f61f568b0a5b6396e8f6ab0dee4ade60",
-    "bytes": 298373
+    "bytes": 298373,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-ao-grok.jpg",
@@ -147,7 +165,9 @@
     "source_bytes": 512632,
     "operation": "Unchanged media copy",
     "sha256": "e18c2a9ac0642887191e4d99559090b6fa4d2e9f32832deb4e5cc9c9b2207573",
-    "bytes": 512632
+    "bytes": 512632,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-explode.mp4",
@@ -167,7 +187,9 @@
     "source_bytes": 652630,
     "operation": "Unchanged media copy",
     "sha256": "e52aaa226f26fe08effa914c837f0c5f1b84d1cdfbffc9d6f4e0f5f71a55cfc4",
-    "bytes": 652630
+    "bytes": 652630,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-final-gpt.jpg",
@@ -177,7 +199,9 @@
     "source_bytes": 914989,
     "operation": "Unchanged media copy",
     "sha256": "cda98d44d969e1692230d8ea1ff9cb8a2226015d3490b9786af7bcdaf53ce706",
-    "bytes": 914989
+    "bytes": 914989,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-final-grok.jpg",
@@ -187,7 +211,9 @@
     "source_bytes": 693977,
     "operation": "Unchanged media copy",
     "sha256": "09983ddf01516079269858ee35d96aa117ed83e9ea6c33a14c6617376b4f6dff",
-    "bytes": 693977
+    "bytes": 693977,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-six-gemini.jpg",
@@ -197,7 +223,9 @@
     "source_bytes": 454507,
     "operation": "Unchanged media copy",
     "sha256": "94e71cf7c63abba94ac006f8585bd48d19ccd0653821fb5e69e90d6fcb876506",
-    "bytes": 454507
+    "bytes": 454507,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-six-gpt.jpg",
@@ -207,7 +235,9 @@
     "source_bytes": 818296,
     "operation": "Unchanged media copy",
     "sha256": "2421b59af87ee31ffe1606f5c670929840b726dbda7db032122e3b44ec573ee8",
-    "bytes": 818296
+    "bytes": 818296,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-six-grok.jpg",
@@ -217,7 +247,9 @@
     "source_bytes": 718283,
     "operation": "Unchanged media copy",
     "sha256": "060e7e6b96a832f10cf63092c0a14aeb980ccc3514ee4ee97d2c739042f021e2",
-    "bytes": 718283
+    "bytes": 718283,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-white-gemini.jpg",
@@ -227,7 +259,9 @@
     "source_bytes": 658121,
     "operation": "Unchanged media copy",
     "sha256": "b0ae731f6bcf3d64d2163f2139334c8f36aa45aba2006573cb7505f5974de986",
-    "bytes": 658121
+    "bytes": 658121,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle-white-grok.jpg",
@@ -237,7 +271,9 @@
     "source_bytes": 622816,
     "operation": "Unchanged media copy",
     "sha256": "ca27b877855ebd3a794cd8f66ce1c393246723420bdd140df150f7ed8187a337",
-    "bytes": 622816
+    "bytes": 622816,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/castle.jpg",
@@ -257,7 +293,9 @@
     "source_bytes": 386069,
     "operation": "Unchanged media copy",
     "sha256": "4344a262ce11dbd0a289a2caecc2dfee82b2c1805d14aa37a90730bc3309de66",
-    "bytes": 386069
+    "bytes": 386069,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/catapult-gemini.jpg",
@@ -267,7 +305,9 @@
     "source_bytes": 469324,
     "operation": "Unchanged media copy",
     "sha256": "7e61bc5a87e4a2bbfc6694b3410266dd7be9293d2413dc6c14fd7c00f53e9eeb",
-    "bytes": 469324
+    "bytes": 469324,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/catapult-gpt.jpg",
@@ -277,7 +317,9 @@
     "source_bytes": 793982,
     "operation": "Unchanged media copy",
     "sha256": "0975bd3a5861a38d898ee3308c0e800eecb34b8730d28baa713936a802fea5a8",
-    "bytes": 793982
+    "bytes": 793982,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/catapult-grok.jpg",
@@ -287,7 +329,9 @@
     "source_bytes": 385347,
     "operation": "Unchanged media copy",
     "sha256": "e2fc4edbbbe9544c0eba8434469ee44d7e5e88b680c529f5ccd5ef9205eaffd8",
-    "bytes": 385347
+    "bytes": 385347,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/defender-dragon-alpha-color.png",
@@ -297,7 +341,9 @@
     "source_bytes": 720846,
     "operation": "Unchanged user-provided transparent PNG copy",
     "sha256": "274ab33e5800e7951f75fd1694b31c618066c7037a6218365ab5e2b584680e6b",
-    "bytes": 720846
+    "bytes": 720846,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/defender-dragon-awakened.webp",
@@ -307,7 +353,9 @@
     "source_bytes": 131886,
     "operation": "Unchanged media copy",
     "sha256": "8a1791455bf306dd61f01c9df94fdfdf64ae7016f40453f2c70e6f9fd23bf4b0",
-    "bytes": 131886
+    "bytes": 131886,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/defender-dragon.webp",
@@ -317,7 +365,9 @@
     "source_bytes": 90672,
     "operation": "Unchanged media copy",
     "sha256": "77496d66f80160a421ea9f3d58610d2e326c0995f85f77c8c75355bf0bf6eb96",
-    "bytes": 90672
+    "bytes": 90672,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/defender-knight.webp",
@@ -327,7 +377,9 @@
     "source_bytes": 154448,
     "operation": "Unchanged media copy",
     "sha256": "6c3700fba503d32cc19f42a9758889d2e806b95d7a448028cccafe5b9957629c",
-    "bytes": 154448
+    "bytes": 154448,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/negotiation-balthazar-grok.jpg",
@@ -337,7 +389,9 @@
     "source_bytes": 977057,
     "operation": "Unchanged media copy",
     "sha256": "ac9c10d11f4130c998e827569a8fb308111e4c5c48a3eecaed75e51140a7fd9d",
-    "bytes": 977057
+    "bytes": 977057,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/negotiation-city-guardian.jpg",
@@ -347,7 +401,9 @@
     "source_bytes": 850002,
     "operation": "Unchanged media copy",
     "sha256": "96e81cb519d72f0e733b49d943996c62a03977d2cccd06e2cbda758c47222839",
-    "bytes": 850002
+    "bytes": 850002,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/negotiation-dragon-gold.jpg",
@@ -357,7 +413,9 @@
     "source_bytes": 831406,
     "operation": "Unchanged media copy",
     "sha256": "85846df743b4ae2014b49f5477cc81f1c24c75d08d7298ba285599aad83a94ba",
-    "bytes": 831406
+    "bytes": 831406,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/negotiation-guardian-gemini.jpg",
@@ -367,7 +425,9 @@
     "source_bytes": 963244,
     "operation": "Unchanged media copy",
     "sha256": "87b84366219d07323413f30df0829d597ed2ef4e9bcfd2a51827c4f6e223f0b8",
-    "bytes": 963244
+    "bytes": 963244,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/negotiation-horned-guardian.jpg",
@@ -377,7 +437,9 @@
     "source_bytes": 962655,
     "operation": "Unchanged media copy",
     "sha256": "cb6120e2d96ce82ea766ebebc7ca45b77d9022189c14d8722db69a0e6c0b459a",
-    "bytes": 962655
+    "bytes": 962655,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/negotiation-stormforged.jpg",
@@ -387,7 +449,9 @@
     "source_bytes": 1033704,
     "operation": "Unchanged media copy",
     "sha256": "c0f8008a6044c9fea0335ad46d17463bd65ee4fa5f6b5ad780880b9372ec64f9",
-    "bytes": 1033704
+    "bytes": 1033704,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/plan.jpg",
@@ -407,7 +471,9 @@
     "source_bytes": 191132,
     "operation": "Unchanged media copy",
     "sha256": "055ebd81494e90213b027ef1277ba9b43d209ae6f8fef3f16bcf50b7d278c827",
-    "bytes": 191132
+    "bytes": 191132,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/raider-orc.webp",
@@ -417,7 +483,9 @@
     "source_bytes": 235320,
     "operation": "Unchanged media copy",
     "sha256": "7b2d9467120b2682bbab05f3918ab9e8b0a333108e55a9e336e555f09f65c080",
-    "bytes": 235320
+    "bytes": 235320,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/realm-01.jpg",
@@ -427,7 +495,9 @@
     "source_bytes": 409056,
     "operation": "Unchanged media copy",
     "sha256": "fb079683019441d1b419ebbad25e2cde1fab548ac55f85da83a66d311eb9aa94",
-    "bytes": 409056
+    "bytes": 409056,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/realm-02.jpg",
@@ -437,7 +507,9 @@
     "source_bytes": 400863,
     "operation": "Unchanged media copy",
     "sha256": "f968e00dda6332d691135223c25c2fce7b784306993712b62d6bef030bad6266",
-    "bytes": 400863
+    "bytes": 400863,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/realm-03.jpg",
@@ -447,7 +519,9 @@
     "source_bytes": 581040,
     "operation": "Unchanged media copy",
     "sha256": "2a457913d1e28bd1faa499bf4785b8bc051cea3cd58807f60c2fa6fbd0aa59ec",
-    "bytes": 581040
+    "bytes": 581040,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/realm-04.jpg",
@@ -457,7 +531,9 @@
     "source_bytes": 414366,
     "operation": "Unchanged media copy",
     "sha256": "99bd6b868bc000fc05e0a10b49f3aee53ba3301cbdbd176bb6f44adccfde3aa0",
-    "bytes": 414366
+    "bytes": 414366,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/trebuchet-concept.jpg",
@@ -467,7 +543,9 @@
     "source_bytes": 248639,
     "operation": "Unchanged media copy",
     "sha256": "ba749081e43b3805c6fb223df0d37b8ac33c27c3ebb15d5cc9a85fea566ce88d",
-    "bytes": 248639
+    "bytes": 248639,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/trebuchet-gemini.jpg",
@@ -477,7 +555,9 @@
     "source_bytes": 578327,
     "operation": "Unchanged media copy",
     "sha256": "0161700d23309c6ae2bc6298b1854f58718b0f38a71c28adc2f462517368b874",
-    "bytes": 578327
+    "bytes": 578327,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/trebuchet-gpt.jpg",
@@ -487,7 +567,9 @@
     "source_bytes": 906856,
     "operation": "Unchanged media copy",
     "sha256": "9b93c8a9b093ba41a6b2eae06d428203459cd770eead1f83a1418ce72ff56258",
-    "bytes": 906856
+    "bytes": 906856,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/trebuchet-grok.jpg",
@@ -497,7 +579,9 @@
     "source_bytes": 558235,
     "operation": "Unchanged media copy",
     "sha256": "be3a092e73227a92378b8aa974439af0f43e015ccd30fb4f0a2e7021e3ff7f82",
-    "bytes": 558235
+    "bytes": 558235,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/village-balthazar.jpg",
@@ -507,7 +591,9 @@
     "source_bytes": 613226,
     "operation": "Unchanged media copy",
     "sha256": "0a2b3032d21fcaf466cd17910ee73bc18c61be4865b1bb98cbfc76d6ce378745",
-    "bytes": 613226
+    "bytes": 613226,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/village-guardian.jpg",
@@ -517,7 +603,9 @@
     "source_bytes": 711422,
     "operation": "Unchanged media copy",
     "sha256": "07eb2bd8fc1502cc75a5d89102ed113f479ec4136d1561ed04e0eb1966fd098b",
-    "bytes": 711422
+    "bytes": 711422,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/village-hydra-grok.jpg",
@@ -527,7 +615,9 @@
     "source_bytes": 673245,
     "operation": "Unchanged media copy",
     "sha256": "a55bf158f08e159963216a5defc980d314239cc5da98487427c09e304a39d6cf",
-    "bytes": 673245
+    "bytes": 673245,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/village-hydra-mount.jpg",
@@ -537,7 +627,9 @@
     "source_bytes": 692182,
     "operation": "Unchanged media copy",
     "sha256": "ca9bb1d98d376257d62f4e57b079043a3ee2fa91ba1fb781b24686798c706b7b",
-    "bytes": 692182
+    "bytes": 692182,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/village-snow.jpg",
@@ -547,7 +639,9 @@
     "source_bytes": 582271,
     "operation": "Unchanged media copy",
     "sha256": "031585e7aaa25003f855efa7db544f9b6bd14bc68062b2b58627a350ac67d628",
-    "bytes": 582271
+    "bytes": 582271,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/village.jpg",
@@ -577,7 +671,9 @@
     "source_bytes": 518507,
     "operation": "Unchanged screenshot copy",
     "sha256": "0b95e0423baed5983289eab48f4d20036af7bf8dde62ddf81a9cc3367e26a2e3",
-    "bytes": 518507
+    "bytes": 518507,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-reference-to-vrpl.png",
@@ -587,7 +683,9 @@
     "source_bytes": 1418542,
     "operation": "Unchanged screenshot copy",
     "sha256": "a005b27c2ea6b5c8321c0788d228590506da7e4ed27f42118b535e326bc2d950",
-    "bytes": 1418542
+    "bytes": 1418542,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-prompt-to-image-model.png",
@@ -597,7 +695,9 @@
     "source_bytes": 1413617,
     "operation": "Unchanged screenshot copy",
     "sha256": "6e73e260a5119038f4cfa433e8f5959ff1b7af8d15b661e6316dcba6f8202c55",
-    "bytes": 1413617
+    "bytes": 1413617,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-isometric-graphic-variations.png",
@@ -607,7 +707,9 @@
     "source_bytes": 1516172,
     "operation": "Unchanged screenshot copy",
     "sha256": "b2baa98ebdb6087bc72cb50bd8158f2583fd56ed39114c8a388b2100725ec2fb",
-    "bytes": 1516172
+    "bytes": 1516172,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-orthographic-character-views.png",
@@ -617,7 +719,9 @@
     "source_bytes": 3252186,
     "operation": "Unchanged screenshot copy",
     "sha256": "c5be95c157ceda2efed1641b0cd96f70fdd1ab255dab4d394db65ee2256ed134",
-    "bytes": 3252186
+    "bytes": 3252186,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-dragon-knight-render-study.png",
@@ -627,7 +731,9 @@
     "source_bytes": 1372187,
     "operation": "Unchanged screenshot copy",
     "sha256": "d81a00575585b34bf6e4cb8aaf0062e0ff0128600f5b0d3729bda1109fac0578",
-    "bytes": 1372187
+    "bytes": 1372187,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-image-variations.png",
@@ -637,7 +743,9 @@
     "source_bytes": 2207943,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "6303e39497355cf900ae54c1bff004cd24ab21df50b31fc9208840036d0accf5",
-    "bytes": 2207943
+    "bytes": 2207943,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-pose-camera-blocks.png",
@@ -647,7 +755,9 @@
     "source_bytes": 1246065,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "8811f7eea67fabd9d40c226d381cebe107ef3f4448aeee79813b361ebbb4014c",
-    "bytes": 1246065
+    "bytes": 1246065,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-view-routing.png",
@@ -657,7 +767,9 @@
     "source_bytes": 1323541,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "89e4eff2cf2fc1b483321a8d0ba7484d8a11adb4ff6b71c9128d2d1df11e6e53",
-    "bytes": 1323541
+    "bytes": 1323541,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-intent-analysis.png",
@@ -667,7 +779,9 @@
     "source_bytes": 942285,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "3b573675409865621ad36c676cba583c14f3eca00f8b9a88e43e06dc77d76632",
-    "bytes": 942285
+    "bytes": 942285,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-profile-generation.png",
@@ -677,7 +791,9 @@
     "source_bytes": 898966,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "a7709e9b923acc1d109dae1ed0026a3b5125113116e68bb7f49daac6035fb253",
-    "bytes": 898966
+    "bytes": 898966,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-meshy-pbr.png",
@@ -687,7 +803,9 @@
     "source_bytes": 1231926,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "2620debcaf40532361bfdfc0d330e63a288a133dd7b4cff141518631d3280f2a",
-    "bytes": 1231926
+    "bytes": 1231926,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-pbr-outputs.png",
@@ -697,7 +815,9 @@
     "source_bytes": 562752,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "39dd2371cbdb0b7bf95e70eaaf5a8c52bec1c94c7a06b6108f4ed939cfe4910d",
-    "bytes": 562752
+    "bytes": 562752,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-goblin-mesh-inspection.png",
@@ -707,7 +827,9 @@
     "source_bytes": 4526966,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "248b5d13bccf5faa7ed454471a17953db7d50c73bef666ac3d6ff24942745ba1",
-    "bytes": 4526966
+    "bytes": 4526966,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-orc-multi-image-to-3d.png",
@@ -717,7 +839,9 @@
     "source_bytes": 1371416,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "ef3b1f93a81539ffa0494d62f681dd7ea85092028f6b97b80907caa18627981d",
-    "bytes": 1371416
+    "bytes": 1371416,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   },
   {
     "path": "assets/workflow-orc-mesh-inspection.png",
@@ -727,6 +851,540 @@
     "source_bytes": 5412818,
     "operation": "Unchanged user-selected screenshot copy",
     "sha256": "a5057033dca1383915ae250639053d8d124b7fb9bf23d832ca10093084330750",
-    "bytes": 5412818
+    "bytes": 5412818,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-goblin-color.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Gobelin Warrior - Character Sheet 01.png",
+    "source_sha256": "3f366538e6678c31389115da6c7af908f97627b8e3d19b2324abed74907fa22c",
+    "source_bytes": 23243309,
+    "operation": "WebP delivery copy; quality 96; 4096 x 4096; no upscaling; embedded generation metadata omitted",
+    "sha256": "4031623f6e090ddab283b04cf094128bffd262b784fc1698462b806d643acff7",
+    "bytes": 3728790,
+    "width": 4096,
+    "height": 4096,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-goblin-color-preview.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Gobelin Warrior - Character Sheet 01.png",
+    "source_sha256": "3f366538e6678c31389115da6c7af908f97627b8e3d19b2324abed74907fa22c",
+    "source_bytes": 23243309,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "aa81fd2d3edb2ee1d1780022a1882de031fd9882a27081d08a78b59ae2ea578f",
+    "bytes": 468690,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-goblin-pencil.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Gobelin Warrior - Character Sheet - Pencil Sketch.png",
+    "source_sha256": "8a46e7300954a8db4ca76afe8f89db0c92a646ec72c227fcf471c042d347a575",
+    "source_bytes": 25211047,
+    "operation": "WebP delivery copy; quality 96; 4096 x 4096; no upscaling; embedded generation metadata omitted",
+    "sha256": "2655f71618e33ad2a4836084f039965b73d4666cbc519198b553e38e6c1da5ad",
+    "bytes": 4645532,
+    "width": 4096,
+    "height": 4096,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-goblin-pencil-preview.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Gobelin Warrior - Character Sheet - Pencil Sketch.png",
+    "source_sha256": "8a46e7300954a8db4ca76afe8f89db0c92a646ec72c227fcf471c042d347a575",
+    "source_bytes": 25211047,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "4cf3893c3671dd33c5a4d7313380ca920acfd7389f80764d22c39a920e37a206",
+    "bytes": 479326,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-orc-pencil-04.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Orc Warrior - Character Sheet - Pencil Sketch 04.png",
+    "source_sha256": "1089523c65a76f7f9d0dced0c9513506fd00769ee7797f81e42f289412155bce",
+    "source_bytes": 24052107,
+    "operation": "WebP delivery copy; quality 96; 4096 x 4096; no upscaling; embedded generation metadata omitted",
+    "sha256": "2437660320c2a1f0979e29ae8552475c7472195df6a7f1252baa38e1f7c85654",
+    "bytes": 4081436,
+    "width": 4096,
+    "height": 4096,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-orc-pencil-04-preview.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Orc Warrior - Character Sheet - Pencil Sketch 04.png",
+    "source_sha256": "1089523c65a76f7f9d0dced0c9513506fd00769ee7797f81e42f289412155bce",
+    "source_bytes": 24052107,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "60fcb825faeb725006406144376ac37eebdac295b6565ab5e85f7ab4e40d92bc",
+    "bytes": 480558,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-orc-pencil-10.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Orc Warrior - Character Sheet - Pencil Sketch 10.png",
+    "source_sha256": "0752d1f312ab2a986a62f5fc7be2d51df551f321873dbf7f25fa6b6c67960ace",
+    "source_bytes": 24902025,
+    "operation": "WebP delivery copy; quality 96; 4096 x 4096; no upscaling; embedded generation metadata omitted",
+    "sha256": "ddaef003c61b3b63671bd83e1d81a83bb06aa13553db229735d1467aac34d5df",
+    "bytes": 4351664,
+    "width": 4096,
+    "height": 4096,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/character-sheet-orc-pencil-10-preview.webp",
+    "source_collection": "Tirage Acrylique",
+    "source_filename": "Orc Warrior - Character Sheet - Pencil Sketch 10.png",
+    "source_sha256": "0752d1f312ab2a986a62f5fc7be2d51df551f321873dbf7f25fa6b6c67960ace",
+    "source_bytes": 24902025,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "a5e408b140f074a6775fc810bed269dc93ceb962cae3697ded43b2fcd6da518f",
+    "bytes": 525244,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-01.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "01.jpg",
+    "source_sha256": "09d37e7acd4e6857605dcfb53d651da7123d7a3bca3263ddb19808a2c530a474",
+    "source_bytes": 4262047,
+    "operation": "WebP delivery copy; quality 96; 3840 x 2143; no upscaling; embedded metadata omitted",
+    "sha256": "451cc9c0c76712b4dd4b552744cf3af5f30ea794d9fd0e4e8508c4008c7fcf0f",
+    "bytes": 2772902,
+    "width": 3840,
+    "height": 2143,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-02.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "02.jpg",
+    "source_sha256": "2701af9403eadafda1a6d6754a071148cd19fa87ab3bc428a020f311de55b929",
+    "source_bytes": 4055022,
+    "operation": "WebP delivery copy; quality 96; 3840 x 2143; no upscaling; embedded metadata omitted",
+    "sha256": "05f04928e2d15d6bfafd4aa40f25979556f826ec5c21adf0b9c51830d752dadc",
+    "bytes": 2737058,
+    "width": 3840,
+    "height": 2143,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-03.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "03.jpg",
+    "source_sha256": "179cdb8dbfd9f4881d48f3bfcebcae96f30a978d51671ea0b3364d07098ace62",
+    "source_bytes": 5958433,
+    "operation": "WebP delivery copy; quality 96; 3840 x 2143; no upscaling; embedded metadata omitted",
+    "sha256": "12867977ec51846f4a42106c2278ba99efe217f4063934fd34cdbd10f93bfb40",
+    "bytes": 3620630,
+    "width": 3840,
+    "height": 2143,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-04.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "04.jpg",
+    "source_sha256": "63116ab493cb6fc4fc4309a95518dc427f98cdefa63b30fa7a5473cf6d580a36",
+    "source_bytes": 4251879,
+    "operation": "WebP delivery copy; quality 96; 3840 x 2143; no upscaling; embedded metadata omitted",
+    "sha256": "2c8990f3b05814269681fec29558cc4c20bd8748a53d5f683d10d98c415f4577",
+    "bytes": 2822358,
+    "width": 3840,
+    "height": 2143,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-05.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "05.jpg",
+    "source_sha256": "f2067f0b9dfefa4ec58b99bf2d343077035f8783f4c7a8a48f0bf6a88bf4bb0d",
+    "source_bytes": 3992682,
+    "operation": "WebP delivery copy; quality 96; 3840 x 2143; no upscaling; embedded metadata omitted",
+    "sha256": "39e198f9ca6a724b5ce5402ace99813866c71ef74a809b3915a87b72ae4194c4",
+    "bytes": 2748338,
+    "width": 3840,
+    "height": 2143,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-05-preview.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "05.jpg",
+    "source_sha256": "f2067f0b9dfefa4ec58b99bf2d343077035f8783f4c7a8a48f0bf6a88bf4bb0d",
+    "source_bytes": 3992682,
+    "operation": "WebP delivery copy; quality 90; 1280 x 714; no upscaling; embedded metadata omitted",
+    "sha256": "2219882f8407ecab425001367d69c61fb21339ef4b9d2f0fde3481f0ca493133",
+    "bytes": 202890,
+    "width": 1280,
+    "height": 714,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-06.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "06.jpg",
+    "source_sha256": "95ea66291609ee3f73cdefd3560738ad189f326f122ceee7bee7fd62cbb4a420",
+    "source_bytes": 3957108,
+    "operation": "WebP delivery copy; quality 96; 3840 x 2143; no upscaling; embedded metadata omitted",
+    "sha256": "be8c04cf35d7d4e295ed1b8b9600d5283c3125c4ddbd27943175a6e1291e0ad5",
+    "bytes": 2642040,
+    "width": 3840,
+    "height": 2143,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-06-preview.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "06.jpg",
+    "source_sha256": "95ea66291609ee3f73cdefd3560738ad189f326f122ceee7bee7fd62cbb4a420",
+    "source_bytes": 3957108,
+    "operation": "WebP delivery copy; quality 90; 1280 x 714; no upscaling; embedded metadata omitted",
+    "sha256": "0b09819b096dbdc677bea27d7c535b7281e8a867448d3593e06c531486871c98",
+    "bytes": 202914,
+    "width": 1280,
+    "height": 714,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-07.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "07.jpg",
+    "source_sha256": "3409a088b80d97bacbc7e0e2a996a38d299033216d358d23ba02e2369c8fa2cb",
+    "source_bytes": 4968591,
+    "operation": "WebP delivery copy; quality 96; 3840 x 2143; no upscaling; embedded metadata omitted",
+    "sha256": "4c85b97292e13e761511b690aa218a49d152da2b1ccdde7819b3d0a5ea32fd15",
+    "bytes": 3363462,
+    "width": 3840,
+    "height": 2143,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/storm-landscape-07-preview.webp",
+    "source_collection": "TheFourSeasonsGamer / dota / JPEG",
+    "source_filename": "07.jpg",
+    "source_sha256": "3409a088b80d97bacbc7e0e2a996a38d299033216d358d23ba02e2369c8fa2cb",
+    "source_bytes": 4968591,
+    "operation": "WebP delivery copy; quality 90; 1280 x 714; no upscaling; embedded metadata omitted",
+    "sha256": "8f40309aeb3a7e4b6ed5d4bdf78a6f985f2dc42b40f5f430cd99593735fceec1",
+    "bytes": 268828,
+    "width": 1280,
+    "height": 714,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-product-line.webp",
+    "source_collection": "KineMatics / KeyMatics / marketing-set",
+    "source_filename": "KineMatics® product line by © KeyMatics™ brand-giga.png",
+    "source_sha256": "9f1b1f40b666225bee20c7b607587eb70a4fa48027f48d1a5e19b31ddc5ca215",
+    "source_bytes": 18908547,
+    "operation": "WebP delivery copy; quality 96; 3072 x 2048; no upscaling; embedded metadata omitted",
+    "sha256": "ab7f7efd6ee2a0efdf42cbb5097165c612ae62e605d9aca25fc28017094504be",
+    "bytes": 1113484,
+    "width": 3072,
+    "height": 2048,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-product-line-preview.webp",
+    "source_collection": "KineMatics / KeyMatics / marketing-set",
+    "source_filename": "KineMatics® product line by © KeyMatics™ brand.png",
+    "source_sha256": "e8363d3c8e14c8aa86ebe63011d27d8d70ba218e3cb813a54e8c4b986980d0bf",
+    "source_bytes": 2257630,
+    "operation": "WebP delivery copy; quality 90; 1280 x 853; no upscaling; embedded metadata omitted",
+    "sha256": "44f27c11ae993af667d2193efb6756be5ff62cbe892573130cfdef62bae03c66",
+    "bytes": 215026,
+    "width": 1280,
+    "height": 853,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-chibi-rpg-heroes.webp",
+    "source_collection": "KineMatics / KeyMatics / marketing-set",
+    "source_filename": "KineMatics RPG Charcter Pack by KeyMatics Enhanced.png",
+    "source_sha256": "787910737d4daec1da55395157656791833eb7e46b3d03fa4548a3e5671c0d30",
+    "source_bytes": 65766355,
+    "operation": "WebP delivery copy; quality 96; 9216 x 6144; no upscaling; embedded metadata omitted",
+    "sha256": "444504bd113511c96d4837f1c055a2087cf15358704b61d55516b3ad748bf215",
+    "bytes": 9718608,
+    "width": 9216,
+    "height": 6144,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-chibi-rpg-heroes-preview.webp",
+    "source_collection": "KineMatics / KeyMatics / marketing-set",
+    "source_filename": "KineMatics RPG Charcter Pack by KeyMatics Enhanced.png",
+    "source_sha256": "787910737d4daec1da55395157656791833eb7e46b3d03fa4548a3e5671c0d30",
+    "source_bytes": 65766355,
+    "operation": "WebP delivery copy; quality 90; 1280 x 853; no upscaling; embedded metadata omitted",
+    "sha256": "1e685c5b95599c862783287ed2602dcc5aa94e91515852f5a3b1f15ac245225d",
+    "bytes": 274572,
+    "width": 1280,
+    "height": 853,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-hero-lineup.webp",
+    "source_collection": "KineMatics / KeyMatics / marketing-set",
+    "source_filename": "hero-pack.png",
+    "source_sha256": "31f38e21396315fccf9b39cd6c67a72f3358351e100467d1b9940ebf4057ff2d",
+    "source_bytes": 11756453,
+    "operation": "WebP delivery copy; quality 96; 5376 x 2048; no upscaling; embedded metadata omitted; original alpha channel preserved",
+    "sha256": "74209566143c9bf69d63990280d0c5cc1d21c8f57504b1300a27275ec53c1f27",
+    "bytes": 2296004,
+    "width": 5376,
+    "height": 2048,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/kinematics-hero-lineup-preview.webp",
+    "source_collection": "KineMatics / KeyMatics / marketing-set",
+    "source_filename": "hero-pack.png",
+    "source_sha256": "31f38e21396315fccf9b39cd6c67a72f3358351e100467d1b9940ebf4057ff2d",
+    "source_bytes": 11756453,
+    "operation": "WebP delivery copy; quality 90; 1280 x 488; no upscaling; embedded metadata omitted",
+    "sha256": "a70689b24e7d0eea9755f2f37c4ca81b627b12339c6a37397d41f7253e6a5998",
+    "bytes": 200016,
+    "width": 1280,
+    "height": 488,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gpt-linework-00100.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gpt-image-analyser-to-vrpl-generator-_00100_.png",
+    "source_sha256": "0e7adc2976252877a90b8ca792840b7dbe71f75fbade1ed98529678543b72c14",
+    "source_bytes": 7734883,
+    "operation": "WebP delivery copy; quality 96; 2880 x 2880; no upscaling; embedded generation metadata omitted",
+    "sha256": "d730be66a838ec7cb4ccebd33018c102ba119473902b87c5763f79ce1b028043",
+    "bytes": 1613478,
+    "width": 2880,
+    "height": 2880,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gpt-linework-00100-preview.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gpt-image-analyser-to-vrpl-generator-_00100_.png",
+    "source_sha256": "0e7adc2976252877a90b8ca792840b7dbe71f75fbade1ed98529678543b72c14",
+    "source_bytes": 7734883,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "893dc370063b23da35af4ace32c6fa8987b5c28e3b79cb7bf6cbc5818741431b",
+    "bytes": 332232,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gemini-linework-00092.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gemini-image-analyser-to-vrpl-generator-_00092_.png",
+    "source_sha256": "6595c1b46112653267a5b1bfccb4b192ecba1a7379c70b996218d151ba431536",
+    "source_bytes": 16866831,
+    "operation": "WebP delivery copy; quality 96; 4096 x 4096; no upscaling; embedded generation metadata omitted",
+    "sha256": "58d72471426d58b6ae320464f715fd023b40a915d788b09c1ff7c0ecf7d6f5cf",
+    "bytes": 2328504,
+    "width": 4096,
+    "height": 4096,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gemini-linework-00092-preview.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gemini-image-analyser-to-vrpl-generator-_00092_.png",
+    "source_sha256": "6595c1b46112653267a5b1bfccb4b192ecba1a7379c70b996218d151ba431536",
+    "source_bytes": 16866831,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "177d5b04dd9cfd66d7b945f1ac9e195b8445e7a7b620344259def2dcf32f5352",
+    "bytes": 281834,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gemini-materials-00094.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gemini-image-analyser-to-vrpl-generator-_00094_.png",
+    "source_sha256": "5426b5614a6d68c570513b74646267a880d467a9914d2548d705e7714f85a2f9",
+    "source_bytes": 17280934,
+    "operation": "WebP delivery copy; quality 96; 4096 x 4096; no upscaling; embedded generation metadata omitted",
+    "sha256": "0c1e0ad62da0568993c04ce37abb87c96b2ea1b22886c5ff40634946fb6d4b50",
+    "bytes": 2197240,
+    "width": 4096,
+    "height": 4096,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gemini-materials-00094-preview.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gemini-image-analyser-to-vrpl-generator-_00094_.png",
+    "source_sha256": "5426b5614a6d68c570513b74646267a880d467a9914d2548d705e7714f85a2f9",
+    "source_bytes": 17280934,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "94a274aebf2b2933a6b93036912eb261a1c8a474180bc7c2177f3e03b0937696",
+    "bytes": 275592,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-grok-monochrome-00091.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "grok-image-analyser-to-vrpl-generator-2048_00091_.png",
+    "source_sha256": "ff226ac015e86cfee5eb7ff78bd5dff975669ba9597bcefd0b03b7077ec7ddbe",
+    "source_bytes": 5054084,
+    "operation": "WebP delivery copy; quality 96; 2048 x 2048; no upscaling; embedded generation metadata omitted",
+    "sha256": "d481e12fc42269b87344346b7d8d76e486d76140f66d6970b8340bd41218b41b",
+    "bytes": 334724,
+    "width": 2048,
+    "height": 2048,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-grok-monochrome-00091-preview.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "grok-image-analyser-to-vrpl-generator-2048_00091_.png",
+    "source_sha256": "ff226ac015e86cfee5eb7ff78bd5dff975669ba9597bcefd0b03b7077ec7ddbe",
+    "source_bytes": 5054084,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "b6180b150e6a0886e4a569ce02af878d5a5c786307584e5732f6e26389207a08",
+    "bytes": 127006,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gpt-monochrome-00101.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gpt-image-analyser-to-vrpl-generator-_00101_.png",
+    "source_sha256": "cac41610701346007ee262220bbb127cf089730086060e443ac3e05c3dd7d6b0",
+    "source_bytes": 8447575,
+    "operation": "WebP delivery copy; quality 96; 2880 x 2880; no upscaling; embedded generation metadata omitted",
+    "sha256": "72f92a40b7a8cd8a21bbf689d3b2e7bf1157e3e3857eba66c0bf8b5331c35033",
+    "bytes": 901590,
+    "width": 2880,
+    "height": 2880,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gpt-monochrome-00101-preview.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gpt-image-analyser-to-vrpl-generator-_00101_.png",
+    "source_sha256": "cac41610701346007ee262220bbb127cf089730086060e443ac3e05c3dd7d6b0",
+    "source_bytes": 8447575,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "074d2cd72184d5038c44126720f44408c92ffaf5ddd01eaaa7eba435562955df",
+    "bytes": 209648,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-grok-storm-00094.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "grok-image-analyser-to-vrpl-generator-2048_00094_.png",
+    "source_sha256": "29b67b0771b9c5ac101f8e69f3aaea287aadc8dc10bf3cac50911bbac7212cd5",
+    "source_bytes": 9203228,
+    "operation": "WebP delivery copy; quality 96; 2048 x 2048; no upscaling; embedded generation metadata omitted",
+    "sha256": "bc4e5e484604a8cdb16edbf4a5038526f674286002a7bc38db7bcd94ffbc6fdc",
+    "bytes": 1794158,
+    "width": 2048,
+    "height": 2048,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-grok-storm-00094-preview.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "grok-image-analyser-to-vrpl-generator-2048_00094_.png",
+    "source_sha256": "29b67b0771b9c5ac101f8e69f3aaea287aadc8dc10bf3cac50911bbac7212cd5",
+    "source_bytes": 9203228,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "47aa689e0ab2fa5da800bafa18554eff3e30d6ab98afb6d48f65acce5d0c652d",
+    "bytes": 509724,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gpt-storm-00103.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gpt-image-analyser-to-vrpl-generator-_00103_.png",
+    "source_sha256": "17aff15853dd3f00b461952220add91655fd4c0fa55baba75c3679bd9cc73f12",
+    "source_bytes": 16383900,
+    "operation": "WebP delivery copy; quality 96; 2880 x 2880; no upscaling; embedded generation metadata omitted",
+    "sha256": "64cd24b91a5e72da7e39f127461382a36e6b94fda2fdf124fa05e55eb63f436f",
+    "bytes": 3518698,
+    "width": 2880,
+    "height": 2880,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
+  },
+  {
+    "path": "assets/timber-fort-gpt-storm-00103-preview.webp",
+    "source_collection": "Isometric Framework",
+    "source_filename": "gpt-image-analyser-to-vrpl-generator-_00103_.png",
+    "source_sha256": "17aff15853dd3f00b461952220add91655fd4c0fa55baba75c3679bd9cc73f12",
+    "source_bytes": 16383900,
+    "operation": "WebP delivery copy; quality 90; 1280 x 1280; no upscaling; embedded generation metadata omitted",
+    "sha256": "3775456ff4d27e1cac2f72a88edb9e689b22d089ec58f2b6fd10b9d63de93f67",
+    "bytes": 628688,
+    "width": 1280,
+    "height": 1280,
+    "copyright": "© Philippe Jos / Retromatics",
+    "license": "All rights reserved"
   }
 ]

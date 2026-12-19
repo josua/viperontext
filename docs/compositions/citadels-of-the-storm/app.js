@@ -91,13 +91,17 @@
   let previousFocus = null;
   all('[data-enlarge]').forEach(button => button.addEventListener('click', () => {
     previousFocus = button;
+    const imageFilename = button.dataset.readableImage;
+    const readableImage = button.hasAttribute('data-workflow-capture') || Boolean(imageFilename);
     dialog.classList.toggle('dragon-portrait-view', button.id === 'dragon-portrait' && select('#awaken-dragon').getAttribute('aria-pressed') === 'false');
-    dialog.classList.toggle('workflow-capture-view', button.hasAttribute('data-workflow-capture'));
+    dialog.classList.toggle('workflow-capture-view', readableImage);
     dialog.classList.remove('capture-at-native-size');
-    select('.workflow-dialog-tools', dialog).hidden = !button.hasAttribute('data-workflow-capture');
+    select('.workflow-dialog-tools', dialog).hidden = !readableImage;
     captureZoom.setAttribute('aria-pressed', 'false');
     captureZoom.textContent = 'Read at 100%';
     select('#dialog-capture-download').href = button.dataset.enlarge;
+    select('#dialog-capture-download').download = imageFilename || 'comfyui-workflow.png';
+    select('#dialog-capture-download').textContent = imageFilename ? 'Download full-size WebP' : 'Download full-size PNG';
     select('.dialog-image-frame', dialog).scrollTo(0, 0);
     select('img', dialog).src = button.dataset.enlarge;
     select('img', dialog).alt = button.dataset.caption;
@@ -508,6 +512,7 @@
         style.textContent = css.replace(/<\/style/gi, '<\\/style');
         link.replaceWith(style);
       }
+      for (const link of all('link[rel=icon][href]', clone)) link.setAttribute('href', await inlineResource(link.getAttribute('href')));
       for (const script of all('script[src]', clone)) {
         const js = await (await fetchLocal(script.getAttribute('src'))).text();
         script.removeAttribute('src');

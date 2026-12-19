@@ -24,6 +24,41 @@ supplementary reference disclosure. Every capture can be read at native pixel
 size and downloaded. The GLB inspections are screenshots of recorded viewer
 sessions; the page does not include those original model files.
 
+Four supplied [character sheets](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#character-sheets)
+extend the raiders' design archive: two Goblin Warrior plates and two Orc Warrior
+pencil-and-color studies. Both groups are open by default. Lightweight previews
+open 4096 × 4096 WebP delivery images for native-size inspection and download.
+The source PNGs remain unchanged outside the repository; embedded generation
+metadata is omitted from the web copies. Their provenance is recorded alongside
+the other media.
+
+The [storm landscapes](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#storm-landscapes)
+bring together all seven supplied views from TheFourSeasonsGamer's dota collection.
+Each study is open by default and offers a 3840 × 2143 WebP for native-size
+inspection and download. The first four reuse the existing reduced JPEGs as
+previews; the last three use lightweight WebP previews. The two landscape links
+above this archive also open the full-size images. Source JPEGs remain unchanged
+outside the repository, and embedded metadata is omitted from the new web copies.
+The image archives and their downloads are included in portable HTML exports.
+
+The [KineMatics collection](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#kinematics-collection)
+adds the product-line presentation, the Chibi RPG Heroes Pack board and the
+transparent hero lineup. The product-line preview uses the supplied 1536 × 1024
+PNG; its full-size reader uses the supplied 3072 × 2048 giga version. The other
+boards retain 9216 × 6144 and 5376 × 2048 delivery dimensions. WebP copies omit
+embedded metadata, preserve the hero lineup's original alpha channel, and keep
+the supplied lettering and branding. These are illustrated presentation boards;
+the page does not distribute the advertised 3D asset packages. All three groups
+start open and are included in portable exports with the image copyright notice.
+
+The [timber-fort studies](https://josua.github.io/viperontext/compositions/citadels-of-the-storm/#timber-fort-studies)
+extend the construction chapter with seven supplied images: two line studies,
+one material study, two monochrome treatments and two snow-and-storm scenes.
+Each study starts open and offers native-size inspection and download. The
+dimension labels and grids remain artwork annotations; they are not extracted
+measurements of verified geometry. Source filenames are recorded in the
+provenance inventory without distributing their embedded workflow metadata.
+
 The village case uses the UI graph embedded in its original source PNG,
 reopened in ComfyUI without queuing a render. The other captures document
 related character workflows. [workflow-illustrations.json](workflow-illustrations.json)
@@ -41,7 +76,13 @@ compressed for web delivery without upscaling. [asset-provenance.json](asset-pro
 records the source and published media hashes and the operation performed.
 [manifest.json](manifest.json) describes the published edition.
 
-Editorial text and documentation media: CC BY 4.0, ViperOnText contributors.
+Images © Philippe Jos / Retromatics. All rights reserved. Supplied artwork,
+character sheets, reference images and their web copies are excluded from the
+repository's CC BY 4.0 and MIT grants. The notice appears in the page footer and
+image viewer, and remains in portable exports. Third-party interfaces and quoted
+material shown within images retain their respective rights.
+
+Editorial text: CC BY 4.0, ViperOnText contributors.
 Reusable HTML structure, JavaScript, CSS and SVG code: MIT.
 Existing quotations and independently licensed material retain their rights.
 See the [repository license scope](../../../license.md).
